@@ -1,5 +1,5 @@
-# Eureka GPU cluster
-Welcome to *Eureka*, a GPU cluster operated by the Computational Astrophysics Lab at NTU
+# Welcome to Eureka
+*Eureka* is a GPU cluster operated by the Computational Astrophysics Lab at NTU
 
 ## User Guide
 * System Overview
