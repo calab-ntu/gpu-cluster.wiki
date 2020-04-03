@@ -12,7 +12,7 @@
 * Known Issues
 
 ## Administration Guide
-* System Specification
+* [[System Specification|System Specification]]
 * System Log
 * Account Management
 * Node Installation
