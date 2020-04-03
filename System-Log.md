@@ -1,5 +1,3 @@
-## Logs
-
 | Node | Log |
 |:---|:---|
 | eureka00 | [2020/04/03] IB card is missing. `lspci -v \| grep Mellanox` shows nothing. |
