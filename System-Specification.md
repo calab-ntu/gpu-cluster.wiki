@@ -2,7 +2,7 @@
 
 *Definitions of all abbreviations (e.g., WC, PS) are given under this table*
 
-| Name | Type | GPU | CPU | MB | RAM | WC | HD | PSU | PS | Known Issues |
+| Node | Type | GPU | CPU | MB | RAM | WC | HD | PSU | PS | Known Issues |
 |:---|:---:|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 | eureka00 | L | 2080-E        | 2950X | G6 | F16G *x8*:     |  |  |  | 04      | Failure count: 0 <br> *RAM frequency is 2667 instead of 2933 |
 | eureka01 | C | 2080S-A       | 2950X | G6 | P16G *x8*: <br> 0E08B924 <br> 1008BB24 <br> 0C08C724 <br> 0D08C724 <br> 0D08E724 <br> 1308F424 <br> 0B08B724 <br> 0B08BA24      |  |  |  | 04      | Failure count: 0 |
