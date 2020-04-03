@@ -12,10 +12,11 @@
 * Known Issues
 
 ## Administration Guide
-* [[System Specification|System Specification]]
-* [[System Log|System Log]]
-* Account Management
-* Node Installation
+* [[ System Specification | System Specification ]]
+* [[ System Log | System Log ]]
+* [[ System Installation | System Installation ]]
+* [[ Account Management || Account Management ]]
+
 
 ## Need Helps?
 * System administrator: [Hsi-Yu Schive](https://www.phys.ntu.edu.tw/member/main1.aspx?mem_id=12205)
