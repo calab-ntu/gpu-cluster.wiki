@@ -13,7 +13,7 @@
 
 ## Administration Guide
 * [[System Specification|System Specification]]
-* System Log
+* [[System Log|System Log]]
 * Account Management
 * Node Installation
 
