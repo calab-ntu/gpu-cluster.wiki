@@ -2,16 +2,16 @@
 |:---|:---|
 | eureka00 | [2020/04/03] IB card is missing. `lspci -v \| grep Mellanox` shows nothing. |
 | eureka01 |  |
-| eureka02 |  |
+| eureka02 | [2020/04/03] Begin burn-in test. |
 | eureka03 |  |
-| eureka04 |  |
+| eureka04 | [2020/04/03] Begin burn-in test. |
 | eureka05 |  |
-| eureka06 |  |
-| eureka07 |  |
+| eureka06 | [2020/04/03] Begin burn-in test. |
+| eureka07 | [2020/04/03] Begin burn-in test. |
 | eureka08 |  |
 | eureka09 |  |
 | eureka10 |  |
-| eureka11 |  |
+| eureka11 | [2020/04/03] Begin burn-in test. |
 | eureka12 |  |
 | eureka13 |  |
 | eureka14 |  |
@@ -24,7 +24,7 @@
 | eureka21 |  |
 | eureka22 |  |
 | eureka23 |  |
-| eureka24 |  |
+| eureka24 | [2020/04/03] Begin burn-in test. |
 | eureka25 | [2020/04/02] Shuts down unexpectedly. |
 | eureka26 |  |
 | eureka27 |  |
