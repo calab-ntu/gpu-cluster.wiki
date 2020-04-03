@@ -1,4 +1,4 @@
-## Installation Guide
+## Systems
 * [[Computing Node | System Installation: Computing Node ]]
 * [[Login Node | System Installation: Login Node ]]
 * [[InfiniBand | System Installation: InfiniBand ]]
