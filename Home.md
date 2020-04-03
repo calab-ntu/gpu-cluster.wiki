@@ -15,7 +15,7 @@
 * [[ System Specification | System Specification ]]
 * [[ System Log | System Log ]]
 * [[ System Installation | System Installation ]]
-* [[ Account Management || Account Management ]]
+* [[ Account Management | Account Management ]]
 
 
 ## Need Helps?
