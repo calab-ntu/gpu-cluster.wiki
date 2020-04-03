@@ -14,6 +14,7 @@
 ## Administration Guide
 * [[ System Specification | System Specification ]]
 * [[ System Log | System Log ]]
+* [[ System Reboot | System Reboot ]]
 * [[ System Installation | System Installation ]]
 * [[ Account Management | Account Management ]]
 
