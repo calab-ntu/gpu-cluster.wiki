@@ -32,7 +32,7 @@
 | eureka29 |  | Failure count: 1 |
 | eureka30 |  | Failure count: 0 |
 | eureka31 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
-| eureka32 |  | Failure count: 0 |
+| eureka32 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
 | eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. | Failure count: 0 <br> *One memory stick is missing <br> *One memory slot malfunctioned before switching CPU with eureka12 <br> *One GPU cannot be found by CUDA device query |
 | tumaz    |  | Failure count: 0 |
 | ironman  |  | Failure count: 0 |
