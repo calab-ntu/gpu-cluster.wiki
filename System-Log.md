@@ -24,7 +24,7 @@
 | eureka21 |  |
 | eureka22 |  |
 | eureka23 |  |
-| eureka24 | [2020/04/03] Begin burn-in test. |
+| eureka24 | [2020/04/03] Begin burn-in test. <br> [2020/04/04] Burn-in test failed (incorrect `Data_000001`). Reinitiate a 2nd test. |
 | eureka25 | [2020/04/02] Shuts down unexpectedly. |
 | eureka26 |  |
 | eureka27 |  |
