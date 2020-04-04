@@ -1,6 +1,6 @@
-| Node | Log | Issue |
+| Node | Logs | Issues |
 |:---|:---|:---|
-| eureka00 | [2020/04/03] IB card is missing. `lspci -v \| grep Mellanox` shows nothing. | Failure count: 0 <br> *RAM frequency is 2667 instead of 2933 |
+| eureka00 | **[2020/04/03] IB card is missing.** `lspci -v \| grep Mellanox` shows nothing. | Failure count: 0 <br> *RAM frequency is 2667 instead of 2933 |
 | eureka01 |  | Failure count: 0 |
 | eureka02 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
 | eureka03 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
@@ -16,7 +16,7 @@
 | eureka13 |  | Failure count: 0 |
 | eureka14 |  | Failure count: 1 |
 | eureka15 |  | Failure count: 2 |
-| eureka16 | [2020/04/01] Shuts down unexpectedly. | Failure count: 2 |
+| eureka16 | **[2020/04/01] Shut down unexpectedly.** | Failure count: 2 |
 | eureka17 |  | Failure count: 0 |
 | eureka18 |  | Failure count: 0 |
 | eureka19 |  | Failure count: 0 |
@@ -24,8 +24,8 @@
 | eureka21 |  | Failure count: 0 |
 | eureka22 |  | Failure count: 0 |
 | eureka23 |  | Failure count: 1 |
-| eureka24 | [2020/04/03] Begin burn-in test. <br> [2020/04/04] Burn-in test failed (incorrect `Data_000001`, though differences in `Record__TimeStep` are of round-off errors). Reinitiate a 2nd test. | Failure count: 1 <br> *IB port_rcv_errors overflow |
-| eureka25 | [2020/04/02] Shuts down unexpectedly. | Failure count: 2 |
+| eureka24 | [2020/04/03] Begin burn-in test. <br> **[2020/04/04] Burn-in test failed**. Incorrect `Data_000001`, though differences in `Record__TimeStep` are of round-off errors. 2nd test also failed. Reboot and start the 3rd test. | Failure count: 1 <br> *IB port_rcv_errors overflow |
+| eureka25 | **[2020/04/02] Shut down unexpectedly.** | Failure count: 2 |
 | eureka26 |  | Failure count: 1 |
 | eureka27 |  | Failure count: 0 |
 | eureka28 |  | Failure count: 0 |
@@ -33,7 +33,7 @@
 | eureka30 |  | Failure count: 0 |
 | eureka31 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
 | eureka32 |  | Failure count: 0 |
-| eureka33 | [2020/03/26] One Titan X GPU is missing. `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. | Failure count: 0 <br> *One memory stick is missing <br> *One memory slot malfunctioned before switching CPU with eureka12 <br> *One GPU cannot be found by CUDA device query |
+| eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. | Failure count: 0 <br> *One memory stick is missing <br> *One memory slot malfunctioned before switching CPU with eureka12 <br> *One GPU cannot be found by CUDA device query |
 | tumaz    |  | Failure count: 0 |
 | ironman  |  | Failure count: 0 |
 | eater    |  | Failure count: 0 |
