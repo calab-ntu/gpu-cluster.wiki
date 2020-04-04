@@ -3,7 +3,7 @@
 | eureka00 | [2020/04/03] IB card is missing. `lspci -v \| grep Mellanox` shows nothing. |
 | eureka01 |  |
 | eureka02 | [2020/04/03] Begin burn-in test. |
-| eureka03 |  |
+| eureka03 | [2020/04/04] Begin burn-in test. |
 | eureka04 | [2020/04/03] Begin burn-in test. |
 | eureka05 |  |
 | eureka06 | [2020/04/03] Begin burn-in test. |
@@ -31,7 +31,7 @@
 | eureka28 |  |
 | eureka29 |  |
 | eureka30 |  |
-| eureka31 |  |
+| eureka31 | [2020/04/04] Begin burn-in test. |
 | eureka32 |  |
 | eureka33 | [2020/03/26] One Titan X GPU is missing. `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. |
 | tumaz    |  |
