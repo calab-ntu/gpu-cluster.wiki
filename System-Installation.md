@@ -1,9 +1,9 @@
 ## Systems
-* [[Computing Node | System Installation: Computing Node ]]
-* [[Login Node | System Installation: Login Node ]]
-* [[InfiniBand | System Installation: InfiniBand ]]
-* [[NIS Server | System Installation: NIS Server ]]
-* [[Storage Server | System Installation: Storage Server ]]
+* [[Computing Node | System Installation -- Computing Node ]]
+* [[Login Node | System Installation -- Login Node ]]
+* [[InfiniBand | System Installation -- InfiniBand ]]
+* [[NIS Server | System Installation -- NIS Server ]]
+* [[Storage Server | System Installation -- Storage Server ]]
 
 <br>
 
