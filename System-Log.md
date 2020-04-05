@@ -1,3 +1,5 @@
+## Per-node Logs
+
 | Node | Logs | Issues |
 |:---|:---|:---|
 | eureka00 | **[2020/04/03] IB card is missing.** `lspci -v \| grep Mellanox` shows nothing. | Failure count: 0 <br> *RAM frequency is 2667 instead of 2933 |
@@ -37,6 +39,11 @@
 | tumaz    |  | Failure count: 0 |
 | ironman  |  | Failure count: 0 |
 | eater    |  | Failure count: 0 |
+
+## System-wide Logs
+| Time | Logs |
+|:---|:---|
+| 2020/04/05, 13:04 | Switch to `testq` on nodes 02, 03, 04, 06, 07, 11, 24, 31, 32 for the burn-in test. |
 
 
 <br>
