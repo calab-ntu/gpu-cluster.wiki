@@ -17,6 +17,7 @@
 * [[ System Reboot | System-Reboot ]]
 * [[ System Installation | System-Installation ]]
 * [[ Account Management | Account-Management ]]
+* [[ Queuing System | Queuing-System ]]
 
 
 ## Need Helps?
