@@ -16,6 +16,7 @@
 * [[ System Log | System-Log ]]
 * [[ System Reboot | System-Reboot ]]
 * [[ System Installation | System-Installation ]]
+* [[ System Testing | System-Testing ]]
 * [[ Account Management | Account-Management ]]
 * [[ Queuing System | Queuing-System ]]
 
