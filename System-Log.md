@@ -7,7 +7,7 @@
 | eureka02 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
 | eureka03 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
 | eureka04 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
-| eureka05 |  | Failure count: 1 <br> *Non-deterministic simulation results |
+| eureka05 | [2020/04/06] Memory test pass.(120Hr) | Failure count: 1 <br> *Non-deterministic simulation results |
 | eureka06 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
 | eureka07 | [2020/04/03] Begin burn-in test. <br> **[2020/04/05] Burn-in test failed.** Incorrect `Data_000003`, though differences in `Record__TimeStep` are of round-off errors. Reboot and initiate a 2nd test. | Failure count: 0 <br> *Large CPU temperature oscillation <br> *Burn-in test failed |
 | eureka08 |  | Failure count: 0 |
@@ -18,7 +18,7 @@
 | eureka13 |  | Failure count: 0 |
 | eureka14 |  | Failure count: 1 |
 | eureka15 |  | Failure count: 2 |
-| eureka16 | **[2020/04/01] Shut down unexpectedly.** <br>[2020/4/6] The connection of PSU lines are good. Reboot with reinsert memories. | Failure count: 2 |
+| eureka16 | **[2020/04/01] Shut down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | Failure count: 2 |
 | eureka17 |  | Failure count: 0 |
 | eureka18 |  | Failure count: 0 |
 | eureka19 |  | Failure count: 0 |
@@ -27,7 +27,7 @@
 | eureka22 |  | Failure count: 0 |
 | eureka23 |  | Failure count: 1 |
 | eureka24 | **[2020/03/??] IB port_rcv_errors overflow.** `ibdiagnet` shows `port_rcv_errors : 65535 (overflow)`. <br> [2020/04/03] Begin burn-in test. <br> **[2020/04/04] Burn-in test failed**. Incorrect `Data_000001`, though differences in `Record__TimeStep` are of round-off errors. 2nd test also failed. Reboot and start a 3rd test. | Failure count: 1 <br> *Burn-in test failed |
-| eureka25 | **[2020/04/02] Shut down unexpectedly.** <br>[2020/4/6] The connection of PSU lines are good. Reboot with reinsert memories. | Failure count: 2 |
+| eureka25 | **[2020/04/02] Shut down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | Failure count: 2 |
 | eureka26 |  | Failure count: 1 |
 | eureka27 |  | Failure count: 0 |
 | eureka28 |  | Failure count: 0 |
