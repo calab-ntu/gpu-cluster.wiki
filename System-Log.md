@@ -44,6 +44,7 @@
 | Time | Logs |
 |:---|:---|
 | 2020/04/05, 13:04 | Switch to `testq` on nodes 02, 03, 04, 06, 07, 11, 24, 31, 32 for the burn-in test. |
+| 2020/04/06, 12:27 | Install dulwich (with `pip install dulwich`). |
 
 
 <br>
