@@ -7,7 +7,7 @@
 | eureka02 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
 | eureka03 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
 | eureka04 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
-| eureka05 | [2020/04/06] Memory test pass.(120Hr) | Failure count: 1 <br> *Non-deterministic simulation results |
+| eureka05 | [2020/04/06] Memory test passes (120Hr). <br> [2020/04/06] Marked online with the `testq` queue. Begin burn-in test. | Failure count: 1 <br> *Non-deterministic simulation results |
 | eureka06 | [2020/04/03] Begin burn-in test. | Failure count: 0 |
 | eureka07 | [2020/04/03] Begin burn-in test. <br> **[2020/04/05] Burn-in test failed.** Incorrect `Data_000003`, though differences in `Record__TimeStep` are of round-off errors. Reboot and initiate a 2nd test. | Failure count: 0 <br> *Large CPU temperature oscillation <br> *Burn-in test failed |
 | eureka08 |  | Failure count: 0 |
@@ -35,7 +35,7 @@
 | eureka30 |  | Failure count: 0 |
 | eureka31 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
 | eureka32 | [2020/04/04] Begin burn-in test. | Failure count: 0 |
-| eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. | Failure count: 0 <br> *One memory stick is missing <br> *One memory slot malfunctioned before switching CPU with eureka12 <br> *One GPU cannot be found by CUDA device query |
+| eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. <br> [2020/04/06] The missing Titan X GPU is back by setting `export CUDA_VISIBLE_DEVICES=0,1` in `/etc/rc.local` and reboot. <br> [2020/04/06] Marked online with the `testq` queue. Begin Burn-in test. | Failure count: 0 <br> *One memory stick is missing <br> *One memory slot malfunctioned before switching CPU with eureka12 |
 | tumaz    |  | Failure count: 0 |
 | ironman  |  | Failure count: 0 |
 | eater    |  | Failure count: 0 |
