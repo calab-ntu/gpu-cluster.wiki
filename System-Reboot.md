@@ -1,7 +1,7 @@
-## System Shutdown Procedure
+## Shutdown Procedure
 WIP
 
-## System Boot Procedure
+## Boot Procedure
 WIP
 
 <br>
