@@ -4,40 +4,40 @@
 
 | Node | Type | GPU | CPU | MB | RAM | WC | HD | PSU | PS |
 |:---|:---:|:---|:---|:---|:---|:---|:---|:---|:---|
-| eureka00 | L | 2080-E        | 2950X | G6 | F16G *x8*:     |  | SSD-I | 1200W-F | 04      |
-| eureka01 | C | 2080S-A       | 2950X | G6 | P16G *x8*: <br> 0E08B924 <br> 1008BB24 <br> 0C08C724 <br> 0D08C724 <br> 0D08E724 <br> 1308F424 <br> 0B08B724 <br> 0B08BA24      |  | SSD-I | 1000W-C | 04      |
-| eureka02 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 04      |
-| eureka03 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-V | 03      |
-| eureka04 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1200W-F | 01      |
-| eureka05 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 03      |
-| eureka06 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 03      |
-| eureka07 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 01      |
-| eureka08 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 14      |
-| eureka09 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 14      |
-| eureka10 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 14      |
-| eureka11 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 12      |
-| eureka12 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 02      |
-| eureka13 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 12      |
-| eureka14 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 11      |
-| eureka15 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 11      |
-| eureka16 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 11      |
-| eureka17 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 09      |
-| eureka18 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 09      |
-| eureka19 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 01      |
-| eureka20 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-C | 09      |
-| eureka21 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 08      |
-| eureka22 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 08      |
-| eureka23 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 08      |
-| eureka24 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 07      |
-| eureka25 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 07      |
-| eureka26 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | 07      |
-| eureka27 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1200W-F | 06      |
-| eureka28 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1200W-F | 06      |
-| eureka29 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1200W-F | 06      |
-| eureka30 | C | 2080S-A       | 2950X | G6 |                |  | SSD-I | 1000W-S | XX      |
-| eureka31 | C | 2080-E        | 2950X | G6 |                |  | SSD-I | 1000W-S | XX      |
-| eureka32 | C | 2080-E        | 2950X | G6 |                |  | SSD-I | 1200W-F | 02      |
-| eureka33 | C | TitanX-G *x2* | 2950X | G6 |                |  | SSD-I | 1200W-F | 02      |
+| eureka00 | L | 2080-E        | 2950X | G6 | F16G *x8*:     | 360-A | SSD-I | 1200W-F | 04      |
+| eureka01 | C | 2080S-A       | 2950X | G6 | P16G *x8*: <br> 0E08B924 <br> 1008BB24 <br> 0C08C724 <br> 0D08C724 <br> 0D08E724 <br> 1308F424 <br> 0B08B724 <br> 0B08BA24      | 360-F | SSD-I | 1000W-C | 04      |
+| eureka02 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-C | 04      |
+| eureka03 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-V | 03      |
+| eureka04 | C | 2080S-A       | 2950X | G6 |                | 360-N | SSD-I | 1200W-F | 01      |
+| eureka05 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 03      |
+| eureka06 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 03      |
+| eureka07 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 01      |
+| eureka08 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 14      |
+| eureka09 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 14      |
+| eureka10 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 14      |
+| eureka11 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | 12      |
+| eureka12 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 02      |
+| eureka13 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 12      |
+| eureka14 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 11      |
+| eureka15 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 11      |
+| eureka16 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 11      |
+| eureka17 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 09      |
+| eureka18 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 09      |
+| eureka19 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 01      |
+| eureka20 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-C | 09      |
+| eureka21 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-S | 08      |
+| eureka22 | C | 2080S-A       | 2950X | G6 |                | 360-F | SSD-I | 1000W-S | 08      |
+| eureka23 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | 08      |
+| eureka24 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | 07      |
+| eureka25 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | 07      |
+| eureka26 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | 07      |
+| eureka27 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1200W-F | 06      |
+| eureka28 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1200W-F | 06      |
+| eureka29 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1200W-F | 06      |
+| eureka30 | C | 2080S-A       | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | XX      |
+| eureka31 | C | 2080-E        | 2950X | G6 |                | 360-A | SSD-I | 1000W-S | XX      |
+| eureka32 | C | 2080-E        | 2950X | G6 |                | 360-F | SSD-I | 1200W-F | 02      |
+| eureka33 | C | TitanX-G *x2* | 2950X | G6 |                | 360-F | SSD-I | 1200W-F | 02      |
 | tumaz    | N |               |       |    |                |  |  |  | XX      |
 | ironman  | S |               |       |    |                |  |  |  | 08 *x2* |
 | eater    | S |               |       |    |                |  |  |  | 12 *x2* |
@@ -68,6 +68,9 @@
 * **P16G**: HyperX Predator DDR4 3000 16GB
 
 ### WC (Water Cooler)
+* **360-A**: Antec Mercury RGB360
+* **360-F**: Fractal Design S36
+* **360-N**: NZXT x72
 
 ### HD (Hard Disk)
 * **SSD-I**: Intel Solid State Drive, 760p Series, 256GB
