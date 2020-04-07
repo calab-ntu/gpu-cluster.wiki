@@ -64,8 +64,8 @@
 * **G6**: ASRock X399 Phantom Gaming 6
 
 ### RAM
-* [*TBV*] **F16G**: HyperX Fury DDR4 2933 16GB
-* [*TBV*] **P16G**: HyperX Predator DDR4 3000 16GB
+* **F16G**: HyperX Fury DDR4 3000 16GB
+* **P16G**: HyperX Predator DDR4 3000 16GB
 
 ### WC (Water Cooler)
 
