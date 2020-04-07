@@ -70,7 +70,7 @@
 ### WC (Water Cooler)
 
 ### HD (Hard Disk)
-* **SSD-I**: Intel Solid State Drive, 760p Series, 128GB
+* **SSD-I**: Intel Solid State Drive, 760p Series, 256GB
 
 ### PSU (Power Supply Unit)
 
