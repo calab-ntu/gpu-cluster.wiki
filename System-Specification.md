@@ -40,7 +40,7 @@
 | eureka33 | C | TitanX-G *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I | 1200W-F | 02      |
 | tumaz    | N |               |       |    |                |       |       |         | XX      |
 | ironman  | S |               |       |    |                |       |       |         | 08 *x2* |
-| eater    | S |               |       |    |                |       |       |         | 12 *x2* |
+| eater    | S |               |D-1527 |    | 16G            |       |       |         | 12 *x2* |
 
 ## Abbreviations
 
@@ -59,6 +59,7 @@
 
 ### CPU
 * **2950X**: AMD Ryzen Threadripper 2950X 16-Core Processor
+* **D-1527**: Intel Xeon D-1527
 
 ### MB
 * **G6**: ASRock X399 Phantom Gaming 6
