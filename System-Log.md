@@ -17,7 +17,7 @@
 | eureka12 |  | Failure count: 0 <br> *Freeze frequently before switching CPU with eureka33 |
 | eureka13 |  | Failure count: 0 |
 | eureka14 |  | Failure count: 1 |
-| eureka15 |  | Failure count: 2 |
+| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** | **Failure count: 3** |
 | eureka16 | **[2020/04/01] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | Failure count: 2 |
 | eureka17 |  | Failure count: 0 |
 | eureka18 |  | Failure count: 0 |
@@ -26,7 +26,7 @@
 | eureka21 |  | Failure count: 0 |
 | eureka22 |  | Failure count: 0 |
 | eureka23 |  | Failure count: 1 |
-| eureka24 | **[2020/03/??] IB port_rcv_errors overflow.** `ibdiagnet` shows `port_rcv_errors : 65535 (overflow)`. <br> [2020/04/03] Begin burn-in test. <br> **[2020/04/04] Burn-in test failed**. Incorrect `Data_000001`, though differences in `Record__TimeStep` are of round-off errors. 2nd test also failed. Reboot and start a 3rd test. <br> **[2020/04/07] Down unexpectedly. Marked offline.** | Failure count: 2 <br> *Burn-in test failed |
+| eureka24 | **[2020/03/??] IB port_rcv_errors overflow.** `ibdiagnet` shows `port_rcv_errors : 65535 (overflow)`. <br> [2020/04/03] Begin burn-in test. <br> **[2020/04/04] Burn-in test failed**. Incorrect `Data_000001`, though differences in `Record__TimeStep` are of round-off errors. 2nd test also failed. Reboot and start a 3rd test. | Failure count: 1 <br> *Burn-in test failed |
 | eureka25 | **[2020/04/02] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. <br> **[2020/04/07] Down unexpectedly. Marked offline** | **Failure count: 3** |
 | eureka26 |  | Failure count: 1 |
 | eureka27 |  | Failure count: 0 |
