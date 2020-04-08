@@ -355,7 +355,7 @@ Choose one of the following two approaches.
                airflow, Rail Kit <br>
 
 8. Miscellaneous setup
-   1. "sensors"
+   1. `sensors`
          ```bash
          yum -y install lm_sensors
 
@@ -368,7 +368,7 @@ Choose one of the following two approaches.
                  # to be compared with the CPU critical temperature
          ```
 
-   2. "gnuplot", "htop"
+   2. `gnuplot`, `htop`
          ```bash
          yum -y install gnuplot htop
          ```
@@ -389,6 +389,12 @@ Choose one of the following two approaches.
          cd /opt
          ln -s /software/intel
          rm -rf ./rh # not related to Intel, actually
+         ```
+   5. `ffmpeg`
+         ```bash
+         rpm --import http://li.nux.ro/download/nux/RPM-GPG-KEY-nux.ro
+         rpm -Uvh http://li.nux.ro/download/nux/dextop/el7/x86_64/nux-dextop-release-0-5.el7.nux.noarch.rpm
+         yum -y install ffmpeg ffmpeg-devel
          ```
 
 9. Python <br>
