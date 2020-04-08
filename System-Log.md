@@ -17,7 +17,7 @@
 | eureka12 |  | Failure count: 0 <br> *Freeze frequently before switching CPU with eureka33 |
 | eureka13 |  | Failure count: 0 |
 | eureka14 |  | Failure count: 1 |
-| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** | **Failure count: 3** |
+| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. | **Failure count: 3** |
 | eureka16 | **[2020/04/01] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | Failure count: 2 |
 | eureka17 |  | Failure count: 0 |
 | eureka18 |  | Failure count: 0 |
