@@ -340,7 +340,8 @@ Choose one of the following two approaches.
 7. InfiniBand
    1. Install driver
 
-      Follow "InstallationGuide_InfiniBand.txt" --> "ADAPTOR" --> "Install Driver"
+      Follow "InstallationGuide_InfiniBand.txt" --> "ADAPTOR" --> "Install Driver" <br>
+      [[System Installation: InfiniBand | System Installation: InfiniBand ]]
 
    2. [Ref] Hardware list
 
