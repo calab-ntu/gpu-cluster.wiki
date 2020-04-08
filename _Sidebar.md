@@ -11,7 +11,7 @@
 * [[ User Policy | User Policy ]]
 * [[ Known Issues | Know-Issues ]]
 
-## Administration Guide
+**Administration Guide**
 * [[ System Specification | System-Specification ]]
 * [[ System Log | System-Log ]]
 * [[ System Reboot | System-Reboot ]]
