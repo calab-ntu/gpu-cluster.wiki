@@ -79,7 +79,7 @@
 * **1000W-C**: corsair RM1000x
 * **1000W-S**: seasonic 1000FX
 * **1200W-F**: FSP 1200W
-* **1000W-V**: v1000
+* **1000W-V**: coolermaster v1000
 
 ### PS (Power Strip)
 
