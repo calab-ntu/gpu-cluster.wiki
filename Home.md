@@ -8,6 +8,7 @@
 * Storage
 * Software
 * Tutorials
+* [[ Tips | Tips ]]
 * User Policy
 * Known Issues
 
