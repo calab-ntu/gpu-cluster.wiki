@@ -38,8 +38,8 @@
 | eureka31 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I | 1000W-S | XX      |
 | eureka32 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I | 1200W-F | 02      |
 | eureka33 | C | TitanX-G *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I | 1200W-F | 02      |
-| tumaz    | N |               |       |    | 2G             |       |       |         | XX      |
-| ironman  | S |               | C2538 |    |                |       |       |         | 08 *x2* |
+| tumaz    | N |               |       |    |                |       |       |         | XX      |
+| ironman  | S |               | C2538 |    |  2G            |       |       |         | 08 *x2* |
 | eater    | S |               |D-1527 |    | 16G            |       |       |         | 12 *x2* |
 
 ## Abbreviations
