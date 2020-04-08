@@ -463,5 +463,5 @@ WIP
 <br>
 
 ## Links
-* [[Home Page | Home ]]
-* [[System Installation | System Installation ]]
+* [[ Home Page | Home ]]
+* [[ System Installation | System Installation ]]

@@ -5,5 +5,5 @@ WIP
 <br>
 
 ## Links
-* [[Home Page | Home ]]
+* [[ Home Page | Home ]]
 * [[ System Log | System-Log ]]

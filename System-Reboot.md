@@ -4,7 +4,8 @@ WIP
 ## Boot Procedure
 WIP
 
+
 <br>
 
 ## Links
-* [[Home Page | Home ]]
+* [[ Home Page | Home ]]

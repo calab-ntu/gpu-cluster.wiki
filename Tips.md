@@ -10,4 +10,4 @@ Replace `YOUR_FIGURES_%06d.png` and `YOUR_MOVIE.mp4` by your filenames. Adjust `
 <br>
 
 ## Links
-* [[Home Page | Home ]]
+* [[ Home Page | Home ]]
