@@ -2,15 +2,15 @@
 *Eureka* is a GPU cluster operated by the Computational Astrophysics Lab at NTU
 
 ## User Guide
-* System Overview
-* Login
-* Running Jobs
-* Storage
-* Software
-* Tutorials
+* [[ System Overview | System Overview ]]
+* [[ Login | Login ]]
+* [[ Running Jobs | Running Jobs ]]
+* [[ Storage | Storage ]]
+* [[ Software | Software ]]
+* [[ Tutorials | Tutorials ]]
 * [[ Tips | Tips ]]
-* User Policy
-* Known Issues
+* [[ User Policy | User Policy ]]
+* [[ Known Issues | Know-Issues ]]
 
 ## Administration Guide
 * [[ System Specification | System-Specification ]]
