@@ -3,8 +3,453 @@
 Choose one of the following two approaches.
 
 ### Install From Scratch
-WIP
+#### 0. Hardware installation guide
+0. Component list: CPU, GPU, motherboard, power supply, SSD (256G), RAM (16G*8), water cooler<br>
+1. Wash hands, dry, and touch metal to discharge<br>
+2. NVIDIA RTX 2080 Super GPU:<br>
+    1. Plug-in two (6+2)-pin power cables
+    2. Install on the PCIe x16 slot *closest* to RAM
+    3. Remove the protective film on the back of GPU and repaste the NTU property tag
+    4. Verify that the GPU BIOS hardware switch is set to “P MODE” (performance) instead of “Q MODE” (quiet)
+3. Power cable: use the one shipped together with the power supply
+4. Water cooler
+   1. Cooling fan orientation: consistent with other nodes
+   2. Use the PWM instead of AUTO mode
+   3. Thermal paste MUST firmly touches CPU
+5. Copper pillar x10
+6. Reset and power switches
+7. Wire trimming<br>
+8. Labels: MB, power cable, IB cable, Ethernet cable, cabinet
+9. Ethernet cable: use the left (black) RJ45 port instead of the right (red) one
+10. Connect all power plugs on the MB
+   1. CPU 8 pin x2
+   2. ATX 24 pin
+   3. Water cooler (use CPU_FAN2/WP)
+11. Ground both MB and power supply
 
+#### 1. Set up BIOS (UEFI)
+1. Update BIOS to 1.30
+   1. Install the USB stick "Packages"
+   2. Press F2 during boot
+   3. "Tool" -> "Instant Flash" -> It should automatically find the file "\bios\X399PGH1.30"
+       -> "Update" (use Tab to switch)
+
+2. Enable NUMA
+   1. Reboot and F2
+   2. "Advanced" -> "AMD CBS" -> "DF Common Options" -> "Memory interleaving" -> "Channel"
+
+3. Verification
+   1. Reboot and F2
+   2. "Main": "UEFI Version"="P1.30"
+   3. "Main":
+      1. "Total Memory"="131072MB"<br>
+         --> If less than this number, check the missing slot(s) (e.g., "DDR4_A1") and reinstall the RAM
+      2. "Quadruple-Channel Memory Mode"
+      3. Frequency of all 8 slots should be "DDR4-2933"<br>
+         --> If the frequency is wrong, click "OC Tweaker" and set<br>
+             "Load XMP Setting" = "XMP 2.0 Profile 1"<br>
+             "DRAM Frequency"   = "DDR4-2933"
+   4. "CPU_FAN2"="WMP"
+
+4. Shut down the system
+
+
+
+#### 2. Install CentOS 7
+1. Install the following items on the motherboard:
+   1. NVIDIA RTX 2080 Super GPU:
+      1. Plug in two (6+2)-pin power cables
+      2. Install on the PCIe x16 slot **closest** to RAM
+      3. Remove the protective film on the back of GPU and repaste the NTU property tag
+      4. Verify that the GPU BIOS hardware switch is set to "P MODE" (performance) instead of "Q MODE" (quiet)
+   2. USB stick "CentOS"
+
+2. Turn on the computer and press F2 to go to the BIOS
+   1. "Boot" -> "Boot Option #1" -> "UEFI: KingstonDataTraveler 3.0 Partition 2"
+   3. "Exit" -> "Save Changes and Exit"
+
+3. "Test this media & install CentOS 7"
+
+4. Installation summary:
+   1. "LANGUAGE": "English (United States)"
+   2. "DATE & TIME": "Asia, Taipei"
+   3. "SOFTWARE SELECTION": "Development and Creative Workstation"
+      1. Computing node: <br>
+         "Additional Development" <br>
+         "Compatibility Libraries" <br>
+         "Development Tools" <br>
+         "Emacs" <br>
+         "File and Storage Server" <br>
+         "Hardware Monitoring Utilities" <br>
+         "Infiniband Support" <br>
+         "Legacy X Window System Compatibility" <br>
+         "Network File System Client" <br>
+         "Platform Development" <br>
+         "Python" <br>
+         "Technical Writing"
+   4. "INSTALLATION DESTINATION":
+      1. Select "INTEL SSD"
+      2. "Partitioning" -> "I will configure partitioning" -> "Done" -> "Click here to create them automatically" <br>
+            -> Verify that the total space is about 256 GB (238.47 GiB in my test) <br>
+            -> "/home": click "-" to remove it since we will mount a remote home <br>
+               "/": "221 GiB" <br>
+               "swap": "16 GiB" <br>
+            -> "Done" -> "Accept Changes"
+   5. "NETWORK & HOST NAME":
+      1. "Ethernet" -> "ON"
+      2. "Host name" (on the bottom left corner): "eurekaXX" -> "Apply"
+   6. After finishing (a)-(e) above, press "Begin Installation"
+       (ignore the warning about SMT)
+   7. Set root password
+
+5. The installation will take ~10 min
+   1. "Reboot" -> Accept the EULA agreement -> "FINISH CONFIGURATION"
+   2. "Location Services": "OFF"<br>
+       "Time Zone": "Taipei, Taiwan"<br>
+       "Connect Your Online Accounts": "Skip"<br>
+       "About You": (this account will be removed later)<br>
+         "Full Name": tmp_account<br>
+         "Username":  tmp_account<br>
+         "Password":  ********<br>
+   3. Unplug the USB stick
+
+6. Validate kernel (switch to root)
+      ```bash
+      uname -r # 3.10.0-1062.el7.x86_64
+      ```
+7. Set up network
+   1. Edit "/etc/sysconfig/network-scripts/ifcfg-XXX", where XXX is usually "enpXXX"
+      ```
+      BOOTPROTO=static
+      ONBOOT=yes
+      IPADDR=192.168.0.1XX    # Replace XX by the node number + 50 (node number = 00 for the login node)
+      GATEWAY=192.168.0.1
+      NETMASK=255.255.255.0
+      DNS1=140.112.254.4
+      ```
+   2. Disable the network interface "virbr0" <br>
+       --> It prevents MPI from working properly <br>
+       --> Ref: https://www.thegeekdiary.com/centos-rhel-67-how-to-disable-or-delete-virbr0-interface/ <br>
+         ```bash
+         virsh net-autostart default --disable
+         ```
+   3. Disable SELinux and firewall (necessary for torque)
+         ```bash
+         setenforce 0
+         sed -i 's/^SELINUX=.*/SELINUX=disabled/g' /etc/selinux/config # or just edit "/etc/selinux/config" directly
+         systemctl stop firewalld
+         systemctl disable firewalld
+
+         sestatus # Check the SELinux status
+                  # --> Before reboot, it should show
+                  #     SELinux status:                 enabled
+                  #     Current mode:                   permissive
+                  # --> After reboot, it should show
+                  #     SELinux status:                 disabled
+         ```
+   3. Shut down the system, move it to the computer room, and plug in the Ethernet cable
+
+   4. Boot -> validate network
+      1. Ethernet port LED is on
+      2. Switch LED is on (green for 1 Gb/s)
+      3. ```ping 192.168.0.150```
+      4. ```ifconfig # No "virbr0" interface```
+
+
+#### 3. System setup
+1. Remove the temporary user <br>
+         ```bash
+         userdel -r tmp_account
+         ```
+2. NFS client
+   1. Auto mount
+         ```bash
+         scp 192.168.0.150:/work1/shared/eureka/etc/hosts /etc/hosts
+         ssh eureka00 cat /work1/shared/eureka/etc/fstab >> /etc/fstab
+         ```
+   2. Create folders <br>
+         ```bash
+         mkdir /software /work1 /project /projectX /projectY /projectZ
+         ```
+   3. Check the accessibility of the target NFS servers:
+         ```bash
+         showmount -e eureka00   # /software 192.168.0.0/24
+
+         showmount -e tumaz      # /home 192.168.0.0/24
+
+         showmount -e ironman    # /volume1/gpucluster1 192.168.0.0/24
+                                 # /volume2/gpucluster2 192.168.0.0/24
+                                 # /volume3/gpucluster3 192.168.0.0/24
+
+         showmount -e eater      # /volume1/gpucluster3 192.168.0.0/24
+                                 # /volume2/gpucluster4 192.168.0.0/24
+         ```
+   4. Mount all remote folders
+         ```bash
+         mount /software; mount /home; mount /work1; mount /project; mount /projectX; mount /projectY; mount /projectZ
+
+         df # Check if all folders have been mounted
+         ```
+3. CUDA
+   1. Set the text mode as default (since the NVIDIA driver cannot be installed while X window is running)
+         ```bash
+         systemctl set-default multi-user.target
+         ```
+       Check it with
+         ```bash
+         systemctl get-default   # It should show "multi-user.target" instead of "graphical.target"
+         ```
+   2. Reboot
+
+   3. Install EPEL and ELRepo
+         ```bash
+         # [Optional] yum may fail due to incorrect local system time (which causes failure of certification)
+         #            --> Solution 1: reset system time directly with, for example, 'date -s "2020-03-22 19:06:26"'
+         #            --> Solution 2: enable NTP by following step 3-(5) below
+
+         yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+         yum -y install https://www.elrepo.org/elrepo-release-7.0-4.el7.elrepo.noarch.rpm
+         ```
+   4. Install dkms
+         ```bash
+         yum -y install dkms
+         ```
+   5. Disable the display driver "nouveau"
+      1. Add the following line to the end of "GRUB_CMDLINE_LINUX" in "/etc/default/grub"
+         ```bash
+         rd.driver.blacklist=nouveau nouveau.modeset=0
+         ```
+           Alternatively, one can simply copy it from
+         ```bash
+         cp /work1/shared/eureka/etc/grub /etc/default/grub
+         ```
+      2. Execute the following
+         ```bash
+         grub2-mkconfig -o /boot/grub2/grub.cfg
+
+         echo "blacklist nouveau"         >> /etc/modprobe.d/blacklist.conf
+         echo "options nouveau modeset=0" >> /etc/modprobe.d/blacklist.conf
+
+         mv /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r)-nouveau.img
+         dracut /boot/initramfs-$(uname -r).img $(uname -r)
+         grub2-mkconfig -o /boot/grub2/grub.cfg
+         ```
+      3. Reboot
+
+      4. Verify that the nouveau driver is not loaded
+         ```bash
+         lsmod | grep nouveau # It should print nothing
+         ```
+   6. Install the CUDA driver
+      1. Install with
+         ```bash
+         sh /work1/shared/eureka/package/cuda/cuda_10.2.89_440.33.01_linux.run --silent --driver
+         ```
+      2. Validate with
+         ```bash
+         cat /proc/driver/nvidia/version # NVIDIA driver: 440.33.01; gcc: 4.8.5
+         ```
+      3. Copy initialization scripts
+         ```bash
+         cp /work1/shared/eureka/init_script/*.sh  /etc/profile.d/
+         cp /work1/shared/eureka/init_script/*.csh /etc/profile.d/
+
+         cp /work1/shared/eureka/etc/rc.local /etc/rc.d/
+         chmod +x /etc/rc.d/rc.local
+         ```
+
+      4. Reboot
+
+      5. Validate the following
+         ```bash
+         nvidia-smi -q | grep Persistence      # Enabled
+         nvidia-smi -q | grep "Driver Version" # 440.33.01
+         nvidia-smi -q | grep "CUDA Version"   # 10.2
+         nvidia-smi -q | grep "Compute Mode"   # Exclusive_Process
+
+         ps -ef | grep mps # nvidia-cuda-mps-control -d
+         ```
+
+4. NIS client
+   1. Install
+         ```bash
+         yum -y install ypbind
+         ```
+   2. Configure
+         ```bash
+         setup # [Authentication configuration] -> [Use NIS]
+         ```
+         ```
+            Domain: tumaz.gpucluster.calab
+            IP: tumaz
+         ```
+         ```bash
+         systemctl is-enabled ypbind # enabled
+         ```
+   3. Do not create the perl5 directory by setting "PERL_HOMEDIR=0" in
+         ```bash
+         /etc/profile.d/perl-homedir.sh
+         ```
+   4. Reboot
+
+   5. Validate the following
+         ```bash
+         yptest         # "1 tests failed"
+                        # "Test 9: yp_all" should list all accounts
+                        # "Test 3" may fail with the message "WARNING: No such key in map (Map passwd.byname, key nobody)"
+         ypwhich        # tumaz.gpucluster.calab
+
+         ls -l /home    # Show correct user and group names instead of just UID and GID
+
+         # Log in using an existing user account
+         ```
+
+5. NTP client <br>
+         ```bash
+         yum -y install ntp
+         systemctl start ntpd
+         systemctl enable ntpd
+         systemctl is-enabled ntpd # enabled
+         ```
+
+6. TORQUE
+   1. Install the required packages
+         ```bash
+         yum -y install tcl-devel tk-devel
+         ```
+
+   2. Install torque
+         ```bash
+         cd /work1/shared/eureka/package/torque/src/torque-3.0.6
+         # WARNING: do NOT run "Fish_Install.sh" in parallel (i.e., install one node at a time)
+         sh Fish_Install.sh >& log.eurekaXX
+         cd ../../etc
+         cp pbs /etc/init.d/
+         # Login node only: edit "pbs.conf" to set "start_server=1" and "start_mom=0"
+         cp pbs.conf /etc/
+         cp nodes /var/spool/TORQUE/server_priv/nodes
+         systemctl enable pbs
+         source /etc/profile.d/torque.sh
+         cd ../src/torque-3.0.6/
+         ./torque.setup root
+         killall pbs_server
+         systemctl start pbs # This error message is fine: "LOG_ERROR::No such file or directory (2) in read_config, fstat: config"
+         systemctl status pbs
+         ```
+
+7. InfiniBand
+   1. Install driver
+
+      Follow "InstallationGuide_InfiniBand.txt" --> "ADAPTOR" --> "Install Driver"
+
+   2. [Ref] Hardware list
+
+      Adaptor: MCX555A-ECAT <br>
+               ConnectX®-5 VPI adapter card, EDR IB (100Gb/s) and 100GbE, <br>
+               single-port QSFP28, PCIe3.0 x16, tall bracket <br>
+
+      Switch:  MSB7800-ES2F <br>
+               Switch-IB(TM) 2 based EDR InfiniBand 1U Switch, 36 QSFP28 <br>
+               ports, 2 Power Supplies (AC), x86 dual core, standard depth, P2C <br>
+               airflow, Rail Kit <br>
+
+8. Miscellaneous setup
+   1. "sensors"
+         ```bash
+         yum -y install lm_sensors
+
+        # sensors-detect --auto # skip this since it could be dangerous; see WARNING in “man sensors-detect”
+
+         sensors # Verify that the reading of "temp1" under "k10temp-pci-XXXX" is normal (~50C)
+                 # Ref: https://hwmon.wiki.kernel.org/device_support_status_a_c
+                 #      https://www.guru3d.com/articles-pages/amd-ryzen-threadripper-2950x-review,8.html
+                 # I **guess** temp1 is Tctl and thus Tdie=temp1-offset, where offset=27C, is the correct temperature
+                 # to be compared with the CPU critical temperature
+         ```
+
+   2. "gnuplot", "htop"
+         ```bash
+         yum -y install gnuplot htop
+         ```
+
+   3. ssh without password for the root
+         ```bash
+         cd /work1/shared/eureka/ssh_root/
+         cp authorized_keys id_rsa* /root/.ssh/
+
+         # Verification
+         ssh eureka00   # "yes" to "continue connecting"
+         ssh eurekaXX   # "yes" to "continue connecting"
+         exit
+         exit
+         ```
+   4. Intel compiler
+         ```bash
+         cd /opt
+         ln -s /software/intel
+         rm -rf ./rh # not related to Intel, actually
+         ```
+
+9. Python <br>
+
+         ```bash
+         # install packages
+         sh /work1/shared/eureka/package/python/install-packages.sh
+         # [Optional] If the installation of mpi4py fails (which somehow freezes the screen and causes failure of yt after reboot),
+         # follow the steps below:
+         pip uninstall mpi4py
+         cd /usr/lib64/python2.7/site-packages
+         rm -rf yt yt-3.5.1.dist-info
+         pip install yt
+         pip install mpi4py
+
+         # check dependency
+         pip check ipython numpy cython jupyter h5py scipy astropy matplotlib yt mpi4py # No broken requirements found.
+
+         # check MPI
+         su YOUR_ACCOUNT
+         mpirun -n 16 python -m mpi4py.bench helloworld # Hello, World! I am process ? of 16 on eurekaXX.
+
+         # check yt
+         cd /tmp
+         cp -r /work1/shared/eureka/test/yt ./test-yt
+         cd test-yt
+         sh test.sh # It should generate two PNG images Data_000000_Projection_z_density.png & Data_000001_Projection_z_density.png
+         cd ..
+         rm -rf test-yt
+
+         exit
+         ```
+10. Check
+    1. NUMA
+         ```bash
+         lscpu | grep NUMA # It should show **2** NUMA nodes
+         ```
+
+    2. Memory frequency
+         ```bash
+         dmidecode -t memory | grep Speed # It should show **Speed: 2933 MT/s; Configured Memory Speed: 2933 MT/s**
+         ```
+
+    3. Queuing system and GAMER performance
+         ```bash
+         # log in to eureka00
+         su your_account
+         qsub -I -lnodes=eurekaXX:ppn=16
+         cd /tmp
+         cp -r /work1/shared/eureka/test/gamer/bin/template/ tmp-gamer
+         cd tmp-gamer
+         mpirun -map-by ppr:4:socket:pe=4 --report-bindings ./gamer
+         awk 'NR>1 {print $7}' Record__Performance # Performance should be ~4.2e7
+         cd ..
+         rm -rf ./tmp-gamer/
+         exit
+         ```
+
+    4. [Optional] CPU/GPU temperature
+         ```bash
+         /work1/shared/eureka/benchmark/temperature
+         ```
 ### Clone From Another Computer
 WIP
 
