@@ -8,16 +8,16 @@
 |:---|:---|
 | eureka00 |   |
 | eureka01 |   |
-| eureka02 | Failed x1 |
-| eureka03 | Passed x1 |
-| eureka04 | Passed x1 |
-| eureka05 | Crashed x1 |
-| eureka06 | Passed x1 |
-| eureka07 | Failed x2 <br> Passed x1 (after reboot) |
+| eureka02 | **[2020/04/07] Failed.** Inconsistent `Data_000007`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. |
+| eureka03 | [2020/04/07] Passed |
+| eureka04 | [2020/04/07] Passed |
+| eureka05 | **[2020/04/07] Crashed.** Inconsistent `Data_000005`. `ERROR : incorrect time-step (dTime_min = 0.00000000000000e+00) !!` at `Time: 1.1443741e-01 -> 1.1490857e-01,   Step:     192 ->     193,   dt_base: 4.7116380e-04`. |
+| eureka06 | [2020/04/07] Passed |
+| eureka07 | **[2020/04/05] Failed.** Inconsistent `Data_000003`. Differences in `Record__Time: Hydro_Acc` begin on the order of round-off errors. <br> **[2020/04/05] Failed.** Inconsistent `Data_000002`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. |
 | eureka08 |   |
 | eureka09 |   |
 | eureka10 |   |
-| eureka11 | Passed x1 |
+| eureka11 | [2020/04/07] Passed |
 | eureka12 |   |
 | eureka13 |   |
 | eureka14 |   |
@@ -30,16 +30,16 @@
 | eureka21 |   |
 | eureka22 |   |
 | eureka23 |   |
-| eureka24 | Failed x2 <br> Passed x1 (after reboot) |
+| eureka24 | **[2020/04/04] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> **[2020/04/04] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> [2020/04/07] Passed (after reboot) |
 | eureka25 |   |
 | eureka26 |   |
 | eureka27 |   |
 | eureka28 |   |
 | eureka29 |   |
 | eureka30 |   |
-| eureka31 | Passed x1 |
-| eureka32 | Passed x1 |
-| eureka33 | Crashed x2 |
+| eureka31 | [2020/04/07] Passed |
+| eureka32 | [2020/04/07] Passed |
+| eureka33 | **[2020/04/06] Crashed.** `ERROR : NPar_Lv_Sum (646758) != expect (646750) !` at `Time: 3.6350235e-03 -> 4.3585089e-03,   Step:       5 ->       6,   dt_base: 7.2348531e-04`. <br> **[2020/04/07] Crashed.** `ERROR : NPar_Lv_Sum (622661) != expect (622653) !!` at `Time: 7.2169275e-02 -> 7.2763142e-02,   Step:     111 ->     112,   dt_base: 5.9386715e-04`. |
 
 
 <br>
