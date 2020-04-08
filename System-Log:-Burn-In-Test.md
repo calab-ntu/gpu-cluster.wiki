@@ -1,6 +1,7 @@
 ## 2020/04/03
+
 | Node | Logs |
-|:---|:---|
+|:---:|:---|
 | eureka00 |   |
 | eureka01 |   |
 | eureka02 | Failed x1 |
