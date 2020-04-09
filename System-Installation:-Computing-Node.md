@@ -2,6 +2,11 @@
 
 Choose one of the following two approaches.
 
+* [Install From Scratch](#install-from-scratch)
+* [Clone From Another Computer](#clone-from-another-computer)
+
+***
+
 ### Install From Scratch
 #### 0. Hardware installation guide
 0. Component list: CPU, GPU, motherboard, power supply, SSD (256G), RAM (16G*8), water cooler<br>
@@ -458,6 +463,7 @@ Choose one of the following two approaches.
          ```
 ### Clone From Another Computer
 WIP
+
 
 <br>
 
