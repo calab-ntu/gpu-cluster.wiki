@@ -47,14 +47,14 @@ Choose one of the following two approaches.
    1. Reboot and `F2`
    2. `Main`: `UEFI Version`=`P1.30`
    3. `Main`:
-      1. `Total Memory`=`131072MB`<br>
+      1. `Total Memory`= 131072MB <br>
          --> If less than this number, check the missing slot(s) (e.g., `DDR4_A1`) and reinstall the RAM
       2. `Quadruple-Channel Memory Mode`
-      3. Frequency of all 8 slots should be `DDR4-2933`<br>
-         --> If the frequency is wrong, click `OC Tweaker` and set<br>
-             `Load XMP Setting` = `XMP 2.0 Profile 1`<br>
-             `DRAM Frequency`   = `DDR4-2933`
-   4. `CPU_FAN2`=`WMP`
+      3. Frequency of all 8 slots should be `DDR4-2933` <br>
+         --> If the frequency is wrong, click `OC Tweaker` and set <br>
+            * `Load XMP Setting` = `XMP 2.0 Profile 1`<br>
+            * `DRAM Frequency`   = `DDR4-2933`
+   4. `CPU_FAN2`= `WMP`
 
 4. Shut down the system
 
