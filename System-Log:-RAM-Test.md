@@ -11,14 +11,14 @@
 | eureka02 | |
 | eureka03 | |
 | eureka04 | |
-| eureka05 | |
+| eureka05 | [2020/04/06]  pass (120 Hr, centOS7 boot USB) |
 | eureka06 | |
 | eureka07 | |
 | eureka08 | |
 | eureka09 | |
 | eureka10 | |
 | eureka11 | |
-| eureka12 | |
+| eureka12 | [2020/03/30]  pass (70 Hr, centOS7 boot USB) |
 | eureka13 | |
 | eureka14 | |
 | eureka15 | |
