@@ -152,8 +152,8 @@ Choose one of the following two approaches.
    4. Boot -> validate network
       1. Ethernet port LED is on
       2. Switch LED is on (green for 1 Gb/s)
-      3. ```ping 192.168.0.150```
-      4. ```ifconfig # No "virbr0" interface```
+      3. `ping 192.168.0.150`
+      4. `ifconfig`:  No "virbr0" interface
 
 
 #### 3. System setup
@@ -399,7 +399,6 @@ Choose one of the following two approaches.
 
 9. Python <br>
 
-         ```bash
          # install packages
          sh /work1/shared/eureka/package/python/install-packages.sh
          # [Optional] If the installation of mpi4py fails (which somehow freezes the screen and causes failure of yt after reboot),
@@ -426,7 +425,7 @@ Choose one of the following two approaches.
          rm -rf test-yt
 
          exit
-         ```
+
 10. Check
     1. NUMA
          ```bash
