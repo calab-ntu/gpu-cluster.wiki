@@ -73,19 +73,18 @@ Choose one of the following two approaches.
    1. `LANGUAGE`: `English (United States)`
    2. `DATE & TIME`: `Asia, Taipei`
    3. `SOFTWARE SELECTION`: `Development and Creative Workstation`
-      1. Computing node: <br>
-         - [x] Additional Development <br>
-         - [x] Compatibility Libraries <br>
-         - [x] Development Tools <br>
-         - [x] Emacs <br>
-         - [x] File and Storage Server <br>
-         - [x] Hardware Monitoring Utilities <br>
-         - [x] Infiniband Support <br>
-         - [x] Legacy X Window System Compatibility <br>
-         - [x] Network File System Client <br>
-         - [x] Platform Development <br>
-         - [x] Python <br>
-         - [x] Technical Writing
+      - [x] Additional Development <br>
+      - [x] Compatibility Libraries <br>
+      - [x] Development Tools <br>
+      - [x] Emacs <br>
+      - [x] File and Storage Server <br>
+      - [x] Hardware Monitoring Utilities <br>
+      - [x] Infiniband Support <br>
+      - [x] Legacy X Window System Compatibility <br>
+      - [x] Network File System Client <br>
+      - [x] Platform Development <br>
+      - [x] Python <br>
+      - [x] Technical Writing
    4. `INSTALLATION DESTINATION`:
       1. Select `INTEL SSD`
       2. `Partitioning` -> `I will configure partitioning` -> `Done` -> `Click here to create them automatically` <br>
