@@ -15,7 +15,7 @@ Choose one of the following two approaches.
     1. Plug-in two (6+2)-pin power cables
     2. Install on the PCIe x16 slot *closest* to RAM
     3. Remove the protective film on the back of GPU and repaste the NTU property tag
-    4. Verify that the GPU BIOS hardware switch is set to “P MODE” (performance) instead of “Q MODE” (quiet)
+    4. Verify that the GPU BIOS hardware switch is set to `P MODE` (performance) instead of `Q MODE` (quiet)
 3. Power cable: use the one shipped together with the power supply
 4. Water cooler
    1. Cooling fan orientation: consistent with other nodes
@@ -34,44 +34,38 @@ Choose one of the following two approaches.
 
 #### 1. Set up BIOS (UEFI)
 1. Update BIOS to 1.30
-   1. Install the USB stick "Packages"
+   1. Install the USB stick `Packages`
    2. Press F2 during boot
-   3. "Tool" -> "Instant Flash" -> It should automatically find the file "\bios\X399PGH1.30"
-       -> "Update" (use Tab to switch)
+   3. `Tool` -> `Instant Flash` -> It should automatically find the file `\bios\X399PGH1.30`
+       -> `Update` (use Tab to switch)
 
 2. Enable NUMA
-   1. Reboot and F2
-   2. "Advanced" -> "AMD CBS" -> "DF Common Options" -> "Memory interleaving" -> "Channel"
+   1. Reboot and `F2`
+   2. `Advanced` -> `AMD CBS` -> `DF Common Options` -> `Memory interleaving` -> `Channel`
 
 3. Verification
-   1. Reboot and F2
-   2. "Main": "UEFI Version"="P1.30"
-   3. "Main":
-      1. "Total Memory"="131072MB"<br>
-         --> If less than this number, check the missing slot(s) (e.g., "DDR4_A1") and reinstall the RAM
-      2. "Quadruple-Channel Memory Mode"
-      3. Frequency of all 8 slots should be "DDR4-2933"<br>
-         --> If the frequency is wrong, click "OC Tweaker" and set<br>
-             "Load XMP Setting" = "XMP 2.0 Profile 1"<br>
-             "DRAM Frequency"   = "DDR4-2933"
-   4. "CPU_FAN2"="WMP"
+   1. Reboot and `F2`
+   2. `Main`: `UEFI Version`=`P1.30`
+   3. `Main`:
+      1. `Total Memory`=`131072MB`<br>
+         --> If less than this number, check the missing slot(s) (e.g., `DDR4_A1`) and reinstall the RAM
+      2. `Quadruple-Channel Memory Mode`
+      3. Frequency of all 8 slots should be `DDR4-2933`<br>
+         --> If the frequency is wrong, click `OC Tweaker` and set<br>
+             `Load XMP Setting` = `XMP 2.0 Profile 1`<br>
+             `DRAM Frequency`   = `DDR4-2933`
+   4. `CPU_FAN2`=`WMP`
 
 4. Shut down the system
 
 
 
 #### 2. Install CentOS 7
-1. Install the following items on the motherboard:
-   1. NVIDIA RTX 2080 Super GPU:
-      1. Plug in two (6+2)-pin power cables
-      2. Install on the PCIe x16 slot **closest** to RAM
-      3. Remove the protective film on the back of GPU and repaste the NTU property tag
-      4. Verify that the GPU BIOS hardware switch is set to "P MODE" (performance) instead of "Q MODE" (quiet)
-   2. USB stick "CentOS"
+1. Install USB stick `CentOS`
 
 2. Turn on the computer and press F2 to go to the BIOS
-   1. "Boot" -> "Boot Option #1" -> "UEFI: KingstonDataTraveler 3.0 Partition 2"
-   3. "Exit" -> "Save Changes and Exit"
+   1. `Boot` -> `Boot Option #1` -> `UEFI: KingstonDataTraveler 3.0 Partition 2`
+   3. `Exit` -> `Save Changes and Exit`
 
 3. "Test this media & install CentOS 7"
 
@@ -96,9 +90,9 @@ Choose one of the following two approaches.
       1. Select "INTEL SSD"
       2. "Partitioning" -> "I will configure partitioning" -> "Done" -> "Click here to create them automatically" <br>
             -> Verify that the total space is about 256 GB (238.47 GiB in my test) <br>
-            -> "/home": click "-" to remove it since we will mount a remote home <br>
-               "/": "221 GiB" <br>
-               "swap": "16 GiB" <br>
+            -> `/home`: click "-" to remove it since we will mount a remote home <br>
+               `/`: "221 GiB" <br>
+               `swap`: "16 GiB" <br>
             -> "Done" -> "Accept Changes"
    5. "NETWORK & HOST NAME":
       1. "Ethernet" -> "ON"
@@ -123,7 +117,7 @@ Choose one of the following two approaches.
       uname -r # 3.10.0-1062.el7.x86_64
       ```
 7. Set up network
-   1. Edit "/etc/sysconfig/network-scripts/ifcfg-XXX", where XXX is usually "enpXXX"
+   1. Edit `/etc/sysconfig/network-scripts/ifcfg-XXX`, where XXX is usually "enpXXX"
       ```
       BOOTPROTO=static
       ONBOOT=yes
@@ -132,7 +126,7 @@ Choose one of the following two approaches.
       NETMASK=255.255.255.0
       DNS1=140.112.254.4
       ```
-   2. Disable the network interface "virbr0" <br>
+   2. Disable the network interface `virbr0` <br>
        --> It prevents MPI from working properly <br>
        --> Ref: https://www.thegeekdiary.com/centos-rhel-67-how-to-disable-or-delete-virbr0-interface/ <br>
          ```bash
@@ -158,7 +152,7 @@ Choose one of the following two approaches.
       1. Ethernet port LED is on
       2. Switch LED is on (green for 1 Gb/s)
       3. `ping 192.168.0.150`
-      4. `ifconfig`:  No "virbr0" interface
+      4. `ifconfig`:  No `virbr0` interface
 
 
 #### 3. System setup
@@ -219,8 +213,8 @@ Choose one of the following two approaches.
          ```bash
          yum -y install dkms
          ```
-   5. Disable the display driver "nouveau"
-      1. Add the following line to the end of "GRUB_CMDLINE_LINUX" in "/etc/default/grub"
+   5. Disable the display driver `nouveau`
+      1. Add the following line to the end of `GRUB_CMDLINE_LINUX` in `/etc/default/grub`
          ```bash
          rd.driver.blacklist=nouveau nouveau.modeset=0
          ```
@@ -291,7 +285,7 @@ Choose one of the following two approaches.
          ```bash
          systemctl is-enabled ypbind # enabled
          ```
-   3. Do not create the perl5 directory by setting "PERL_HOMEDIR=0" in
+   3. Do not create the perl5 directory by setting `PERL_HOMEDIR=0` in
          ```bash
          /etc/profile.d/perl-homedir.sh
          ```
@@ -345,7 +339,7 @@ Choose one of the following two approaches.
 7. InfiniBand
    1. Install driver
 
-      Follow [[System Installation: InfiniBand | System Installation: InfiniBand ]] --> "ADAPTOR" --> "Install Driver" <br>
+      Follow [[System Installation: InfiniBand | System Installation: InfiniBand ]] --> `ADAPTOR` --> `Install Driver` <br>
       
 
    2. [Ref] Hardware list
