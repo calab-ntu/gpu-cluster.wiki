@@ -35,7 +35,7 @@ Choose one of the following two approaches.
 #### 1. Set up BIOS (UEFI)
 1. Update BIOS to 1.30
    1. Install the USB stick `Packages`
-   2. Press F2 during boot
+   2. Press `F2` during boot
    3. `Tool` -> `Instant Flash` -> It should automatically find the file `\bios\X399PGH1.30`
        -> `Update` (use Tab to switch)
 
@@ -63,53 +63,53 @@ Choose one of the following two approaches.
 #### 2. Install CentOS 7
 1. Install USB stick `CentOS`
 
-2. Turn on the computer and press F2 to go to the BIOS
+2. Turn on the computer and press `F2` to go to the BIOS
    1. `Boot` -> `Boot Option #1` -> `UEFI: KingstonDataTraveler 3.0 Partition 2`
    3. `Exit` -> `Save Changes and Exit`
 
-3. "Test this media & install CentOS 7"
+3. `Test this media & install CentOS 7`
 
 4. Installation summary:
-   1. "LANGUAGE": "English (United States)"
-   2. "DATE & TIME": "Asia, Taipei"
-   3. "SOFTWARE SELECTION": "Development and Creative Workstation"
+   1. `LANGUAGE`: `English (United States)`
+   2. `DATE & TIME`: `Asia, Taipei`
+   3. `SOFTWARE SELECTION`: `Development and Creative Workstation`
       1. Computing node: <br>
-         "Additional Development" <br>
-         "Compatibility Libraries" <br>
-         "Development Tools" <br>
-         "Emacs" <br>
-         "File and Storage Server" <br>
-         "Hardware Monitoring Utilities" <br>
-         "Infiniband Support" <br>
-         "Legacy X Window System Compatibility" <br>
-         "Network File System Client" <br>
-         "Platform Development" <br>
-         "Python" <br>
-         "Technical Writing"
-   4. "INSTALLATION DESTINATION":
-      1. Select "INTEL SSD"
-      2. "Partitioning" -> "I will configure partitioning" -> "Done" -> "Click here to create them automatically" <br>
+         - [x] Additional Development <br>
+         - [x] Compatibility Libraries <br>
+         - [x] Development Tools <br>
+         - [x] Emacs <br>
+         - [x] File and Storage Server <br>
+         - [x] Hardware Monitoring Utilities <br>
+         - [x] Infiniband Support <br>
+         - [x] Legacy X Window System Compatibility <br>
+         - [x] Network File System Client <br>
+         - [x] Platform Development <br>
+         - [x] Python <br>
+         - [x] Technical Writing
+   4. `INSTALLATION DESTINATION`:
+      1. Select `INTEL SSD`
+      2. `Partitioning` -> `I will configure partitioning` -> `Done` -> `Click here to create them automatically` <br>
             -> Verify that the total space is about 256 GB (238.47 GiB in my test) <br>
-            -> `/home`: click "-" to remove it since we will mount a remote home <br>
-               `/`: "221 GiB" <br>
-               `swap`: "16 GiB" <br>
-            -> "Done" -> "Accept Changes"
-   5. "NETWORK & HOST NAME":
-      1. "Ethernet" -> "ON"
-      2. "Host name" (on the bottom left corner): "eurekaXX" -> "Apply"
-   6. After finishing (a)-(e) above, press "Begin Installation"
+            -> `/home`: click `-` to remove it since we will mount a remote home <br>
+               `/`: 221 GiB <br>
+               `swap`: 16 GiB <br>
+            -> `Done` -> `Accept Changes`
+   5. NETWORK & HOST NAME:
+      1. `Ethernet` -> `ON`
+      2. `Host name` (on the bottom left corner): eurekaXX -> `Apply`
+   6. After finishing (a)-(e) above, press `Begin Installation`
        (ignore the warning about SMT)
    7. Set root password
 
 5. The installation will take ~10 min
-   1. "Reboot" -> Accept the EULA agreement -> "FINISH CONFIGURATION"
-   2. "Location Services": "OFF"<br>
-       "Time Zone": "Taipei, Taiwan"<br>
-       "Connect Your Online Accounts": "Skip"<br>
-       "About You": (this account will be removed later)<br>
-         "Full Name": tmp_account<br>
-         "Username":  tmp_account<br>
-         "Password":  ********<br>
+   1. Reboot -> Accept the EULA agreement -> `FINISH CONFIGURATION`
+   2. `Location Services`: OFF <br>
+       `Time Zone`: `Taipei, Taiwan` <br>
+       `Connect Your Online Accounts`: `Skip` <br>
+       `About You`: (this account will be removed later) <br>
+         `Full Name`: tmp_account <br>
+         `Username`:  tmp_account <br>
+         `Password`:  ******** <br>
    3. Unplug the USB stick
 
 6. Validate kernel (switch to root)
