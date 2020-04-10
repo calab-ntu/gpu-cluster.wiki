@@ -52,6 +52,7 @@
 |:---|:---|
 | 2020/04/05, 13:04 | Switch to `testq` on nodes 02, 03, 04, 06, 07, 11, 24, 31, 32 for the burn-in test. |
 | 2020/04/06, 12:27 | Install `dulwich`. |
+| 2020/04/10, 18:19 | Replace power strips on nodes "03, 05, 06 (strip 03)", "14, 15, 16 (strip 11)", and "24, 25, 26 (strip 07)". |
 | 2020/04/10, 20:10 | Install `ffmpeg`. |
 
 
