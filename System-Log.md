@@ -14,10 +14,10 @@
 | eureka03 |  | * Failure count: 0 |
 | eureka04 |  | * Failure count: 0 |
 | eureka05 | [2020/04/06] Memory test passes (120Hr). <br> [2020/04/06] Marked online with the `testq` queue. | * Failure count: 1 <br> * Burn-in test failed |
-| eureka06 |  | * Failure count: 0 |
+| eureka06 | **[2020/04/11] Down unexpectedly.** | * Failure count: 1 |
 | eureka07 |  | * Failure count: 0 <br> * Large CPU temperature oscillation <br> * Burn-in test failed |
 | eureka08 |  | * Failure count: 0 |
-| eureka09 |  | * Failure count: 0 |
+| eureka09 | **[2020/04/11] Down unexpectedly.** | * Failure count: 1 |
 | eureka10 |  | * Failure count: 0 <br> * Large CPU temperature oscillation |
 | eureka11 |  | *** Failure count: 4** |
 | eureka12 |  | * Failure count: 0 <br> * Freeze frequently before switching CPU with eureka33 |
