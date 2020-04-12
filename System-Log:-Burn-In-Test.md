@@ -22,7 +22,7 @@
 | eureka13 |   |
 | eureka14 |   |
 | eureka15 |   |
-| eureka16 | **[2020/04/11] Failed (after power strip replacement).** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. |
+| eureka16 | **[2020/04/11] Failed (after power strip replacement).** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000003`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors.|
 | eureka17 |   |
 | eureka18 |   |
 | eureka19 |   |
