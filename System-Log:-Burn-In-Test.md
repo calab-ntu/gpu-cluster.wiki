@@ -34,7 +34,7 @@
 | eureka25 |   |
 | eureka26 |   |
 | eureka27 |   |
-| eureka28 | **[2020/04/12] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. |
+| eureka28 | **[2020/04/12] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. |
 | eureka29 |   |
 | eureka30 |   |
 | eureka31 | [2020/04/07] Passed |
