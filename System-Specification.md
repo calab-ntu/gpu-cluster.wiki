@@ -84,7 +84,9 @@
 * **1000W-V**: coolermaster v1000
 
 ### PS (Power Strip)
-
+* **03**: SUNBOX SPME3008P-L6
+* **07**: SUNBOX SPME3008P-L6
+* **11**: SUNBOX SPME3008P-L6
 
 <br>
 
