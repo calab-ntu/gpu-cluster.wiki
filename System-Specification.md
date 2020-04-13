@@ -84,9 +84,9 @@
 * **1000W-V**: coolermaster v1000
 
 ### PS (Power Strip)
-* **03**: SUNBOX SPME3008P-L6
-* **07**: SUNBOX SPME3008P-L6
-* **11**: SUNBOX SPME3008P-L6
+* **03**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
+* **07**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
+* **11**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
 
 <br>
 
