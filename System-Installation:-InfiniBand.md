@@ -5,8 +5,7 @@
 
 #### Install Driver
 
-0. Ref
-   https://docs.mellanox.com/display/OFEDv501000
+0. Ref: https://docs.mellanox.com/display/OFEDv501000
 
 
 1. Check hardware
