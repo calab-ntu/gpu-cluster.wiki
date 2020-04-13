@@ -20,7 +20,7 @@
 | eureka11 | [2020/04/07] Passed |
 | eureka12 |   |
 | eureka13 |   |
-| eureka14 |   |
+| eureka14 | [2020/04/13] Passed |
 | eureka15 |   |
 | eureka16 | **[2020/04/11] Failed (after power strip replacement).** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000003`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000002`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. |
 | eureka17 |   |
@@ -28,10 +28,10 @@
 | eureka19 |   |
 | eureka20 |   |
 | eureka21 |   |
-| eureka22 |   |
+| eureka22 | [2020/04/13] Passed |
 | eureka23 |   |
 | eureka24 | **[2020/04/04] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> **[2020/04/04] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> [2020/04/07] Passed (after reboot) <br> **[2020/04/11] Failed (after power strip replacement).** Inconsistent `Data_000002`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. |
-| eureka25 |   |
+| eureka25 | [2020/04/13] Passed |
 | eureka26 |   |
 | eureka27 |   |
 | eureka28 | **[2020/04/12] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. |
