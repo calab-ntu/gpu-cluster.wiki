@@ -504,7 +504,7 @@
       no configure                     # to exit the "Config" mode
       ```
 
-#### Refernce
+#### Reference
 * General: <br>
    https://docs.mellanox.com/display/SB77X0EDR <br>
    https://www.mellanox.com/related-docs/user_manuals/1U_HW_QSG_SB7700.pdf <br>
