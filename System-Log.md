@@ -19,11 +19,11 @@
 | eureka08 |  | * Failure count: 0 |
 | eureka09 | **[2020/04/11] Down unexpectedly.** <br>[2020/04/13] Check PSU line connection was good and reboot. <br>[2020/04/13] Correct `BOOTPROTO` in `/etc/sysconfig/network-scripts/ifcfg-enp4s0` from `dhcp` to `static`. Not sure if it was related to the system crash on 04/11 but note that only nodes 06 and 09 had this incorrect network setup and both nodes crashed on 04/11). | * Failure count: 1 |
 | eureka10 |  | * Failure count: 0 <br> * Large CPU temperature oscillation |
-| eureka11 |  | *** Failure count: 4** |
+| eureka11 |  | * **Failure count: 4** |
 | eureka12 |  | * Failure count: 0 <br> * Freeze frequently before switching CPU with eureka33 |
 | eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help. Reset BIOS didn't help** | * Failure count: 1 |
 | eureka14 |  | * Failure count: 1 |
-| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. | *** Failure count: 3** |
+| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. | * **Failure count: 3** |
 | eureka16 | **[2020/04/01] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | * Failure count: 2 |
 | eureka17 |  | * Failure count: 0 |
 | eureka18 |  | * Failure count: 0 |
@@ -33,7 +33,7 @@
 | eureka22 |  | * Failure count: 0 |
 | eureka23 |  | * Failure count: 1 |
 | eureka24 | **[2020/03/??] IB port_rcv_errors overflow.** `ibdiagnet` shows `port_rcv_errors : 65535 (overflow)`. | * Failure count: 1 <br> * Burn-in test failed |
-| eureka25 | **[2020/04/02] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. <br> **[2020/04/07] Down unexpectedly. Marked offline** | *** Failure count: 3** |
+| eureka25 | **[2020/04/02] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. <br> **[2020/04/07] Down unexpectedly. Marked offline** | * **Failure count: 3** |
 | eureka26 |  | * Failure count: 1 |
 | eureka27 |  | * Failure count: 0 |
 | eureka28 |  | * Failure count: 0 |
