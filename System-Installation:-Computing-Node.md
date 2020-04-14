@@ -455,7 +455,107 @@ Choose one of the following two approaches.
          /work1/shared/eureka/benchmark/temperature
          ```
 ### Clone From Another Computer
-WIP
+
+#### For the source machine, installed centos 7 successfully.
+> Boot this machine with Ubuntu Live USB
+
+1. Show all the disk found on this machine
+   `lsblk`
+
+2. Make the mount point
+   ```bash
+   mkdir /mnt/slash
+   mkdir /mnt/boot
+   mkdir /mnt/boot_efi #if the successful installed centos 7 has
+   mkdir /mnt/usb
+   ```
+
+3. Mount centos 7 on the /mnt in Ubuntu Live USB
+4. Mount the root , since it is LV(logical volume) , required more cared
+   ```bash
+   lvscan 			# scan lv are to be fount 
+   vgchange -ay	# activate this lvm volume (if not activated) , so that we can mount
+   lvscan
+   mount /dev/centos/root /mnt/slash
+   ```
+
+5. Mount Centos 7 /boot and /boot/efi (if has) , on the /mnt in Ubuntu Live USB
+   ```bash
+   mount /dev/nvme0n1p1 /mnt/boot_efi
+   mount /dev/nvme0n1p2 /mnt/boot
+   ```
+
+6. Clone each partition inside the mounted USB
+   ```bash
+   cd /mnt/usb
+   mkdir slash
+   mkdir boot
+   mkdir boot_efi
+   rsync -avHX /mnt/slash/ /mnt/usb/slash/		    		# Clone the root, may take a while
+   rsync -avHX /mnt/boot_efi/ /mnt/usb/boot_efi/			# Clone the /boot/efi (if has)
+   rsync -avHX /mnt/boot/ /mnt/usb/boot/					# Clone the /boot
+   ```
+
+7. Unmount the usb
+   ```bash
+   umount /mnt/usb			# Might take a while
+   umount /mnt/slash
+   umount /mnt/boot
+   umount /mnt/boot_efi
+   ```
+
+#### For the target machine, centos 7 not installed yet
+> (Boot with Ubuntu Live USB), NOT TESTED YET
+
+1. Using GParted, to partition the (target) disk, should be the same as (source) disk
+   ```
+   boot
+   boot efi
+   centos
+   swap
+   ```
+
+2. Mount the ssd to Ubuntu Live USB
+   ```bash
+   mkdir /mnt/slash
+   mkdir /mnt/boot
+   mkdir /mnt/boot_efi (if the successful installed centos 7 has)
+   mkdir /mnt/usb
+
+   mount ... # same steps as mounting the source , mount (target)ssd and the usb
+   ```
+
+3. Clone the OS for each partition from the usb to ssd
+   ```bash
+   rsync -avHX /mnt/usb/slash/ /mnt/slash/
+   rsync -avHX /mnt/usb/boot/ /mnt/boot/
+   rsync -avHX /mnt/usb/boot_efi/ /mnt/boot_efi/
+   ```
+
+4. Change the UUID in /etc/fstab file on the target machine
+   ```bash
+   ls -l /dev/disk/by-uuid				# ways to view the disk UUID
+   blkid /dev/sdaX						# ways to view the disk UUID, but I think should change to 
+									"blkid /dev/centos/root" , since that's how we 
+   mount it.
+   vim /mnt/slash/etc/fstab			# Since we mount the centos root (ssd) at /mnt/slash/
+   ```
+
+5. Reinstall Grub
+   ```bash
+   mount --bind /proc /mnt/slash/proc   # Bind mount some system directories needed by grub
+   mount --bind /sys  /mnt/slash/sys
+   mount --bind /dev  /mnt/slash/dev
+   mount --bind /run  /mnt/slash/run
+
+   chroot /mnt/slash                    # Change the root environment, so that we can call grub install 
+   inside                               # the migrated system (now, the target system)
+
+   grub-install /dev/sda                # Probably should change to "grub-install /dev/centos/root" , since that's how we mount it.
+   update-grub
+   ```
+
+6. Done, reboot the target machine!
 
 
 <br>
