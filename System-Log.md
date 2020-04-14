@@ -21,7 +21,7 @@
 | eureka10 |  | * Failure count: 0 <br> * Large CPU temperature oscillation |
 | eureka11 |  | *** Failure count: 4** |
 | eureka12 |  | * Failure count: 0 <br> * Freeze frequently before switching CPU with eureka33 |
-| eureka13 |  | * Failure count: 0 |
+| eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help.** | * Failure count: 0 |
 | eureka14 |  | * Failure count: 1 |
 | eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. | *** Failure count: 3** |
 | eureka16 | **[2020/04/01] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | * Failure count: 2 |
