@@ -8,17 +8,17 @@
 |:---|:---|
 | eureka00 | |
 | eureka01 | |
-| eureka02 | |
-| eureka03 | |
-| eureka04 | |
-| eureka05 | [2020/04/06]  pass (120 Hr, centOS7 boot USB) |
-| eureka06 | |
-| eureka07 | |
+| eureka02 | [2020/04/10] failed (66 Hr, centOS7 boot USB) |
+| eureka03 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
+| eureka04 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
+| eureka05 | [2020/04/06]  passed (120 Hr, centOS7 boot USB) <br> [2020/04/10] failed (44 Hr, Memtest86)|
+| eureka06 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
+| eureka07 | [2020/04/10] passed (49 Hr, centOS7 boot USB) |
 | eureka08 | |
 | eureka09 | |
 | eureka10 | |
-| eureka11 | |
-| eureka12 | [2020/03/30]  pass (70 Hr, centOS7 boot USB) |
+| eureka11 | [2020/04/10] failed (66 Hr, centOS7 boot USB) |
+| eureka12 | [2020/03/30]  passed (70 Hr, centOS7 boot USB) |
 | eureka13 | |
 | eureka14 | |
 | eureka15 | |
@@ -30,16 +30,16 @@
 | eureka21 | |
 | eureka22 | |
 | eureka23 | |
-| eureka24 | |
+| eureka24 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka25 | |
 | eureka26 | |
 | eureka27 | |
 | eureka28 | |
 | eureka29 | |
 | eureka30 | |
-| eureka31 | |
-| eureka32 | |
-| eureka33 | |
+| eureka31 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
+| eureka32 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
+| eureka33 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 
 
 <br>
