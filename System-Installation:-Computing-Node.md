@@ -459,7 +459,7 @@ Choose one of the following two approaches.
 #### For the source machine, installed centos 7 successfully.
 > Boot this machine with Ubuntu Live USB
 
-1. Show all the disk found on this machine
+1. Show all the disk found on this machine <br>
    `lsblk`
 
 2. Make the mount point
@@ -470,7 +470,7 @@ Choose one of the following two approaches.
    mkdir /mnt/usb
    ```
 
-3. Mount centos 7 on the /mnt in Ubuntu Live USB
+3. Mount centos 7 on the `/mnt` in Ubuntu Live USB
 4. Mount the root , since it is LV(logical volume) , required more cared
    ```bash
    lvscan 			# scan lv are to be fount 
@@ -479,7 +479,7 @@ Choose one of the following two approaches.
    mount /dev/centos/root /mnt/slash
    ```
 
-5. Mount Centos 7 /boot and /boot/efi (if has) , on the /mnt in Ubuntu Live USB
+5. Mount Centos 7 `/boot` and `/boot/efi` (if has) , on the `/mnt` in Ubuntu Live USB
    ```bash
    mount /dev/nvme0n1p1 /mnt/boot_efi
    mount /dev/nvme0n1p2 /mnt/boot
@@ -532,7 +532,7 @@ Choose one of the following two approaches.
    rsync -avHX /mnt/usb/boot_efi/ /mnt/boot_efi/
    ```
 
-4. Change the UUID in /etc/fstab file on the target machine
+4. Change the UUID in `/etc/fstab` file on the target machine
    ```bash
    ls -l /dev/disk/by-uuid				# ways to view the disk UUID
    blkid /dev/sdaX						# ways to view the disk UUID, but I think should change to 
