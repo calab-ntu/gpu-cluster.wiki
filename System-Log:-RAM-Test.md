@@ -17,7 +17,7 @@
 | eureka08 | |
 | eureka09 | |
 | eureka10 | |
-| eureka11 | [2020/04/10] failed (66 Hr, centOS7 boot USB) |
+| eureka11 | [2020/04/10] failed (66 Hr, centOS7 boot USB) <br> [2020/04/16] test each memory individually <br> * P000155: Pass <br> * P000156: Fail <br> * P000073: Pass <br> * P000074: Pass <br> * P000157: Pass <br> * P000158: Pass <br> * P000008: Pass <br> * P000009: Pass |
 | eureka12 | [2020/03/30]  passed (70 Hr, centOS7 boot USB) |
 | eureka13 | |
 | eureka14 | |
