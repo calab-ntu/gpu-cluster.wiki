@@ -8,7 +8,7 @@
 |:---|:---|
 | eureka00 | |
 | eureka01 | |
-| eureka02 | [2020/04/10] failed (66 Hr, centOS7 boot USB) <br> [2020/04/15] test each memory individually <br> * T000364: Pass <br> * T000368: Fail <br> * P000047: Pass <br> * P000048: Pass <br> * P002249: Pass <br> * P002250: Pass <br> * P000051: Pass <br> * P000052: Pass |
+| eureka02 | [2020/04/10] failed (66 Hr, centOS7 boot USB) <br> [2020/04/15] test each memory individually <br> * T000364: Pass <br> * T000368: Fail, 86 errors occered <br> * P000047: Pass <br> * P000048: Pass <br> * P002249: Pass <br> * P002250: Pass <br> * P000051: Pass <br> * P000052: Pass |
 | eureka03 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka04 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka05 | [2020/04/06]  passed (120 Hr, centOS7 boot USB) <br> [2020/04/10] failed (6 round, Memtest86) <br> [2020/04/15] test each memory individually <br> * P000033: Pass <br> * P000034: Pass <br> * P000366: Pass <br> * P000367: Pass <br> * P000363: Pass <br> * P000358: Pass <br> * P000154: Pass <br> * P000153: Pass|
@@ -17,7 +17,7 @@
 | eureka08 | |
 | eureka09 | |
 | eureka10 | |
-| eureka11 | [2020/04/10] failed (66 Hr, centOS7 boot USB) <br> [2020/04/16] test each memory individually <br> * P000155: Pass <br> * P000156: Fail <br> * P000073: Pass <br> * P000074: Pass <br> * P000157: Pass <br> * P000158: Pass <br> * P000008: Pass <br> * P000009: Pass |
+| eureka11 | [2020/04/10] failed (66 Hr, centOS7 boot USB) <br> [2020/04/16] test each memory individually <br> * P000155: Pass <br> * P000156: Fail, 1 error occered. <br> * P000073: Pass <br> * P000074: Pass <br> * P000157: Pass <br> * P000158: Pass <br> * P000008: Pass <br> * P000009: Pass |
 | eureka12 | [2020/03/30]  passed (70 Hr, centOS7 boot USB) |
 | eureka13 | |
 | eureka14 | |
