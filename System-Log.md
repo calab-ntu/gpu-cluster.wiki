@@ -24,8 +24,8 @@
 | eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help. Reset BIOS didn't help** | * Failure count: 1 |
 | eureka14 |  | * Failure count: 1 |
 | eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. | * **Failure count: 3** |
-| eureka16 | **[2020/04/01] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | * Failure count: 2 |
-| eureka17 |  | * Failure count: 0 |
+| eureka16 | **[2020/04/01] Down unexpectedly.** <br> [2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | * Failure count: 2 |
+| eureka17 | **[2020/04/17] Down unexpectedly** <br> [2020/04/17] The connection of PSU lines are good. Boot directly. | * Failure count: 1 |
 | eureka18 |  | * Failure count: 0 |
 | eureka19 |  | * Failure count: 0 |
 | eureka20 |  | * Failure count: 0 |
