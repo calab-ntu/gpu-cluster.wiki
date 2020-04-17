@@ -162,7 +162,7 @@
       1. Host <-> Devince bandwidth ~13 GB/s.
       2. "Result = PASS"
 
-   4. **Optional** Reset the default mode to graphical.target (a.k.a. runlevel 5)
+   4. **Optional** Reset the default mode to `graphical.target` (a.k.a. runlevel 5)
       ```bash
       systemctl set-default graphical.target
       systemctl get-default # graphical.target
