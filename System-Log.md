@@ -9,7 +9,7 @@
 | Node | Logs | Issues |
 |:---|:---|:---|
 | eureka00 | **[2020/04/03] IB card is missing.** `lspci -v \| grep Mellanox` shows nothing. | * Failure count: 0 <br> * RAM frequency is 2667 instead of 2933 |
-| eureka01 |  | * Failure count: 0 |
+| eureka01 | [2020/04/20] Reboot due to GPU hang. | * Failure count: 0 |
 | eureka02 |  | * Failure count: 0 <br> * Burn-in test failed |
 | eureka03 |  | * Failure count: 0 |
 | eureka04 |  | * Failure count: 0 |
@@ -23,7 +23,7 @@
 | eureka12 |  | * Failure count: 0 <br> * Freeze frequently before switching CPU with eureka33 |
 | eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help. Reset BIOS didn't help** | * Failure count: 1 |
 | eureka14 |  | * Failure count: 1 |
-| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. | * **Failure count: 3** |
+| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. <br>[2020/04/20] Reboot due to GPU hang. | * **Failure count: 3** |
 | eureka16 | **[2020/04/01] Down unexpectedly.** <br> [2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | * Failure count: 2 |
 | eureka17 | **[2020/04/17] Down unexpectedly** <br> [2020/04/17] The connection of PSU lines are good. Boot directly. | * Failure count: 1 |
 | eureka18 |  | * Failure count: 0 |
