@@ -8,7 +8,7 @@ WIP
    2. Set boot USB as the first priority boot device.
 
 2. Start memory test
-   *  centOS7 install USB
+   *  centOS7 install USB <br>
       `Trubleshooting` -> `Run a memory test`
    *  Memtest86 USB
       1. `config` -> `CPU` -> `parallel`
