@@ -39,7 +39,7 @@
 | eureka30 | |
 | eureka31 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka32 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
-| eureka33 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
+| eureka33 | [2020/04/10] passed (66 Hr, centOS7 boot USB) <br> [2020/04/20] test each memory individually(4 rounds) <br> * P000258: Pass <br> * P000263: Pass <br> * P000262: Pass <br> * P000264: Pass <br> * P000268: Pass <br> * P000267: Pass <br> * P000452: Pass |
 
 
 <br>
