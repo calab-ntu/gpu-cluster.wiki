@@ -72,7 +72,7 @@
        ```bash
        vi /etc/group
        ```
-       replace tumaz with new group name (eg. calab)
+       replace tumaz with new group name (eg. calab) <br>
        `"tumaz:x:1000: "` --> `"calab:x:1000: "`
 
    11. `service portmap restart`
