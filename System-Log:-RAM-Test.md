@@ -22,7 +22,7 @@
 | eureka13 | |
 | eureka14 | |
 | eureka15 | |
-| eureka16 | |
+| eureka16 | [2020/04/22] test each memory individually(8 rounds) <br> * P000095: Pass <br> * P000098: Pass <br> * P000097: Pass <br> * P000096: Pass <br> * P000105: Pass <br> * P000106: Pass <br> * P000099: Pass <br> * P000100: Pass|
 | eureka17 | |
 | eureka18 | |
 | eureka19 | |
