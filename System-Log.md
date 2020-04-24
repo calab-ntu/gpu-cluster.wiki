@@ -19,7 +19,7 @@
 | eureka08 |  | * Failure count: 0 |
 | eureka09 | **[2020/04/11] Down unexpectedly.** <br>[2020/04/13] Check PSU line connection was good and reboot. <br>[2020/04/13] Correct `BOOTPROTO` in `/etc/sysconfig/network-scripts/ifcfg-enp4s0` from `dhcp` to `static`. Not sure if it was related to the system crash on 04/11 but note that only nodes 06 and 09 had this incorrect network setup and both nodes crashed on 04/11). | * Failure count: 1 |
 | eureka10 | [2020/04/21]error messages: `BUG: Bad page map in process gamer pte:8000001e2820a867 pmd:1d7e0c1067` and `NMI watchdog: BUG: soft lockup - CPU#9 stuck for 22s! [gamer:70948]`. <br> [2020/04/21] Reboot by hand. | * Failure count: 1 <br> * Large CPU temperature oscillation |
-| eureka11 | [2020/04/21] Replaced RAM which fail test by health RAM on `eureka33` | * **Failure count: 4** |
+| eureka11 | [2020/04/21] Replaced RAM which fail test by health RAM on `eureka33`. <br>**[2020/04/24] Down unexpectedly.** | * **Failure count: 5** |
 | eureka12 |  | * Failure count: 0 <br> * Freeze frequently before switching CPU with eureka33 |
 | eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help. Reset BIOS didn't help** | * Failure count: 1 |
 | eureka14 |  | * Failure count: 1 |
@@ -41,7 +41,7 @@
 | eureka30 |  | * Failure count: 0 |
 | eureka31 |  | * Failure count: 0 |
 | eureka32 | [2020/04/24] Switch from `workq` to `titanxq`. | * Failure count: 0 |
-| eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. <br> [2020/04/06] The missing Titan X GPU is back by setting `export CUDA_VISIBLE_DEVICES=0,1` in `/etc/rc.local` and reboot. <br> [2020/04/06] Marked online with the `testq` queue. Begin Burn-in test. <br> **[2020/04/06] Down unexpectedly and immediately after initiating the burn-in test.** Switch the power input to an isolated 15A plug and reboot. <br> **[2020/04/23] Down unexpectedly.** | * Failure count: 2 <br> * One memory stick is missing <br> * One memory slot malfunctioned before switching CPU with eureka12 <br> * Burn-in test failed |
+| eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. <br> [2020/04/06] The missing Titan X GPU is back by setting `export CUDA_VISIBLE_DEVICES=0,1` in `/etc/rc.local` and reboot. <br> [2020/04/06] Marked online with the `testq` queue. Begin Burn-in test. <br> **[2020/04/06] Down unexpectedly and immediately after initiating the burn-in test.** Switch the power input to an isolated 15A plug and reboot. <br> **[2020/04/23] Down unexpectedly.** <br>**[2020/04/24] Down unexpectedly.** | * Failure count: 3 <br> * One memory stick is missing <br> * One memory slot malfunctioned before switching CPU with eureka12 <br> * Burn-in test failed |
 | tumaz    |  | * Failure count: 0 |
 | ironman  |  | * Failure count: 0 |
 | eater    |  | * Failure count: 0 |
