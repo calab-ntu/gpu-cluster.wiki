@@ -17,7 +17,7 @@
 | eureka08 |   |
 | eureka09 |   |
 | eureka10 |   |
-| eureka11 | [2020/04/07] Passed |
+| eureka11 | [2020/04/07] Passed. <br>[2020/04/24] Passed (after replacing a broken RAM). |
 | eureka12 |   |
 | eureka13 |   |
 | eureka14 | [2020/04/13] Passed |
