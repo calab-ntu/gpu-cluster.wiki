@@ -29,7 +29,7 @@
 | eureka20 | |
 | eureka21 | |
 | eureka22 | |
-| eureka23 | |
+| eureka23 | [2020/04/24] Reproducible test(8 rounds) <br> * P000467: Pass <br> * P000495: Fail, 14304 errors occered <br> * P000493: Pass <br> * P000494: Pass <br> * P000469: Pass <br> * P000492: Pass <br> * P000468: Pass <br> * P000470: Pass|
 | eureka24 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka25 | |
 | eureka26 | |
