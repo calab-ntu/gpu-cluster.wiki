@@ -40,7 +40,7 @@
 | eureka29 |  | * Failure count: 1 |
 | eureka30 |  | * Failure count: 0 |
 | eureka31 |  | * Failure count: 0 |
-| eureka32 |  | * Failure count: 0 |
+| eureka32 | [2020/04/24] Switch from `workq` to `titanxq`. | * Failure count: 0 |
 | eureka33 | **[2020/03/26] One Titan X GPU is missing.** `/software/cuda/10.2/NVIDIA_CUDA-10.2_Samples/1_Utilities/deviceQuery/deviceQuery` shows `Detected 1 CUDA Capable device(s)` but `nvidia-smi -q` reports `Attached GPUs : 2`. <br> [2020/03/27] Marked offline. <br> [2020/04/06] The missing Titan X GPU is back by setting `export CUDA_VISIBLE_DEVICES=0,1` in `/etc/rc.local` and reboot. <br> [2020/04/06] Marked online with the `testq` queue. Begin Burn-in test. <br> **[2020/04/06] Down unexpectedly and immediately after initiating the burn-in test.** Switch the power input to an isolated 15A plug and reboot. <br> **[2020/04/23] Down unexpectedly.** | * Failure count: 2 <br> * One memory stick is missing <br> * One memory slot malfunctioned before switching CPU with eureka12 <br> * Burn-in test failed |
 | tumaz    |  | * Failure count: 0 |
 | ironman  |  | * Failure count: 0 |
@@ -54,6 +54,7 @@
 | 2020/04/06, 12:27 | Install `dulwich`. |
 | 2020/04/10, 18:19 | Replace power strips on nodes "03, 05, 06 (strip 03)", "14, 15, 16 (strip 11)", and "24, 25, 26 (strip 07)". |
 | 2020/04/10, 20:10 | Install `ffmpeg`. |
+| 2020/04/23, 16:50 | Upgrade `yt` from `3.5.1` to `3.6.0`. |
 
 
 ## System Testing Results
