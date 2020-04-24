@@ -29,15 +29,15 @@
 | eureka22 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1000W-S | 08      |
 | eureka23 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 08      |
 | eureka24 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 07      |
-| eureka25 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 07      |
-| eureka26 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 07      |
-| eureka27 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
-| eureka28 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
-| eureka29 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
-| eureka30 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | XX      |
+| eureka25 | C | 2080S-G       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 07      |
+| eureka26 | C | 2080S-G       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 07      |
+| eureka27 | C | 2080S-G       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
+| eureka28 | C | 2080S-G       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
+| eureka29 | C | 2080S-G       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
+| eureka30 | C | 2080S-E       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | XX      |
 | eureka31 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | XX      |
-| eureka32 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
-| eureka33 | C | TitanX-G *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
+| eureka32 | C | TitanX-G *x2*        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
+| eureka33 | C | 2080-E | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
 | tumaz    | N |               |       |    |                |       |       |         | XX      |
 | ironman  | S |               | C2538 |    |  2G            |       |       |         | 08 *x2* |
 | eater    | S |               |D-1527 |    | 16G            |       |       |         | 12 *x2* |
