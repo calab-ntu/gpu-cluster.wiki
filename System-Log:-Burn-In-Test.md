@@ -13,7 +13,7 @@
 | eureka04 | [2020/04/07] Passed |
 | eureka05 | **[2020/04/07] Crashed.** Inconsistent `Data_000005`. `ERROR : incorrect time-step (dTime_min = 0.00000000000000e+00) !!` at `Time: 1.1443741e-01 -> 1.1490857e-01,   Step:     192 ->     193,   dt_base: 4.7116380e-04`. |
 | eureka06 | [2020/04/07] Passed |
-| eureka07 | **[2020/04/05] Failed.** Inconsistent `Data_000003`. Differences in `Record__Time: Hydro_Acc` begin on the order of round-off errors. <br> **[2020/04/05] Failed.** Inconsistent `Data_000002`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. |
+| eureka07 | **[2020/04/05] Failed.** Inconsistent `Data_000003`. Differences in `Record__Time: Hydro_Acc` begin on the order of round-off errors. <br> **[2020/04/05] Failed.** Inconsistent `Data_000002`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. <br> **[2020/04/24] Failed.** Inconsistent `Data_000001`. Differences in `Record__Time: Hydro_Acc/Par_Acc` begin on the order of round-off errors. |
 | eureka08 |   |
 | eureka09 |   |
 | eureka10 |   |
