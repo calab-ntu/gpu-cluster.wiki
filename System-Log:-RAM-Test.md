@@ -22,17 +22,17 @@
 | eureka13 | |
 | eureka14 | |
 | eureka15 | |
-| eureka16 | [2020/04/22] test each memory individually(8 rounds) <br> * P000095: Pass <br> * P000098: Pass <br> * P000097: Pass <br> * P000096: Pass <br> * P000105: Pass <br> * P000106: Pass <br> * P000099: Pass <br> * P000100: Pass|
+| eureka16 | [2020/04/22] test each memory individually(8 rounds) <br> * P000095: Pass <br> * P000098: Pass <br> * P000097: Pass <br> * P000096: Pass <br> * P000105: Pass <br> * P000106: Pass <br> * P000099: Pass <br> * P000100: Pass |
 | eureka17 | |
 | eureka18 | |
 | eureka19 | |
 | eureka20 | |
 | eureka21 | |
 | eureka22 | |
-| eureka23 | [2020/04/24] Reproducible test(8 rounds) <br> * P000467: Pass <br> * P000495: Fail, 14304 errors occered <br> * P000493: Pass <br> * P000494: Pass <br> * P000469: Pass <br> * P000492: Pass <br> * P000468: Pass <br> * P000470: Pass |
+| eureka23 | [2020/04/24] test each memory individually(8 rounds) <br> * P000467: Pass <br> * P000495: Fail, 14304 errors occered <br> * P000493: Pass <br> * P000494: Pass <br> * P000469: Pass <br> * P000492: Pass <br> * P000468: Pass <br> * P000470: Pass |
 | eureka24 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
-| eureka25 | [2020/04/24] Reproducible test(6 rounds) <br> * P000146: Fail, 75 errors occored <br> * P000361: Fail, 24 errors occered <br> * P000152: Pass <br> * P000145: Pass <br> * P000360: Pass <br> * P000150: Pass <br> * P000149: Pass <br> * P000151: Pass |
-| eureka26 | |
+| eureka25 | [2020/04/24] test each memory individually(6 rounds) <br> * P000146: Fail, 75 errors occored <br> * P000361: Fail, 24 errors occered <br> * P000152: Pass <br> * P000145: Pass <br> * P000360: Pass <br> * P000150: Pass <br> * P000149: Pass <br> * P000151: Pass |
+| eureka26 | [2020/04/22] test each memory individually(8 rounds) <br> * P000455: fail, 5 errors occered <br> * P000166: fail, 10 errors occered <br> * P000454: Pass <br> * P000485: Pass <br> * P000163: Pass <br> * P000165: Pass <br> * P000484: Pass <br> * P000164: Pass |
 | eureka27 | |
 | eureka28 | |
 | eureka29 | |
