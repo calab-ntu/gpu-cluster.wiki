@@ -26,7 +26,57 @@
       ```
 
 ## Disk Quota
-WIP
+### Ext4
+1. set quota on NAS
+   > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
+   1. `ssh eureka`
+   2. `su`
+   3. `mkdir [user name]`
+   4. `chown [user name]:calab [user name]/`
+   5. `ssh admincalab@eater`
+   6. `sudo -i`
+
+
+2. turn off quota
+   ```bash
+   quotaoff -a
+   ```
+3. turn on quota
+   ```bash
+   quotaon -auvg
+   ```
+4. set quota for user
+   ```
+   # A: name
+   # B: quotaformat
+   # C: block-softlimit (kB)
+   # D: block-hardlimit (kB)
+   # E: inode-softlimit
+   # F: inode-hardlimit
+   # G: moumt point ()
+ 
+   #               A  B                C          D E F        G
+   setquota -u tseng -F vfsv0 5368709120 5368709120 0 0 /volume1
+
+   # MB =       1024 kB
+   # GB =    1048576 kB
+   # TB = 1073741824 kB
+   ```
+5. report quoata
+   ```bash
+   repquota -auvs
+   ```
+
+###  btrfs
+1. set quota
+   1. `btrfs subvolume create /volume2/gpucluster4/[userName]`
+   2. `btrfs qgroup limit 5T /volume2/gpucluster4/[userName]`
+
+2. show quota
+   ```bash
+   btrfs qgroup show -pcreF /volume2/gpucluster4/[userName]/
+   btrfs qgroup show .
+   ```
 
 <br>
 
