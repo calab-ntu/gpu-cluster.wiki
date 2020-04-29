@@ -50,7 +50,7 @@
    2. click `Manage` <br>
    3. follow the wizard instructions
 
-## MIS
+## Miscellaneous
 1. create a space on eater for existing user on `eureka`
    1. register target user info in `/etc/passwd` and `/etc/shadow` on `tumaz`
    2. `ssh gamer04`
