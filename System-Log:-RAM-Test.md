@@ -35,7 +35,7 @@
 | eureka26 | [2020/04/22] test each memory individually(6 rounds) <br> * P000455: fail, 5 errors occurred <br> * P000166: fail, 10 errors occurred <br> * P000454: Pass <br> * P000485: Pass <br> * P000163: Pass <br> * P000165: Pass <br> * P000484: Pass <br> * P000164: Pass |
 | eureka27 | [2020/04/28] test each memory individually(6 rounds) <br> * P000489: Pass <br> * P000488: Pass <br> * P000257: Pass <br> * P000261: Pass <br> * P000259: Pass <br> * P000260: Pass <br> * P000282: Pass <br> * P000285: Pass |
 | eureka28 | [2020/04/28] test each memory individually(6 rounds) <br> * P000040: Pass <br> * P000039: Pass <br> * P000462: Pass <br> * P000463: Pass <br> * P000045: Pass <br> * P000046: Pass <br> * P000464: Pass <br> * P000465: Pass |
-| eureka29 | |
+| eureka29 | [2020/04/28] test each memory individually(6 rounds) <br> * P000265: Pass <br> * P000266: Pass <br> * P000288: Pass <br> * P000287: Pass 2 round, then `eureka25` crushed. <br> * P000276: Pass <br> * P000279: Pass <br> * P000491: Pass <br> * P000490: Pass |
 | eureka30 | |
 | eureka31 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka32 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
