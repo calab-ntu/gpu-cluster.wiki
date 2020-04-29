@@ -31,7 +31,7 @@
    ```
    "tumaz:/home   /home    nfs    defaults     0 0"
    ```
-4. mount
+4. mount all devices
    ```bash
    mount -a
    ```
