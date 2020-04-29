@@ -1,5 +1,5 @@
 ## Installation Procedure
-### server
+### Server
 1. 
    ```bash
    apt-get install nfs-kernel-server nfs-common
@@ -14,7 +14,7 @@
    
    #GUI: enable NFS
    ```
-### client
+### Client
 1. restart
    ```bash
    /etc/init.d/nfs-kernel-server restart
@@ -35,7 +35,7 @@
    ```bash
    mount -a
    ```
-## Degraded
+## Degraded device encountered
 1. Directly draw out the broken disk (hot-swapping)
 
 2. Insert the new disk into NFS
@@ -83,7 +83,7 @@
 4. change_from_ext4_volume_to_btrfs_volume <br>
    https://www.synology.com/en-us/knowledgebase/DSM/tutorial/Storage/How_to_change_from_ext4_volume_to_btrfs_volume
 
-## Repair
+## Maintenance
 
 If both signal light `power` and `alert` constantly flash ...
 
