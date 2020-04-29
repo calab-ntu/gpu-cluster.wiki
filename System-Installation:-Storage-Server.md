@@ -2,7 +2,7 @@
 ### server
 1. 
    ```bash
-   apt-get install nfs-kernel-server nfs-common # for tumaz
+   apt-get install nfs-kernel-server nfs-common
    ```
 2. 
    ```bash
