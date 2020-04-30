@@ -24,6 +24,15 @@
       ```bash
       mkhomedir_helper <user ID>
       ```
+   > When make home directory (`mkhomedir_helper`) for migrating user on ubuntu, this function will automatically set up in `.bashrc`.
+   > ```
+   > # If not running interactively, don't do anything
+   > case $- in
+   >     *i*) ;;
+   >      *) return;;
+   > esac
+   > ```
+   > Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
 
 ## Disk Quota
 ### Ext4
