@@ -28,7 +28,7 @@
 | eureka19 | |
 | eureka20 | |
 | eureka21 | |
-| eureka22 | |
+| eureka22 | [2020/04/30] test each memory individually(6 rounds) <br> * P002244: Pass <br> * P002243: Pass <br> * P002256: Pass <br> * P002255: Pass <br> * P002240: Pass <br> * P002239: Pass <br> * P002246: Pass <br> * P002245: Pass |
 | eureka23 | [2020/04/24] test each memory individually(8 rounds) <br> * P000467: Pass <br> * P000495: Fail, 14304 errors occurred <br> * P000493: Pass <br> * P000494: Pass <br> * P000469: Pass <br> * P000492: Pass <br> * P000468: Pass <br> * P000470: Pass |
 | eureka24 | [2020/04/10] passed (66 Hr, centOS7 boot USB) |
 | eureka25 | [2020/04/24] test each memory individually(6 rounds) <br> * P000146: Fail, 75 errors occurred <br> * P000361: Fail, 24 errors occurred <br> * P000152: Pass <br> * P000145: Pass <br> * P000360: Pass <br> * P000150: Pass <br> * P000149: Pass <br> * P000151: Pass |
