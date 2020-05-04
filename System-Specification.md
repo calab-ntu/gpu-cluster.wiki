@@ -77,8 +77,8 @@
 ### HD (Hard Disk)
 * **SSD-I512G**: Intel Solid State Drive, 760p Series, 512GB
 * **SSD-I256G**: Intel Solid State Drive, 760p Series, 256GB
-* **HDD4T-S**  : Seagate ST4000DM000-1F2168
-* **HDD8T-S**  : Seagate ST8000AS0002-1NA17Z 
+* **HDD4T-S**  : Seagate ST4000DM000-1F2168  ,4T
+* **HDD8T-S**  : Seagate ST8000AS0002-1NA17Z ,8T
 * **HDD8T-T**  : TOSHIBA N300 8T
 * **HDD10T-T** : TOSHIBA N300 10T
 
