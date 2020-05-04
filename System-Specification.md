@@ -5,7 +5,7 @@
 | Node | Type | GPU | CPU | MB | RAM | WC | HD | PSU | PS |
 |:---|:---:|:---|:---|:---|:---|:---|:---|:---|:---|
 | eureka00 | L | 2080-E        | 2950X | G6 | F16G *x8*:     | 360-A | SSD-I512G | 1200W-F | 04      |
-| eureka01 | C | 2080S-A       | 2950X | G6 | P16G *x8*: <br> 0E08B924 <br> 1008BB24 <br> 0C08C724 <br> 0D08C724 <br> 0D08E724 <br> 1308F424 <br> 0B08B724 <br> 0B08BA24      | 360-F | SSD-I256G | 1000W-C | 04      |
+| eureka01 | C | 2080S-A       | 2950X | G6 | P16G *x8*: <br> 0E08B924 <br> 1008BB24 <br> 0C08C724 <br> 0D08C724 <br> 0D08E724 <br> 1308F424 <br> 0B08B724 <br> 0B08BA24           | 360-F | SSD-I256G | 1000W-C | 04      |
 | eureka02 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-C | 04      |
 | eureka03 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1000W-V | 03      |
 | eureka04 | C | 2080S-A       | 2950X | G6 | P16G *x8*:     | 360-N | SSD-I256G | 1200W-F | 01      |
@@ -36,11 +36,11 @@
 | eureka29 | C | 2080S-G       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1200W-F | 06      |
 | eureka30 | C | 2080S-E       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | XX      |
 | eureka31 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | XX      |
-| eureka32 | C | TitanX-G *x2*        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
-| eureka33 | C | 2080-E | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
-| tumaz    | N |               |       |    |                |       |       |         | XX      |
-| ironman  | S |               | C2538 |    |  2G            |       |       |         | 08 *x2* |
-| eater    | S |               |D-1527 |    | 16G            |       |       |         | 12 *x2* |
+| eureka32 | C | TitanX-G *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
+| eureka33 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
+| tumaz    | N |               |       |    |                |       |           |         | XX      |
+| ironman  | S |               | C2538 |    |  2G            |       | HDD4T-S * 12 <br> HDD8T-S * 12   |         | 08 *x2* |
+| eater    | S |               |D-1527 |    | 16G            |       | HDD8T-T * 12 <br> HDD10T-T * 12  |         | 12 *x2* |
 
 ## Abbreviations
 
@@ -77,6 +77,10 @@
 ### HD (Hard Disk)
 * **SSD-I512G**: Intel Solid State Drive, 760p Series, 512GB
 * **SSD-I256G**: Intel Solid State Drive, 760p Series, 256GB
+* **HDD4T-S**  : Seagate ST4000DM000-1F2168
+* **HDD8T-S**  : Seagate ST8000AS0002-1NA17Z 
+* **HDD8T-T**  : TOSHIBA N300 8T
+* **HDD10T-T** : TOSHIBA N300 10T
 
 ### PSU (Power Supply Unit)
 * **1000W-C**: corsair RM1000x
