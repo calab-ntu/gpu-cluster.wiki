@@ -8,7 +8,7 @@
 |:---|:---|
 | eureka00 |   |
 | eureka01 |   |
-| eureka02 | **[2020/04/07] Failed.** Inconsistent `Data_000007`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>**[2020/04/23] Failed (after replacing a broken RAM).** Inconsistent `Data_000006`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. |
+| eureka02 | **[2020/04/07] Failed.** Inconsistent `Data_000007`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>**[2020/04/23] Failed (after replacing a broken RAM).** Inconsistent `Data_000006`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>[2020/04/25] Passed |
 | eureka03 | [2020/04/07] Passed |
 | eureka04 | [2020/04/07] Passed |
 | eureka05 | **[2020/04/07] Crashed.** Inconsistent `Data_000005`. `ERROR : incorrect time-step (dTime_min = 0.00000000000000e+00) !!` at `Time: 1.1443741e-01 -> 1.1490857e-01,   Step:     192 ->     193,   dt_base: 4.7116380e-04`. |
