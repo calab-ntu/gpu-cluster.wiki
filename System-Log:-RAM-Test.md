@@ -16,7 +16,7 @@
 | eureka07 | [2020/04/10] passed (49 Hr, centOS7 boot USB) |
 | eureka08 | |
 | eureka09 | |
-| eureka10 | |
+| eureka10 | [2020/05/05] test each memory individually(6 rounds) <br> * P000365: Fail, 1 error occured <br> * P000178: Fail, 62 errors occurred. <br> * P000177: Fail, 1 error occured <br> * P000188: Pass <br> * P000187: Pass <br> * P000052: Pass <br> * P000051: Pass <br> * P000368: Pass |
 | eureka11 | [2020/04/10] failed (66 Hr, centOS7 boot USB) <br> [2020/04/16] test each memory individually(4 rounds) <br> * P000155: Pass <br> * P000156: Fail, 1 error occurred. <br> * P000073: Pass <br> * P000074: Pass <br> * P000157: Pass <br> * P000158: Pass <br> * P000008: Pass <br> * P000009: Pass <br> [2020/04/20] Reproducible test(4 rounds) <br> * P000156: Pass <br> [2020/04/21] Reproducible test(4 rounds) <br> * P000155: Pass <br> * P000009: Pass <br> * P000008: Pass <br> * P000156: Pass <br> * P000158: Pass <br> * P000157: Pass <br> * P000073: Pass <br> **[2020/04/21] Replaced fail RAM by health RAM on `eureka33`** |
 | eureka12 | [2020/03/30]  passed (70 Hr, centOS7 boot USB) |
 | eureka13 | |
