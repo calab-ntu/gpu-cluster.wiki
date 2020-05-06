@@ -343,7 +343,7 @@
 
    6. Latest GNU compiler
 
-      * **Optional** Download the latest version <br>
+      * [Optional] Download the latest version <br>
         GCC_VERSION=9.3.0 <br>
          ```bash
          wget https://ftp.gnu.org/gnu/gcc/gcc-${GCC_VERSION}/gcc-${GCC_VERSION}.tar.gz
