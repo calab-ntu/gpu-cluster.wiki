@@ -57,6 +57,7 @@
 | 2020/04/23, 16:50 | Upgrade `yt` from `3.5.1` to `3.6.0`. |
 | 2020/04/25, 17:50 | Install `girder-client`. |
 | 2020/05/06, 11:46 | Install `cudnn-10.1-linux-x64-v7.6.5.32`. |
+| 2020/05/06, 16:42 | Reinstall `h5py` to use `/software/hdf5/1.10.6`. |
 
 
 ## System Testing Results
