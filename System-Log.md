@@ -56,6 +56,7 @@
 | 2020/04/10, 20:10 | Install `ffmpeg`. |
 | 2020/04/23, 16:50 | Upgrade `yt` from `3.5.1` to `3.6.0`. |
 | 2020/04/25, 17:50 | Install `girder-client`. |
+| 2020/05/06, 11:46 | Install `cudnn-10.1-linux-x64-v7.6.5.32`. |
 
 
 ## System Testing Results
