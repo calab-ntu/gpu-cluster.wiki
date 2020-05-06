@@ -145,7 +145,35 @@
       make -j 16
       ```
 
-   3. Test
+   3. cuDNN 
+      * Ref: https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html#install-linux
+      > [Optional] Download the latest version <br>
+      > https://developer.nvidia.com/cudnn --> Download cuDNN
+      1. Installation (the following example adopts CUDA 10.1)
+         ```bash
+         CUDNN_TMP=/work1/fish/Code_Backup/GPU_Cluster_Setup/eureka/package/cudnn/cudnn-10.1-linux-x64-v7.6.5.32
+         CUDA_TMP=/software/cuda/10.1
+         cp ${CUDNN_TMP}/include/cudnn.h ${CUDA_TMP}/include
+         cp ${CUDNN_TMP}/lib64/libcudnn* ${CUDA_TMP}/lib64
+         chmod a+r ${CUDA_TMP}/include/cudnn.h ${CUDA_TMP}/lib64/libcudnn*
+         ```
+      2. Test
+         > Log in to a computing node first
+         > Do NOT use GNU compiler later than 8
+         ```bash
+         cd /tmp
+         export CUDA_PATH=/software/cuda/10.1
+         export PATH=$CUDA_PATH/bin:$PATH
+         export LD_LIBRARY_PATH=$CUDA_PATH/lib64:$LD_LIBRARY_PATH
+         cp -r /work1/fish/Code_Backup/GPU_Cluster_Setup/eureka/package/cudnn/cudnn_samples_v7 .
+         cd cudnn_samples_v7/mnistCUDNN
+         make clean && make -j 16
+         ./mnistCUDNN # Test passed!
+         cd ../../
+         rm -rf cudnn_samples_v7
+         ```
+
+   4. Test
       ```bash
       cd /software/cuda/10.2/NVIDIA_CUDA-10.2_Samples
 
@@ -162,7 +190,7 @@
       1. Host <-> Devince bandwidth ~13 GB/s.
       2. "Result = PASS"
 
-   4. **Optional** Reset the default mode to `graphical.target` (a.k.a. runlevel 5)
+   5. **Optional** Reset the default mode to `graphical.target` (a.k.a. runlevel 5)
       ```bash
       systemctl set-default graphical.target
       systemctl get-default # graphical.target
