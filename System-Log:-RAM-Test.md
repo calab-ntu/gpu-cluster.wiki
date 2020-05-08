@@ -24,7 +24,7 @@
 | eureka15 | [2020/05/06] test each memory individually(6 rounds) <br> * P000133: Fail, 100 errors occured <br> * P000111: Fail, 14 errors occured <br> * P000104: Pass <br> * P000114: Pass <br> * P000103: Pass <br> * P000110: Pass <br> * P000109: Pass <br> * P000112: Pass |
 | eureka16 | [2020/04/22] test each memory individually(8 rounds) <br> * P000095: Pass <br> * P000098: Pass <br> * P000097: Pass <br> * P000096: Pass <br> * P000105: Pass <br> * P000106: Pass <br> * P000099: Pass <br> * P000100: Pass |
 | eureka17 | [2020/05/07] test each memory individually(6 rounds) <br> * P000018: Pass <br> * P000017: Pass <br> * P000031: Pass <br> * P000030: Pass <br> * P000020: Pass <br> * P000019: Pass <br> * P000035: Pass <br> * P000036: Pass |
-| eureka18 | |
+| eureka18 | [2020/05/08] test each memory individually(6 rounds) <br> * P000007: Fail, 5 errors occured <br> * P000006: Pass <br> * P000021: Pass <br> * P000022: Pass <br> * P000201: Pass <br> * P000010: Pass <br> * P000004: Pass <br> * P000005: Pass |
 | eureka19 | |
 | eureka20 | |
 | eureka21 | |
