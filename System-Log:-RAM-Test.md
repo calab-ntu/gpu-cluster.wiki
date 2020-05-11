@@ -25,8 +25,8 @@
 | eureka16 | [2020/04/22] test each memory individually(8 rounds) <br> * P000095: Pass <br> * P000098: Pass <br> * P000097: Pass <br> * P000096: Pass <br> * P000105: Pass <br> * P000106: Pass <br> * P000099: Pass <br> * P000100: Pass |
 | eureka17 | [2020/05/07] test each memory individually(6 rounds) <br> * P000018: Pass <br> * P000017: Pass <br> * P000031: Pass <br> * P000030: Pass <br> * P000020: Pass <br> * P000019: Pass <br> * P000035: Pass <br> * P000036: Pass |
 | eureka18 | [2020/05/08] test each memory individually(6 rounds) <br> * P000007: Fail, 5 errors occured <br> * P000006: Pass <br> * P000021: Pass <br> * P000022: Pass <br> * P000201: Pass <br> * P000010: Pass <br> * P000004: Pass <br> * P000005: Pass |
-| eureka19 | |
-| eureka20 | |
+| eureka19 | [2020/05/11] test each memory individually(6 rounds) <br> * P000027: Pass <br> * P000028: Pass <br> * P000030: Pass <br> * 25-P000029: Pass <br> * 25-P000025: Pass <br> * 25-P000026: Pass <br> * 25-P000024: Pass <br> * 25-P000023: Pass |
+| eureka20 | [2020/05/08] test each memory individually(6 rounds) <br> * 35-P000025: Pass <br> * 35-P000026: Pass <br> * 35-P000029: Pass <br> * P000034: Pass <br> * P000033: Pass <br> * P000032: Pass <br> * 35-P000023: Pass <br> * 35-P000024: Pass |
 | eureka21 | |
 | eureka22 | [2020/04/30] test each memory individually(6 rounds) <br> * P002244: Pass <br> * P002243: Pass <br> * P002256: Pass <br> * P002255: Pass <br> * P002240: Pass <br> * P002239: Pass <br> * P002246: Pass <br> * P002245: Pass |
 | eureka23 | [2020/04/24] test each memory individually(8 rounds) <br> * P000467: Pass <br> * P000495: Fail, 14304 errors occurred <br> * P000493: Pass <br> * P000494: Pass <br> * P000469: Pass <br> * P000492: Pass <br> * P000468: Pass <br> * P000470: Pass <br> [2020/04/30] Reproducibility test(8 rounds) <br> * P000495: Fail, 14065 errors occured <br> **[2020/05/04] Replace RAMs fail memtest with health ones from `eureka33`(P000258)** |
