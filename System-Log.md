@@ -12,7 +12,7 @@
 | eureka01 | [2020/04/20] Reboot due to GPU hang. | * Failure count: 0 |
 | eureka02 | **[2020/04/21] Replaced RAM which fail test by health RAM on `eureka33`** | * Failure count: 0 <br> * Burn-in test failed |
 | eureka03 |  | * Failure count: 0 |
-| eureka04 |  | * Failure count: 0 |
+| eureka04 | **[2020/05/13] Down unexpectedly.** | * Failure count: 1 |
 | eureka05 | [2020/04/06] Memory test passes (120Hr). <br> [2020/04/06] Marked online with the `testq` queue. | * Failure count: 1 <br> * Burn-in test failed |
 | eureka06 | **[2020/04/11] Down unexpectedly.** <br>[2020/04/13] Check PSU line connection was good and reboot. <br>[2020/04/13] Correct `BOOTPROTO` in `/etc/sysconfig/network-scripts/ifcfg-enp4s0` from `dhcp` to `static`. Not sure if it was related to the system crash on 04/11 but note that only nodes 06 and 09 had this incorrect network setup and both nodes crashed on 04/11). <br> **[2020/04/26] Down unexpectedly.** <br> **[2020/05/04] Down unexpectedly.** | * Failure count: 3 |
 | eureka07 |  | * Failure count: 0 <br> * Large CPU temperature oscillation <br> * Burn-in test failed |
@@ -37,7 +37,7 @@
 | eureka26 | <br> **[2020/05/04] Replace RAMs fail memtest with health ones from `eureka33`(P000262, P000263)** | * Failure count: 1 |
 | eureka27 |  | * Failure count: 0 |
 | eureka28 |  | * Failure count: 0 |
-| eureka29 |  | * Failure count: 1 |
+| eureka29 | **[2020/05/13] Down unexpectedly.** | * Failure count: 2 |
 | eureka30 |  | * Failure count: 0 |
 | eureka31 |  | * Failure count: 0 |
 | eureka32 | [2020/04/24] Switch from `workq` to `titanxq`. <br>**[2020/05/01] GPU failed.** Error messages: `NVRM: GPU 0000:41:00.0: GPU has fallen off the bus. ... NVRM: A GPU crash dump has been created. If possible, please run#012NVRM: Nvidia-bug-report.sh as root to collect this data before#012NVRM: the NVIDIA kernel module is unloaded.` <br>[2020/05/04] Reboot due to the GPU failure event on 05/01. | * Failure count: 0 |
