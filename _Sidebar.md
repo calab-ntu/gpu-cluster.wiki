@@ -9,7 +9,6 @@
 * [[ Tutorials | Tutorials ]]
 * [[ Tips | Tips ]]
 * [[ User Policy | User Policy ]]
-* [[ Known Issues | Know-Issues ]]
 
 **Administration Guide**
 * [[ System Specification | System-Specification ]]
@@ -19,3 +18,4 @@
 * [[ System Testing | System-Testing ]]
 * [[ Account Management | Account-Management ]]
 * [[ Queuing System | Queuing-System ]]
+* [[ Known Issues | Know-Issues ]]
