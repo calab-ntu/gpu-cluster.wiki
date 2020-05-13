@@ -36,7 +36,16 @@
 
 ## Disk Quota
 ### Ext4
-1. set quota on NAS
+
+1. turn off quota
+   ```bash
+   quotaoff -a
+   ```
+2. turn on quota
+   ```bash
+   quotaon -auvg
+   ```
+3. set quota on NAS
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh eureka`
    2. `su`
@@ -45,15 +54,6 @@
    5. `ssh admincalab@eater`
    6. `sudo -i`
 
-
-2. turn off quota
-   ```bash
-   quotaoff -a
-   ```
-3. turn on quota
-   ```bash
-   quotaon -auvg
-   ```
 4. set quota for user
    ```
    # A: name
