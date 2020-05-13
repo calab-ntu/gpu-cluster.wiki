@@ -18,15 +18,15 @@
 | eureka07 |  | * Failure count: 0 <br> * Large CPU temperature oscillation <br> * Burn-in test failed |
 | eureka08 | **[2020/05/11] Down unexpectedly.** | * Failure count: 1 |
 | eureka09 | **[2020/04/11] Down unexpectedly.** <br>[2020/04/13] Check PSU line connection was good and reboot. <br>[2020/04/13] Correct `BOOTPROTO` in `/etc/sysconfig/network-scripts/ifcfg-enp4s0` from `dhcp` to `static`. Not sure if it was related to the system crash on 04/11 but note that only nodes 06 and 09 had this incorrect network setup and both nodes crashed on 04/11). | * Failure count: 1 |
-| eureka10 | [2020/04/21]error messages: `BUG: Bad page map in process gamer pte:8000001e2820a867 pmd:1d7e0c1067` and `NMI watchdog: BUG: soft lockup - CPU#9 stuck for 22s! [gamer:70948]`. <br> [2020/04/21] Reboot by hand. | * Failure count: 1 <br> * Large CPU temperature oscillation |
+| eureka10 | [2020/04/21]error messages: `BUG: Bad page map in process gamer pte:8000001e2820a867 pmd:1d7e0c1067` and `NMI watchdog: BUG: soft lockup - CPU#9 stuck for 22s! [gamer:70948]`. <br> [2020/04/21] Reboot by hand. <br> **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * Failure count: 1 <br> * Large CPU temperature oscillation |
 | eureka11 | **[2020/04/21] Replaced RAM which fail test by health RAM on `eureka33`.** <br>**[2020/04/24] Down unexpectedly.** <br>**[2020/04/25] Down unexpectedly.** <br>**[2020/04/27] Down unexpectedly.** | * **Failure count: 7** |
 | eureka12 |  | * Failure count: 0 <br> * Freeze frequently before switching CPU with eureka33 |
 | eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help. Reset BIOS didn't help** | * Failure count: 1 |
-| eureka14 |  | * Failure count: 1 |
-| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. <br>[2020/04/20] Reboot due to GPU hang. | * **Failure count: 3** |
+| eureka14 | **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * Failure count: 1 |
+| eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. <br>[2020/04/20] Reboot due to GPU hang. <br> **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * **Failure count: 3** |
 | eureka16 | **[2020/04/01] Down unexpectedly.** <br> [2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. | * Failure count: 2 |
 | eureka17 | **[2020/04/17] Down unexpectedly** <br> [2020/04/17] The connection of PSU lines are good. Boot directly. | * Failure count: 1 |
-| eureka18 |  | * Failure count: 0 |
+| eureka18 | **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * Failure count: 0 |
 | eureka19 |  | * Failure count: 0 |
 | eureka20 |  | * Failure count: 0 |
 | eureka21 |  | * Failure count: 0 |
