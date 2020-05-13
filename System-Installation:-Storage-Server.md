@@ -40,10 +40,8 @@
 
 2. Insert the new disk into NFS
 
-3. open Quick link for ironman or eater
-
-   * eater:   http://140.112.104.92:49481/
-   * ironman: https://140.112.104.92:61662/
+3. open Quick link for ironman or eater <br>
+   > See `/porject/tseng/notes/eureka/NFS_INFO`
 
 4. Storage Manager <br>
    1. choose the degraded Disk Group <br>
