@@ -39,8 +39,8 @@
 | eureka32 | C | TitanX-G *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
 | eureka33 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 02      |
 | tumaz    | N |               |       |    |                |       |           |         | XX      |
-| ironman  | S |               | C2538 |    |  2G            |       | HDD4T-S * 12 <br> HDD8T-S * 12   |         | 08 *x2* |
-| eater    | S |               |D-1527 |    | 16G            |       | HDD8T-T * 12 <br> HDD10T-T * 12  |         | 12 *x2* |
+| ironman  | S |               | C2538 |    |  2G            |       | HDD-S4T * 12 <br> HDD-S8T * 12   |         | 08 *x2* |
+| eater    | S |               |D-1527 |    | 16G            |       | HDD-T8T * 12 <br> HDD-T10T * 12  |         | 12 *x2* |
 
 ## Abbreviations
 
@@ -77,10 +77,10 @@
 ### HD (Hard Disk)
 * **SSD-I512G**: Intel Solid State Drive, 760p Series, 512GB
 * **SSD-I256G**: Intel Solid State Drive, 760p Series, 256GB
-* **HDD4T-S**  : Seagate ST4000DM000-1F2168  ,4T
-* **HDD8T-S**  : Seagate ST8000AS0002-1NA17Z ,8T
-* **HDD8T-T**  : TOSHIBA N300 8T
-* **HDD10T-T** : TOSHIBA N300 10T
+* **HDD-S4T**  : Seagate ST4000DM000-1F2168  ,4T
+* **HDD-S8T**  : Seagate ST8000AS0002-1NA17Z ,8T
+* **HDD-T8T**  : TOSHIBA N300 8T
+* **HDD-T10T** : TOSHIBA N300 10T
 
 ### PSU (Power Supply Unit)
 * **1000W-C**: corsair RM1000x
