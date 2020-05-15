@@ -71,6 +71,7 @@
    # GB =    1048576 kB
    # TB = 1073741824 kB
    ```
+   > The maximum volume of Ext4 format is limited as 4T.
 5. report quoata
    ```bash
    repquota -auvs
