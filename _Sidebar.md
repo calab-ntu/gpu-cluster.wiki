@@ -18,4 +18,4 @@
 * [[ System Testing | System-Testing ]]
 * [[ Account Management | Account-Management ]]
 * [[ Queuing System | Queuing-System ]]
-* [[ Known Issues | Know-Issues ]]
+* [[ Known Issues | Known-Issues ]]
