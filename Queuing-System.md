@@ -1,6 +1,22 @@
 ## Mapping Queues to Nodes
-WIP
-
+1. Edit `/var/spool/TORQUE/server_priv/nodes` to assign names to the target subset <br>
+     --> For example: `eureka32 np=16 titanxq`
+2. Add a new queue named, for example, `titanxq`
+   ```bash
+   qmgr -c 'create queue titanxq'
+   qmgr -c 'set queue titanxq queue_type = execution'
+   qmgr -c 'set queue titanxq started = true'
+   qmgr -c 'set queue titanxq enabled = true'
+   qmgr -c 'set queue titanxq resources_default.walltime = 1:00:00'
+   qmgr -c 'set queue titanxq resources_default.nodes = 1'
+   qmgr -c 'set queue titanxq resources_default.neednodes = titanxq'
+   ```
+3. Show available queues: `qstat -Qf`
+4. `systemctl restart pbs` (or `service pbs restart` on old systems) <br>
+    --> It's OK to do it when there are jobs in existing queues <br>
+    --> It will take a few minutes to complete restart
+5. Ref: http://www.nordugrid.org/documents/pbs-config.html <br>
+         http://docs.adaptivecomputing.com/torque/4-1-4/help.htm#topics/4-serverPolicies/queueConfig.htm
 
 <br>
 
