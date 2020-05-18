@@ -23,6 +23,32 @@ WIP
       1. Save report of test and record result.
       2. Reboot to BIOS and check memory frequency. 2933 MHz
 
+## GPU Burn-in Test
+   0. Reference: https://github.com/Microway/gpu-burn
+   1. Make `gpu_burn`
+      1. Edit `Makefile` to fit the software path and GPU spec.
+         ```
+         CUDA_PATH=/software/cuda/default
+
+         NVCCFLAGS=-gencode=arch=compute_75, code=sm_75 -I${CUDA_PATH}/include --fatbin
+         ```
+      2. `make`
+   2. Excute burn-in test
+      ```bash
+      ./gpu_burn [run_time] > log.file #run time in unit of second
+      ```
+   3. After test, at the tail of log file will show the test was pass or not. eg.
+      ```
+      100.0%  proc: 38K err: 0 tmp: 34C
+              Summary at:   Wed May 13 15:38:30 CST 2020
+
+      100.0%  proc: 41K err: 0 tmp: 37C
+              Killing processes.. done
+
+      Tested 1 GPUs:
+              GPU 0: OK
+      ```
+
 ## Burn-in Test
 WIP
 
