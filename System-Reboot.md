@@ -9,6 +9,7 @@
 2. Boot Tumaz
 3. Boot login node
 4. Boot computing nodes
+   1. Boot one node on a strip at a time to prevent surge current over the limit of the strip.
 
 <br>
 
