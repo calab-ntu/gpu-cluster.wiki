@@ -24,7 +24,7 @@
 | eureka13 | **[2020/04/13] Down unexpectedly.** <br> **[2020/04/13] Could not reboot, boot button on motherboard and rack are not response. Reinsert RAM didn't help. Reset BIOS didn't help** | * Failure count: 1 |
 | eureka14 | **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * Failure count: 1 |
 | eureka15 | **[2020/04/07] Down unexpectedly. Marked offline** <br>[2020/04/08] The connection of PSU lines are good. Reboot with reinsert memories. <br>[2020/04/20] Reboot due to GPU hang. <br> **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * **Failure count: 3** |
-| eureka16 | **[2020/04/01] Down unexpectedly.** <br> [2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. <br> **[2020/05/15] Down unexpectedly.** <br> **[2020/05/19] Down unexpectedly.** | * Failure count: 4 |
+| eureka16 | **[2020/04/01] Down unexpectedly.** <br> [2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. <br> **[2020/05/15] Down unexpectedly.** <br> **[2020/05/19] Down unexpectedly.** <br> **[2020/05/20] Down unexpectedly.** | * Failure count: 5 |
 | eureka17 | **[2020/04/17] Down unexpectedly** <br> [2020/04/17] The connection of PSU lines are good. Boot directly. | * Failure count: 1 |
 | eureka18 | **[2020/05/13] Replaced RAM which fail test by health RAM on `eureka21`** | * Failure count: 0 |
 | eureka19 |  | * Failure count: 0 |
