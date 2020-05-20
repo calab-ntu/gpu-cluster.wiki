@@ -34,6 +34,16 @@
    > ```
    > Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
 
+* Add user directly
+  log in as root
+   ```bash
+   mkdir /work1/new_user
+   chmod 755 /work1/new_user
+   chown -R new_user:calab /work1/new_user
+   su new_user
+   sh /work1/shared/eureka/helper_script/ssh_first_time.sh
+   ```
+
 ## Disk Quota
 ### Ext4
 
