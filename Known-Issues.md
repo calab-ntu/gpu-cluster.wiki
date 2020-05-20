@@ -2,4 +2,5 @@
 |:-----|:------|
 |eureka04| [2020/05/15] Kernel: perf: interrupt took too long (2502>2500), lowering kernel.perf_event_max_sample_rate to 79000 |
 |eureka11| [2020/05/16] Kernel: perf: interrupt took too long (3133>3131), lowering kernel.perf_event_max_sample_rate to 63000 <br> [2020/05/19] Kernel: mlx5_core 0000:09:00.0: rsc_event_notifier:190:(pid 0):Async event for bogus resource 0x4d7 |
+|eureka16| [2020/05/19] Kernel: mlx5_core 0000:09:00.0: rsc_event_notifier:190:(pid 0):Async event for bogus resource 0x328 |
 |eureka29| [2020/05/13] Kernel: mlx5_core 0000:09:00.0: rsc_event_notifier:190:(pid 0):Async event for bogus resource 0x8d5 |
