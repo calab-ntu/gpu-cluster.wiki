@@ -1,41 +1,42 @@
 ## Add Users
-*  migrate exiting user on spartan to tumaz
-   1. 
+###  migrate exiting user on spartan to tumaz
+
+1. 
    ```bash
    sudo -i
    ```
-   2. copy the whole line that contains the target user from passwd file on spartan and append it to the same file on tumaz <br>
-      > don't modify UID and GID!
-      1. `vi /etc/passwd`
-      2. `vi /etc/group`
+2. copy the whole line that contains the target user from passwd file on spartan and append it to the same file on tumaz <br>
+   > don't modify UID and GID!
+   1. `vi /etc/passwd`
+   2. `vi /etc/group`
 
-   3. copy the whole line that contains the target user from shadow file on spartan and append it to the same file on tumaz <br>
-      > don't modify any charactors!
-      ```bash
-      vi /etc/shadow
-      ```
-   4. keep our database up-to-date and release it to NIS clients
-      ```bash
-      /usr/lib/yp/ypinit -m
-      #hit [ctrl]-d 
-      #hit [y]
-      ```
-   5. make home directory for user
-      ```bash
-      mkhomedir_helper <user ID>
-      ```
-   > When make home directory (`mkhomedir_helper`) for migrating user on ubuntu, this function will automatically set up in `.bashrc`.
-   > ```
-   > # If not running interactively, don't do anything
-   > case $- in
-   >     *i*) ;;
-   >      *) return;;
-   > esac
-   > ```
-   > Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
+3. copy the whole line that contains the target user from shadow file on spartan and append it to the same file on tumaz <br>
+   > don't modify any charactors!
+   ```bash
+   vi /etc/shadow
+   ```
+4. keep our database up-to-date and release it to NIS clients
+   ```bash
+   /usr/lib/yp/ypinit -m
+   #hit [ctrl]-d 
+   #hit [y]
+   ```
+5. make home directory for user
+   ```bash
+   mkhomedir_helper <user ID>
+   ```
+> When make home directory (`mkhomedir_helper`) for migrating user on ubuntu, this function will automatically set up in `.bashrc`.
+> ```
+> # If not running interactively, don't do anything
+> case $- in
+>     *i*) ;;
+>      *) return;;
+> esac
+> ```
+> Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
 
-* Add user directly
-  log in as root
+### Add user directly
+* log in as root
    ```bash
    mkdir /work1/new_user
    chmod 755 /work1/new_user
