@@ -1,3 +1,5 @@
+* mcelog : AMD Processor family 23: mcelog does not support this processor. Please use the edac_mce_amd module instead.
+
 | node | Issue |
 |:-----|:------|
 |eureka04| [2020/05/15] Kernel: perf: interrupt took too long (2502>2500), lowering kernel.perf_event_max_sample_rate to 79000 |
