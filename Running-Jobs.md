@@ -3,7 +3,40 @@
 WIP
 
 ### Map for queuing system
-WIP
+|  node  | type of q |
+|:-------|:----------|
+|eureka01|   tsetq   |
+|eureka02|   testq   |
+|eureka03|   workq   |
+|eureka04|   workq   |
+|eureka05|   testq   |
+|eureka06|   workq   |
+|eureka07|   testq   |
+|eureka08|   testq   |
+|eureka09|   testq   |
+|eureka10|   workq   |
+|eureka11|   testq   |
+|eureka12|   workq   |
+|eureka13|   testq   |
+|eureka14|   testq   |
+|eureka15|   workq   |
+|eureka16|   workq   |
+|eureka17|   testq   |
+|eureka18|   testq   |
+|eureka19|   testq   |
+|eureka20|   testq   |
+|eureka21|   testq   |
+|eureka22|   workq   |
+|eureka23|   workq   |
+|eureka24|   testq   |
+|eureka25|   testq   |
+|eureka26|   workq   |
+|eureka27|   testq   |
+|eureka28|   workq   |
+|eureka29|   workq   |
+|eureka30|   workq   |
+|eureka31|   workq   |
+|eureka32|   titanxq |
 
 ## Run GAMER
 Edit `Makefile` to set
