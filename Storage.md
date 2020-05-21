@@ -1,4 +1,6 @@
-
+* `/home`
+   size : 208 G <br>
+   `/home` gave only 1G for every user.
 
 * `/work1` <br>
    size : 9.7T <br>
@@ -14,11 +16,10 @@
 
 * `/projectY` <br>
    size : 73 T <br>
-   This directry still has avalible volume.
+   This directry still has avalible volume. Connect administrator to get quota.
    
 * `/projectZ` <br>
    size : 88 T
    This directry still has avalible volume.
-
 ## Link
 [[ Home | Home ]]
