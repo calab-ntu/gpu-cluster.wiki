@@ -19,7 +19,7 @@
    This directry still has avalible volume. Connect administrator to get quota.
    
 * `/projectZ` <br>
-   size : 88 T
+   size : 88 T <br>
    This directry still has avalible volume.
 ## Link
 [[ Home | Home ]]
