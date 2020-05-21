@@ -1,3 +1,4 @@
+These softwares are under dircetry `/software`.
 ## Necessary software for GAMER
 * gcc
    * 9.3.0 (default)
