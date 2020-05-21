@@ -1,6 +1,6 @@
 * `/home` <br>
    size : 208 G <br>
-   `/home` gave only 1G for every user.
+   `/home` gave only 1G for every user. Please save data in path below.
 
 * `/work1` <br>
    size : 9.7 T <br>
