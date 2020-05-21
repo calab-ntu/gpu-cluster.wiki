@@ -37,6 +37,7 @@ WIP
 |eureka30|   workq   |
 |eureka31|   workq   |
 |eureka32|   titanxq |
+|eureka33|   testq   |
 
 ## Run GAMER
 Edit `Makefile` to set
