@@ -1,4 +1,4 @@
-* `/home`
+* `/home` <br>
    size : 208 G <br>
    `/home` gave only 1G for every user.
 
