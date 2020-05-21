@@ -19,6 +19,7 @@
 
 ## Useful softwares
 * gnuplot
+   * 5.2.8 (default)
 
 
 ## Link
