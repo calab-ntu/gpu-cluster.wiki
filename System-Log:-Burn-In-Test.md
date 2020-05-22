@@ -20,13 +20,13 @@
 | eureka11 | [2020/04/07] Passed. <br>[2020/04/24] Passed (after replacing a broken RAM). |
 | eureka12 |   |
 | eureka13 |   |
-| eureka14 | [2020/04/13] Passed. <br>**[2020/05/15] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>[2020/05/18] Passed. |
+| eureka14 | [2020/04/13] Passed. <br>**[2020/05/15] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>[2020/05/18] Passed. <br>[2020/05/21] Passed. |
 | eureka15 | [2020/04/13] Passed. <br>[2020/05/15] Passed. |
 | eureka16 | **[2020/04/11] Failed (after power strip replacement).** Inconsistent `Data_000001`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000003`. Differences in `Record__Time: Hydro_CFL` begin on the order of round-off errors. <br> **[2020/04/12] Failed.** Inconsistent `Data_000002`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>[2020/05/07] Passed (after RAM test but without any replacement). <br>[2020/05/09] Passed. <br>[2020/05/12] Passed. |
-| eureka17 |   |
-| eureka18 |   |
-| eureka19 |   |
-| eureka20 |   |
+| eureka17 | [2020/05/21] Passed. |
+| eureka18 | [2020/05/21] Passed. |
+| eureka19 | [2020/05/21] Passed. |
+| eureka20 | [2020/05/21] Passed. |
 | eureka21 |   |
 | eureka22 | [2020/04/13] Passed. |
 | eureka23 | [2020/05/06] Passed. |
