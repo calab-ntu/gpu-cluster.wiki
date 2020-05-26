@@ -335,6 +335,11 @@ Choose one of the following two approaches.
          systemctl status pbs
          ```
 
+   3. Check
+      ```bash
+      cat /var/spool/TORQUE/pbs_environment # LANG=en_US.utf-8
+      ```
+
 7. InfiniBand
    1. Install driver
 
