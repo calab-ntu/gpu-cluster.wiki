@@ -97,9 +97,13 @@
 * **05**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
 * **06**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
 * **07**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
-* **06**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **06**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
+* **08**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
+* **09**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
+* **10**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
 * **11**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
+* **12**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
+* **13**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
+* **14**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
 
 <br>
 
