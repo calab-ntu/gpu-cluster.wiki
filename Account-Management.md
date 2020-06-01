@@ -99,6 +99,23 @@
    btrfs qgroup show .
    ```
 
+## SSH access
+1. Edit `/etc/ssh/sshd_config`
+   ```
+      # Disable ssh access for all non-root users
+      AllowUsers root
+
+      # Allow ssh access to a particular user or group
+      AllowUsers user_name
+
+      # Deny ssh access to a particular user or group
+      DenyUsers user_name
+   ```
+2. Restart the ssh daemon
+   ```bash
+   systemctl restart sshd
+   ```
+
 <br>
 
 ## Links
