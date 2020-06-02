@@ -5,7 +5,8 @@
    * 1 node with AMD Ryzen 2950x and RTX 2080
    * 1 node with AMD Ryzen 2950x and 2 GTX titanX
    * 1 node with AMD Ryzen 2950x and 2 GTX 1080ti
-3. [[Storage | Storage]]
+3. [[Storage | Storage]] <br>
+   Total volume : 266T
 
 ## Links
 
