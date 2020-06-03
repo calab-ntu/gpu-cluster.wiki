@@ -41,7 +41,7 @@
 |eureka30|   workq   |
 |eureka31|   workq   |
 |eureka32|   titanxq |
-|eureka33|   testq   |
+|eureka33|   gtx1080tiq   |
 
 ## Run GAMER
 Edit `Makefile` to set
