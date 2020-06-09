@@ -11,13 +11,19 @@
    1. IB Switch power cables (2)
    2. Ethernet switch power cables (1)
    3. Power cables of each nodes (34)
+   4. NAS (4)
+   5. tumaz (1)
 2. Cables of each nodes 
    1. CPU
    2. MB
    3. Water PUMP
    4. GPU
+   5. IB card and cable
+   6. Ethernet cable
 3. After boot up system
-   1. check temperature of each nodes
+   1. `pbsnodes -l all` check all nodes are online
+   2. Check temperature of each nodes
+   3. **For each node** check there is no error about `[system] Failed to activate service 'org.freedesktop.login1': timed out` in `/var/log/messages`
 
 ## Boot Procedure
 0. **Optional** Plug the two power cords, log in to the switch, and then enable the subnet manager. <br>
