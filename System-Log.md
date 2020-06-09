@@ -34,7 +34,7 @@
 | eureka23 | **[2020/05/04] Replace RAMs fail memtest with health ones from `eureka33`(P000258)** | * Failure count: 1 |
 | eureka24 | **[2020/03/??] IB port_rcv_errors overflow.** `ibdiagnet` shows `port_rcv_errors : 65535 (overflow)`. | * Failure count: 1 <br> * Burn-in test failed |
 | eureka25 | **[2020/04/02] Down unexpectedly.** <br>[2020/04/06] The connection of PSU lines are good. Reboot with reinsert memories. <br> **[2020/04/07] Down unexpectedly. Marked offline** <br> **[2020/04/19] Down unexpectedly.** <br> [2020/04/20] Reboot with check PSU connect(good connection) and reinsert RAM. <br> **[2020/04/28] Down unexpectedly during memory test.** <br> **[2020/04/28] Down unexpectedly during memory test.** <br> **[2020/04/29] Down unexpectedly during memory test.** <br> **[2020/05/04] Replace RAMs fail memtest with health ones from `eureka33`(P000264, P000268)** <br> **[2020/05/06] Down unexpectedly** | * **Failure count: 8** |
-| eureka26 | <br> **[2020/05/04] Replace RAMs fail memtest with health ones from `eureka33`(P000262, P000263)** <br> **[2020/06/05] Down unexpectedly.** | * Failure count: 2 |
+| eureka26 | <br> **[2020/05/04] Replace RAMs fail memtest with health ones from `eureka33`(P000262, P000263)** <br> **[2020/06/05] Down unexpectedly.** <br> **[2020/06/06] Hot carsh due to the pump power was not connected** | * Failure count: 3 |
 | eureka27 |  | * Failure count: 0 |
 | eureka28 |  | * Failure count: 0 |
 | eureka29 | **[2020/05/13] Down unexpectedly.** | * Failure count: 2 |
