@@ -16,7 +16,7 @@
 2. Cables of each nodes 
    1. CPU (8+8 pins)
    2. MB (24 pins)
-   3. Water PUMP (usb mini & 4 pins fans)
+   3. Water PUMP (usb mini-b & 4 pins fan power)
    4. GPU (8+6 or 8+8 pins)
    5. IB card and cable
    6. Ethernet cable
