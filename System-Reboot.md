@@ -14,10 +14,10 @@
    4. NAS (4)
    5. tumaz (1)
 2. Cables of each nodes 
-   1. CPU
-   2. MB
-   3. Water PUMP
-   4. GPU
+   1. CPU (8+8 pins)
+   2. MB (24 pins)
+   3. Water PUMP (usb mini & 4 pins fans)
+   4. GPU (8+6 or 8+8 pins)
    5. IB card and cable
    6. Ethernet cable
 3. After boot up system
