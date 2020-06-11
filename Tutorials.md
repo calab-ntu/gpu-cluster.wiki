@@ -6,9 +6,9 @@ TBF
 
 ### For beginners
 
-Here is a basic but complete example for running GAMER on Eureka using the
+Here is a basic but complete example based on the
 [3D Blast Wave](https://github.com/gamer-project/gamer/wiki/Quick-Start%3A-3D-Blast-Wave)
-test as a demo.
+test.
 
 1\. Go to your `work1` folder.
 
@@ -28,9 +28,9 @@ git clone https://github.com/gamer-project/gamer.git
 cd gamer/src
 ```
 
-Edit the `Makefile` (e.g., `vim Makefile`) as follows.
+Modify the `Makefile` (e.g., by `vim Makefile`) as follows.
 
-* Set the simulation options.
+* Set simulation options.
 ``` makefile
 SIMU_OPTION += -DGPU
 SIMU_OPTION += -DGPU_ARCH=TURING
@@ -40,7 +40,6 @@ SIMU_OPTION += -DSUPPORT_HDF5
 ```
 
 * Switch to the Intel compiler.
-
    * Simply uncomment the lines below `intel` and comment out
 those below `gnu`.
    * Make sure of switching from `icpc` to `mpicxx` (i.e., the first two lines below).
@@ -96,6 +95,15 @@ endif
 #endif
 ```
 
+* Set library paths (by uncommenting the lines below `NTU-eureka`)
+``` makefile
+# NTU-eureka (default: openmpi-intel)
+CUDA_PATH    := /software/cuda/default
+FFTW_PATH    := /software/fftw/default
+MPI_PATH     := /software/openmpi/default
+HDF5_PATH    := /software/hdf5/default
+```
+
 Compile the code.
 ``` bash
 make -j 8 
@@ -126,8 +134,26 @@ OMP_NTHREAD       8      # number of OpenMP threads (<=0=auto -> omp_get_max_thr
 cp ../../example/queue/submit_eureka.job .
 # Edit `submit_eureka.job` to
 #  (1) put your email after `#PBS -M` and
-#  (2) [optional] replace `nodes=2` in the line `#PBS -l` by the number of nodes you want to use
-qsub submit_eureka.job # It will return a unique job ID (e.g., 4279.eureka00.gpucluster.calab)
+#  (2) [optional] replace `nodes=2` by the number of nodes you want to use
+qsub submit_eureka.job # It will return a unique job ID (e.g., 4305.eureka00.gpucluster.calab)
+```
+
+You can monitor your run by `qstat`:
+
+``` bash
+Job id                    Name             User            Time Use S Queue
+------------------------- ---------------- --------------- -------- - -----
+4305.eureka00              gamer            fish                   0 R workq 
+```
+
+The status `R` (the character under `S`) suggests that the task is **Running**.
+This small test should take less than 1 min. The status will switch to `C`
+once the task is **Complete**.
+
+``` bash
+Job id                    Name             User            Time Use S Queue
+------------------------- ---------------- --------------- -------- - -----
+4305.eureka00              gamer            fish            00:10:20 C workq 
 ```
 
 7\. Visualize data with `yt`.
