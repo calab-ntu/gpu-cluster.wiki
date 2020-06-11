@@ -2,13 +2,18 @@
 
 ### For experienced users
 
-TBF
+* `Makefile`:
+   * Set `GPU_ARCH=TURING`
+   * Use the Intel compiler
+   * Library paths are predefined under `NTU-eureka`
+* Set `OMP_NTHREAD  8` in `Input__Parameter`
+* An example job script can be found at `gamer/example/queue/submit_eureka.job`. To request a different number of nodes, one can simply modify `nodes=2` but keep everything else the same.
 
 ### For beginners
 
 Here is a basic but complete example based on the
 [3D Blast Wave](https://github.com/gamer-project/gamer/wiki/Quick-Start%3A-3D-Blast-Wave)
-test.
+test. For details, see [GAMER wiki](https://github.com/gamer-project/gamer/wiki).
 
 1\. Go to your `work1` folder.
 
