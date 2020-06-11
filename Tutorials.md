@@ -109,25 +109,35 @@ cd BlastWave
 cp ../gamer .
 ```
 
-5\. Set the number of OpenMP threads per MPI process.
+5\. Set `OMP_NTHREAD` in `Input__Parameter`.
 
-Set `OMP_NTHREAD` in the runtime parameter file `Input__Parameter`.
+This is for setting the number of OpenMP threads per MPI process.
 On Eureka, we recommend to launch 2 MPI processes per node and 8
-OpenMP threads per MPI process (which is the default configuration
+OpenMP threads per MPI process (which is also the default configuration
 in `submit_eureka.job` &#8594; `mpirun -map-by ppr:2:socket:pe=8`).
 
 ```
 OMP_NTHREAD       8      # number of OpenMP threads (<=0=auto -> omp_get_max_threads) [-1]
 ```
 
-6\. Run GAMER
+6\. Run GAMER.
 
 ``` bash
 cp ../../example/queue/submit_eureka.job .
 # Edit `submit_eureka.job` to
-#  (1) put your email after `#PBS -M`
-#  (2) [optional] ... modify `nodes=2` in the line `#PBS -l` to
-qsub submit_eureka.job
+#  (1) put your email after `#PBS -M` and
+#  (2) [optional] replace `nodes=2` in the line `#PBS -l` by the number of nodes you want to use
+qsub submit_eureka.job # It will return a unique job ID (e.g., 4279.eureka00.gpucluster.calab)
 ```
 
 7\. Visualize data with `yt`.
+
+``` bash
+python plot_slice.py -s 10 -e 10
+
+...
+
+display Data_000010_Slice_z_density.png
+```
+
+[[images/blastwave.png | alt=blastwave]]
