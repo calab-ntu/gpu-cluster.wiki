@@ -16,7 +16,7 @@ export LD_LIBRARY_PATH
 export PATH
 ```
 
-## Necessary software for GAMER
+## Useful software
 |software|version|
 |:-------|:------|
 |  gcc   | * 9.3.0 (default) <br> * 8.4.0 |
@@ -25,10 +25,6 @@ export PATH
 | openmpi| * 3.1.5-intel (default) <br> * 4.0.3-gnu-mlnx |
 |  hdf5  | * 1.10.6 (default) <br> * 1.8.13 |
 |  gsl   | * 2.6 (default) |
-
-## Useful softwares
-|software|version|
-|-------:|------:|
 |gnuplot | * 5.2.8 (default) |
 
 
