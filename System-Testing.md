@@ -25,7 +25,7 @@ WIP
 
 ## GPU Burn-in Test
    0. Reference: https://github.com/Microway/gpu-burn
-   1. Clone the sourse from github:
+   1. Clone the source from github:
       ```bash
       git clone https://github.com/Microway/gpu-burn.git
       ```
@@ -37,7 +37,7 @@ WIP
          NVCCFLAGS=-gencode=arch=compute_75, code=sm_75 -I${CUDA_PATH}/include --fatbin
          ```
       2. `make`
-   3. Excute burn-in test
+   3. Execute burn-in test
       ```bash
       ./gpu_burn [run_time] > log.file #run time in unit of second
       ```
