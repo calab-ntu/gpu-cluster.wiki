@@ -7,11 +7,13 @@
 * Interactive queue: `qsub -I -lnodes=1:ppn=6 -lwalltime=4:0:0`
 
 ### Usage for queuing system
-|  node  | usage of q |
-|:-------|:----------|
-|eureka01-31|   gamerq   |
-|eureka32|   titanxq  |
-|eureka33|   deep learning   |
+| type of q |  describe |
+|:----------|:----------|
+
+|   wrokq   | Stable and ready to work |
+|   testq   | Is been maintained |
+|   titanxq | Computing node with 2 GTX titanx GPU |
+|   1080tiq | Computing node with GTX 1080ti GPU |
 
 ## GAMER
 
