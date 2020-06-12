@@ -9,7 +9,6 @@
 ### Usage for queuing system
 | type of q |  describe |
 |:----------|:----------|
-
 |   wrokq   | Stable and ready to work |
 |   testq   | Is been maintained |
 |   titanxq | Computing node with 2 GTX titanx GPU |
