@@ -1,4 +1,4 @@
-These softwares are under dircetry `/software`.
+These softwares are under directory `/software`.
 You can set `PATH` in `~/.bashrc`. Add lines below at the end of `~/.bashrc`
 ```bash
 # User specific aliases and functions
