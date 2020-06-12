@@ -11,7 +11,7 @@
    2. `vi /etc/group`
 
 3. copy the whole line that contains the target user from shadow file on spartan and append it to the same file on tumaz <br>
-   > don't modify any charactors!
+   > don't modify any characters!
    ```bash
    vi /etc/shadow
    ```
