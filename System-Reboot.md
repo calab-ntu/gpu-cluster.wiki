@@ -6,7 +6,7 @@
 5. **Optional** Log in to the switch, shut down the switch manually, and then unplug the two power cords. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Shut Down`
 
-## Check List Before Bootup System
+## Check List Before Boot Up System
 1. Power lines
    1. IB Switch power cables (2)
    2. Ethernet switch power cables (1)
@@ -16,7 +16,7 @@
 2. Cables of each nodes 
    1. CPU (8+8 pins)
    2. MB (24 pins)
-   3. Water PUMP (usb mini-b & 4 pins fan power)
+   3. Water PUMP (USB mini-b & 4 pins fan power)
    4. GPU (8+6 or 8+8 pins)
    5. IB card and cable
    6. Ethernet cable
