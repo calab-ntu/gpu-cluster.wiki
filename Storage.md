@@ -12,14 +12,14 @@
 
 * `/projectX` <br>
    size : 70 T <br>
-   This directry is totally full.
+   This directory is totally full.
 
 * `/projectY` <br>
    size : 73 T <br>
-   This directry still has avalible volume. Connect administrator to get quota.
+   This directory still has available volume. Connect administrator to get quota.
    
 * `/projectZ` <br>
    size : 88 T <br>
-   This directry still has avalible volume.
+   This directory still has available volume.
 ## Link
 [[ Home | Home ]]
