@@ -18,7 +18,7 @@ export PATH
 
 ## Necessary software for GAMER
 |software|version|
-|-------:|------:|
+|:-------|:------|
 |  gcc   | * 9.3.0 (default) <br> * 8.4.0 |
 |  cuda  | * 10.2 (default) <br> * 10.1 <br> * 10.0 |
 |  fftw  | * 2.1.5-intel (default) |
