@@ -6,7 +6,7 @@
 * Delete job: `qdel JOB_ID`
 * Interactive queue: `qsub -I -lnodes=1:ppn=6 -lwalltime=4:0:0`
 
-### Usage for queuing system
+### Node types for queuing system
 | type of q |  describe |
 |:----------|:----------|
 |   wrokq   | Stable and ready to work |
