@@ -15,15 +15,15 @@
    #GUI: enable NFS
    ```
 ### Client
-1. restart
+1. Restart
    ```bash
    /etc/init.d/nfs-kernel-server restart
    ```
-2. check
+2. Check
    ```bash
    showmount -e <NFS IP>
    ```
-3. mount
+3. Mount
    ```bash
    mount -t nfs 192.168.0.253:/volume1/gpucluster3 /projectY/
    ```
@@ -31,7 +31,7 @@
    ```
    "tumaz:/home   /home    nfs    defaults     0 0"
    ```
-4. mount all devices
+4. Mount all devices
    ```bash
    mount -a
    ```
@@ -40,7 +40,7 @@
 
 2. Insert the new disk into NFS
 
-3. open Quick link for ironman or eater <br>
+3. Open Quick link for ironman or eater <br>
    > See `/porject/tseng/notes/eureka/NFS_INFO`
 
 4. Storage Manager <br>
@@ -49,8 +49,8 @@
    3. follow the wizard instructions
 
 ## Miscellaneous
-1. create a space on eater for existing user on `eureka`
-   1. register target user info in `/etc/passwd` and `/etc/shadow` on `tumaz`
+1. Create a space on eater for existing user on `eureka`
+   1. Register target user info in `/etc/passwd` and `/etc/shadow` on `tumaz`
    2. `ssh gamer04`
    3. `ssh admincalab@eater`
    4. `sudo -i`
@@ -59,14 +59,14 @@
    7. `chown uid:gid user_name`
    > where uid and gid are recoded in /etc/passwd on spartan
 
-2. expand storage volume
+2. Expand storage volume
    1. `open DSM`
    2. `storage manager`
    3. `storage pool`
    4. `Action`
    5. `add drive`
 
-3. add new storage volume
+3. Add new storage volume
    1. `storage manager`
    2. `volume`
    3. `create`
@@ -80,6 +80,10 @@
 
 4. change_from_ext4_volume_to_btrfs_volume <br>
    https://www.synology.com/en-us/knowledgebase/DSM/tutorial/Storage/How_to_change_from_ext4_volume_to_btrfs_volume
+
+5. Synchronize with an NTP server
+   1. `Control Panel` &#8594; `System` &#8594; `Regional Options` &#8594; `Time`
+   2. Choose `Synchronize with an NTP server` and pick `pool.ntp.org` &#8594; `Update Now` &#8594; `Apply`
 
 ## Maintenance
 
