@@ -70,11 +70,11 @@
    vi /etc/passwd
    ```
 10. keep our database up-to-date and release it to NIS clients
-   ```bash
-   /usr/lib/yp/ypinit -m
-   #hit [ctrl]-d 
-   #hit [y]
-   ```
+    ```bash
+    /usr/lib/yp/ypinit -m
+    #hit [ctrl]-d 
+    #hit [y]
+    ```
 11. check the owership for all user on `eureka00:/home` and `tumaz:/home`
 
 12. initiate eureka environment
