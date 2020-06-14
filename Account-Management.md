@@ -120,6 +120,12 @@ First, `ssh` to `tumaz` or `eater`:
    ```bash
    quotaon -auvg
    ```
+*  create an account on eater
+   1. Go to GUI interface by internet broswer
+   2. Control panel
+   3. User
+   4. Create user
+   5. ![](https://github.com/calab-ntu/eureka/blob/master/screenshot.png?raw=true)
 *  create a directory for user on `eater:/projectY`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
