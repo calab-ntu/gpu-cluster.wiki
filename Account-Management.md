@@ -75,9 +75,8 @@
 10. set quota(ext4) on `tumaz:/home/NewID` for new user
 11. set quota(btrfs) on `ironman:/work1` for new user
 
-&dagger; UID is the number following "next"
-
-Open tumaz:/etc/passwd
+&dagger; UID is the number following "next"<br/>
+Open tumaz:/etc/passwd, then you will see...
 ```bash
 ###############################################
 #  computational astrophysics lab (next 1053) #
