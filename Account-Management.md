@@ -65,15 +65,16 @@
    #hit [ctrl]-d 
    #hit [y]
    ```
-9. check the owership for all user on `eureka:/home` and `tumaz:/home`
+9. check the owership for all user on `eureka00:/home` and `tumaz:/home`
 
 10. initiate eureka environment
     ```bash
     su NewID
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-10. set quota to `tumaz:/home/NewID`
-11. set 
+10. set quota on `tumaz:/home/NewID` for new user
+11. set quota on `ironman:/work1` for new user
+
 &dagger; UID is the number following "next"
 ```bash
 ###############################################
