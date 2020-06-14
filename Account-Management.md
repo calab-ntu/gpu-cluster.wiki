@@ -8,11 +8,9 @@
 2. copy the whole line that contains the target user from `/etc/passwd` on spartan and append it to the same file on tumaz <br>
    > don't modify UID and GID!
 
-3. copy the whole line that contains the target user from shadow file on spartan and append it to the same file on tumaz <br>
+3. copy the whole line that contains the target user from `/etc/shadow` on spartan and append it to the same file on tumaz <br>
    > don't modify any characters!
-   ```bash
-   vi /etc/shadow
-   ```
+
 4. keep our database up-to-date and release it to NIS clients
    ```bash
    /usr/lib/yp/ypinit -m
