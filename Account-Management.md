@@ -32,7 +32,8 @@
 > Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
 
 ### Add new coming user
-* log in as root
+-1. ssh tumaz
+0. sudo -i
 1. add new coming user
    ```bash
    adduser NewID
