@@ -63,6 +63,11 @@
    su new_user
    sh /work1/shared/eureka/helper_script/ssh_first_time.sh
    ```
+&dagger; UID is the number following "next"
+> ###############################################
+> #  computational astrophysics lab (next 1053) #
+> ###############################################
+&Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
 ### Ext4
