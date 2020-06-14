@@ -83,17 +83,18 @@
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
 13. set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
-    a. `ssh admincalab@tumaz`<br/>
+    a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u tseng 200M 220M 0 0 /`<br/>
     d. `setquota -t 864000 864000 /`<br/>
     e. `quota -vs NewID`<br/>
 14. set quota (btrfs) on `ironman:/work1` for new user<br/>
-    a. `ssh root@ironman`<br/>
-    b. `mkdir NewID`<br/>
-    c. `chown NewID:calab NewID/`<br/>
-    d. `btrfs subvolume create /volume2/gpucluster4/NewID`<br/>
-    e. `btrfs qgroup limit 500MB /volume2/gpucluster4/NewID`<br/>
+    a. `ssh OurLabID@@ironman`<br/>
+    b. `sudo -i`<br/>
+    b. `mkdir /volume1/gpucluster1/NewID`<br/>
+    c. `chown NewID:calab /volume1/gpucluster1/NewID/`<br/>
+    d. `btrfs subvolume create /volume1/gpucluster1/NewID`<br/>
+    e. `btrfs qgroup limit 500MB /volume1/gpucluster1/NewID`<br/>
     f. `btrfs qgroup show .`<br/>
 
 &dagger; UID is the number following "next"<br/>
