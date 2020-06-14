@@ -56,19 +56,24 @@
    usermod -g <GID> NewID
    ```
 7. add 1 to the number following `next`&dagger; (In this case 1053->1054)
-```bash
-vi /etc/passwd
-```
+   ```bash
+   vi /etc/passwd
+   ```
 8. keep our database up-to-date and release it to NIS clients
    ```bash
    /usr/lib/yp/ypinit -m
    #hit [ctrl]-d 
    #hit [y]
    ```
-```bash
-su NewID
-sh /work1/shared/eureka/helper_script/ssh_first_time.sh
-```
+9. check the owership for all user on `eureka:/home` and `tumaz:/home`
+
+10. initiate eureka environment
+    ```bash
+    su NewID
+    sh /work1/shared/eureka/helper_script/ssh_first_time.sh
+    ```
+10. set quota to `tumaz:/home/NewID`
+11. set 
 &dagger; UID is the number following "next"
 ```bash
 ###############################################
