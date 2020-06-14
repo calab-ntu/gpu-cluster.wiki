@@ -47,11 +47,11 @@
    `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash`
    `NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash`
    ```
-5. modify `UID` to UID&dagger
+5. modify `UID` to UID&dagger;
    ```bash
    usermod -u 1500 NewID
    ```
-6. modify `GID` to GID&Dagger
+6. modify `GID` to GID&Dagger;
    ```bash
    usermod -g 1000 NewID
    ```
