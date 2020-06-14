@@ -63,6 +63,14 @@
    su new_user
    sh /work1/shared/eureka/helper_script/ssh_first_time.sh
    ```
+8. keep our database up-to-date and release it to NIS clients
+   ```bash
+   /usr/lib/yp/ypinit -m
+   #hit [ctrl]-d 
+   #hit [y]
+   ```
+
+
 &dagger; UID is the number following "next"
 ```bash
 ###############################################
