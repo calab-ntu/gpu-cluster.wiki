@@ -76,6 +76,7 @@
 11. set quota(btrfs) on `ironman:/work1` for new user
 
 &dagger; UID is the number following "next"
+
 Open tumaz:/etc/passwd
 ```bash
 ###############################################
