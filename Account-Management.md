@@ -85,14 +85,14 @@
 13. set quota(ext4) on `tumaz:/home/NewID` for new user
     a. `setquota -u tseng 200M 220M 0 0 /`
     b. `setquota -t 864000 864000 /`
-14. set quota(btrfs) on `ironman:/work1` for new user
-    * create a directory for user on `ironman`
-    a. `ssh root@ironman`
-    b. `mkdir NewID`
-    c. `chown NewID:calab NewID/`
-    d. `btrfs subvolume create /volume2/gpucluster4/NewID`
-    e. `btrfs qgroup limit 500MB /volume2/gpucluster4/NewID`
-    f. `btrfs qgroup show .`
+14. set quota(btrfs) on `ironman:/work1` for new user<br/>
+    * create a directory for user on `ironman`<br/>
+    a. `ssh root@ironman`<br/>
+    b. `mkdir NewID`<br/>
+    c. `chown NewID:calab NewID/`<br/>
+    d. `btrfs subvolume create /volume2/gpucluster4/NewID`<br/>
+    e. `btrfs qgroup limit 500MB /volume2/gpucluster4/NewID`<br/>
+    f. `btrfs qgroup show .`<br/>
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
