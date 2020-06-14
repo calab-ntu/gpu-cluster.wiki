@@ -91,11 +91,11 @@
 14. set quota (btrfs) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@@ironman`<br/>
     b. `sudo -i`<br/>
-    b. `mkdir /volume1/gpucluster1/NewID`<br/>
-    c. `chown NewID:calab /volume1/gpucluster1/NewID/`<br/>
-    d. `btrfs subvolume create /volume1/gpucluster1/NewID`<br/>
-    e. `btrfs qgroup limit 500MB /volume1/gpucluster1/NewID`<br/>
-    f. `btrfs qgroup show .`<br/>
+    c. `mkdir /volume1/gpucluster1/NewID`<br/>
+    d. `chown NewID:calab /volume1/gpucluster1/NewID/`<br/>
+    e. `btrfs subvolume create /volume1/gpucluster1/NewID`<br/>
+    f. `btrfs qgroup limit 500MB /volume1/gpucluster1/NewID`<br/>
+    g. `btrfs qgroup show .`<br/>
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
