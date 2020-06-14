@@ -77,7 +77,7 @@
 
 &dagger; UID is the number following "next"
 ```bash
-`tumaz:/etc/passwd`
+**tumaz:/etc/passwd**
 ###############################################
 #  computational astrophysics lab (next 1053) #
 ###############################################
