@@ -35,8 +35,8 @@
 * log in as root
    ```bash
    adduser NewID
-   > click [Enter]
-   > Is the information correct? [Y/n] Y
+> click [Enter]
+> Is the information correct? [Y/n] Y
 
    mkdir /work1/new_user
    chmod 755 /work1/new_user
