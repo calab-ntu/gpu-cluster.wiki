@@ -44,8 +44,8 @@
 3. cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` and paste to the proper position. e.g., `Master`
 4. add formal English name and email for new user
    ```bash
-   `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash`
-   `NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash`
+   NewID:x:1003:1004:,,,:/home/tester2:/bin/bash
+   NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash
    ```
 5. modify `UID` to UID&dagger;
    ```bash
@@ -55,7 +55,7 @@
    ```bash
    usermod -g <GID> NewID
    ```
-
+7. add 1 to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
    mkdir /work1/new_user
    chmod 755 /work1/new_user
