@@ -76,8 +76,8 @@
 11. set quota(btrfs) on `ironman:/work1` for new user
 
 &dagger; UID is the number following "next"
+Open tumaz:/etc/passwd
 ```bash
-**tumaz:/etc/passwd**
 ###############################################
 #  computational astrophysics lab (next 1053) #
 ###############################################
@@ -85,7 +85,7 @@
 &Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
-### Ext4 (`tumaz:/`, `eatear:/projectY`)
+### Ext4 (`tumaz:/`, `eater:/projectY`)
 First, `ssh` to `tumaz` or `eater`:
 *  turn off quota
    ```bash
@@ -127,7 +127,7 @@ First, `ssh` to `tumaz` or `eater`:
    repquota -auvs
    ```
 
-###  btrfs (`ironman:/work1`, `ironman:/projectX`, and `eatear:/projectZ`)
+###  btrfs (`ironman:/work1`, `ironman:/projectX`, and `eater:/projectZ`)
 First, `ssh` to `ironman` or `eater`:
 *  set quota
    1. `btrfs subvolume create /volume2/gpucluster4/[userName]`
