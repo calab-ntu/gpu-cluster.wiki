@@ -49,11 +49,11 @@
    ```
 5. modify `UID` to UID&dagger;
    ```bash
-   usermod -u _UID_ NewID
+   usermod -u <UID> NewID
    ```
 6. modify `GID` to GID&Dagger;
    ```bash
-   usermod -g _GID_ NewID
+   usermod -g <GID> NewID
    ```
 
    ```bash
