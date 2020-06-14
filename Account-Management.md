@@ -56,21 +56,19 @@
    usermod -g <GID> NewID
    ```
 7. add 1 to the number following `next`&dagger; (In this case 1053->1054)
-   ```bash
-   mkdir /work1/new_user
-   chmod 755 /work1/new_user
-   chown -R new_user:calab /work1/new_user
-   su new_user
-   sh /work1/shared/eureka/helper_script/ssh_first_time.sh
-   ```
+```bash
+vi /etc/passwd
+```
 8. keep our database up-to-date and release it to NIS clients
    ```bash
    /usr/lib/yp/ypinit -m
    #hit [ctrl]-d 
    #hit [y]
    ```
-
-
+```bash
+su NewID
+sh /work1/shared/eureka/helper_script/ssh_first_time.sh
+```
 &dagger; UID is the number following "next"
 ```bash
 ###############################################
