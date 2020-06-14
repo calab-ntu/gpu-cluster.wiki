@@ -128,9 +128,9 @@ First, `ssh` to `tumaz` or `eater`:
    5. Except for these two steps, the others follow the preset values. (PWD is set to the same as root on eureka)
    ![](https://github.com/calab-ntu/eureka/blob/master/screenshot.png?raw=true)<br/>
    ![](https://github.com/calab-ntu/eureka/blob/master/screenshot_1.png?raw=true)<br/>
-   6. ssh OurLabID@eater
-   7. sudo -i
-   8. chown NewID:calab /volume1/gpucluster3/NewID
+   6. `ssh OurLabID@eater`
+   7. `sudo -i`
+   8. `chown NewID:calab /volume1/gpucluster3/NewID`
 *  create a directory for user on `eater:/projectY`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
