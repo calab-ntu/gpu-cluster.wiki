@@ -64,7 +64,7 @@
    ```bash
    chown NewID:calab /home/NewID
    ```
-  Note that `calab` only applies to one who belong to calab.
+   Note that `calab` only applies to one who belong to calab.<br/>
 9. add `1` to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
    vi /etc/passwd
