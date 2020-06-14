@@ -72,8 +72,8 @@
     su NewID
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-10. set quota(ext4) on `tumaz:/home/NewID` for new user
-11. set quota(btrfs) on `ironman:/work1` for new user
+10. set quota(ext4) on `tumaz:/home/NewID` for new user (see below section)
+11. set quota(btrfs) on `ironman:/work1` for new user (see below section)
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
