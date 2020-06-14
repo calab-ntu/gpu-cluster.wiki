@@ -60,25 +60,30 @@
    ```bash
    usermod -g <GID> NewID
    ```
-8. add 1 to the number following `next`&dagger; (In this case 1053->1054)
+8. change owership on `tumaz:/home/NewID`
+   ```bash
+   chown NewID:calab /home/NewID
+   ```
+  Note that `calab` only applies to one who belong to calab.
+9. add `1` to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
    vi /etc/passwd
    ```
-9. keep our database up-to-date and release it to NIS clients
+10. keep our database up-to-date and release it to NIS clients
    ```bash
    /usr/lib/yp/ypinit -m
    #hit [ctrl]-d 
    #hit [y]
    ```
-10. check the owership for all user on `eureka00:/home` and `tumaz:/home`
+11. check the owership for all user on `eureka00:/home` and `tumaz:/home`
 
-11. initiate eureka environment
+12. initiate eureka environment
     ```bash
     su NewID
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-12. set quota(ext4) on `tumaz:/home/NewID` for new user (see below section)
-13. set quota(btrfs) on `ironman:/work1` for new user (see below section)
+13. set quota(ext4) on `tumaz:/home/NewID` for new user (see below section)
+14. set quota(btrfs) on `ironman:/work1` for new user (see below section)
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
