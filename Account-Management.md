@@ -86,7 +86,6 @@
     a. `setquota -u tseng 200M 220M 0 0 /`
     b. `setquota -t 864000 864000 /`
 14. set quota(btrfs) on `ironman:/work1` for new user<br/>
-    * create a directory for user on `ironman`<br/>
     a. `ssh root@ironman`<br/>
     b. `mkdir NewID`<br/>
     c. `chown NewID:calab NewID/`<br/>
