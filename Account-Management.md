@@ -88,7 +88,10 @@
     c. `setquota -u tseng 200M 220M 0 0 /`<br/>
     d. `setquota -t 864000 864000 /`<br/>
     e. `quota -vs NewID`<br/>
-14. set quota (btrfs) on `ironman:/work1` for new user<br/>
+14. migrating user from `tumaz` to `iromman`<br/>
+    a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
+    b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
+15. set quota (btrfs) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@@ironman`<br/>
     b. `sudo -i`<br/>
     c. `mkdir /volume1/gpucluster1/NewID`<br/>
