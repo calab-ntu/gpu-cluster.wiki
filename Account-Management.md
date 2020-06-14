@@ -156,12 +156,12 @@ First, `ssh` to `tumaz` or `eater`:
    4. `chown NewID:calab /volume2/gpucluster4/NewID`
 
 *  set quota
-   1. `btrfs subvolume create /volume2/gpucluster4/[userName]`
-   2. `btrfs qgroup limit 5T /volume2/gpucluster4/[userName]`
+   1. `btrfs subvolume create /volume2/gpucluster4/NewID`
+   2. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
 
 *  show quota
    ```bash
-   btrfs qgroup show -pcreF /volume2/gpucluster4/[userName]/
+   btrfs qgroup show -pcreF /volume2/gpucluster4/NewID/
    btrfs qgroup show .
    ```
 
