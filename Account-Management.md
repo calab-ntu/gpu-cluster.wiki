@@ -32,49 +32,49 @@
 > Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
 
 ### Add new coming user
--1. `ssh tumaz`<br/>
-0. `sudo -i`<br/>
-1. add new coming user
+0 `ssh tumaz`<br/>
+1. `sudo -i`<br/>
+2. add new coming user
    ```bash
    adduser NewID
 > ```
 > click [Enter] successively
 > Is the information correct? [Y/n] Y
 > ```
-2. Open `/etc/passwd`
-3. cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` and paste to the proper position. e.g., `Master`
-4. add formal English name and email for new user
+3. Open `/etc/passwd`
+4. cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` and paste to the proper position. e.g., `Master`
+5. add formal English name and email for new user
    ```bash
    NewID:x:1003:1004:,,,:/home/tester2:/bin/bash
    NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash
    ```
-5. modify `UID` to UID&dagger;
+6. modify `UID` to UID&dagger;
    ```bash
    usermod -u <UID> NewID
    ```
-6. modify `GID` to GID&Dagger;
+7. modify `GID` to GID&Dagger;
    ```bash
    usermod -g <GID> NewID
    ```
-7. add 1 to the number following `next`&dagger; (In this case 1053->1054)
+8. add 1 to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
    vi /etc/passwd
    ```
-8. keep our database up-to-date and release it to NIS clients
+9. keep our database up-to-date and release it to NIS clients
    ```bash
    /usr/lib/yp/ypinit -m
    #hit [ctrl]-d 
    #hit [y]
    ```
-9. check the owership for all user on `eureka00:/home` and `tumaz:/home`
+10. check the owership for all user on `eureka00:/home` and `tumaz:/home`
 
-10. initiate eureka environment
+11. initiate eureka environment
     ```bash
     su NewID
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-10. set quota(ext4) on `tumaz:/home/NewID` for new user (see below section)
-11. set quota(btrfs) on `ironman:/work1` for new user (see below section)
+12. set quota(ext4) on `tumaz:/home/NewID` for new user (see below section)
+13. set quota(btrfs) on `ironman:/work1` for new user (see below section)
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
