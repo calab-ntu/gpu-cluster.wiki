@@ -72,8 +72,8 @@
     su NewID
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-10. set quota on `tumaz:/home/NewID` for new user
-11. set quota on `ironman:/work1` for new user
+10. set quota(ext4) on `tumaz:/home/NewID` for new user
+11. set quota(btrfs) on `ironman:/work1` for new user
 
 &dagger; UID is the number following "next"
 ```bash
@@ -84,7 +84,7 @@
 &Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
-### Ext4
+### Ext4 (`tumaz:/`, `eatear:/projectY`, and `eatear:/projectZ`)
 
 1. turn off quota
    ```bash
