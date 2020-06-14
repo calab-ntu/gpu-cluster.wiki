@@ -84,7 +84,7 @@
 &Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
-### Ext4 (`tumaz:/`, `eatear:/projectY`, and `eatear:/projectZ`)
+### Ext4 (`tumaz:/`, `eatear:/projectY`)
 
 1. turn off quota
    ```bash
@@ -126,7 +126,7 @@
    repquota -auvs
    ```
 
-###  btrfs
+###  btrfs (`ironman:/work1`, `ironman:/projectX`, and `eatear:/projectZ`)
 1. set quota
    1. `btrfs subvolume create /volume2/gpucluster4/[userName]`
    2. `btrfs qgroup limit 5T /volume2/gpucluster4/[userName]`
