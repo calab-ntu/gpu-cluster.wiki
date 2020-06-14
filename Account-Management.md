@@ -49,11 +49,11 @@
    ```
 5. modify `UID` to UID&dagger;
    ```bash
-   usermod -u 1500 NewID
+   usermod -u _UID_ NewID
    ```
 6. modify `GID` to GID&Dagger;
    ```bash
-   usermod -g 1000 NewID
+   usermod -g _GID_ NewID
    ```
 
    ```bash
@@ -64,9 +64,11 @@
    sh /work1/shared/eureka/helper_script/ssh_first_time.sh
    ```
 &dagger; UID is the number following "next"
-`###############################################`
-`#  computational astrophysics lab (next 1053) #`
-`###############################################`
+```bash
+###############################################
+#  computational astrophysics lab (next 1053) #
+###############################################
+```
 &Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
