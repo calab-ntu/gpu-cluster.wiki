@@ -47,6 +47,15 @@
    `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash`
    `NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash`
    ```
+5. modify UID to predefined order
+   ```bash
+   usermod -u 1500 NewID
+   ```
+6. modify GID to `1000`
+   ```bash
+   usermod -g 1000 NewID
+   ```
+
    ```bash
    mkdir /work1/new_user
    chmod 755 /work1/new_user
