@@ -17,7 +17,7 @@
    #hit [ctrl]-d 
    #hit [y]
    ```
-5. make home directory for user
+5. make home directory for migrating user
    ```bash
    mkhomedir_helper <user ID>
    ```
