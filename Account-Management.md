@@ -43,7 +43,7 @@
 > ```
 3. Open `tumaz:/etc/passwd`
 4. cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste to the proper position. e.g., `Master`
-5. add formal English name and email for new user
+5. add formal English name and email for new user<br/>
    before adding
    ```bash
    NewID:x:1003:1004:,,,:/home/tester2:/bin/bash
