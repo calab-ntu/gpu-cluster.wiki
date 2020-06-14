@@ -82,8 +82,17 @@
     su NewID
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-13. set quota(ext4) on `tumaz:/home/NewID` for new user (see below section)
-14. set quota(btrfs) on `ironman:/work1` for new user (see below section)
+13. set quota(ext4) on `tumaz:/home/NewID` for new user
+    a. `setquota -u tseng 200M 220M 0 0 /`
+    b. `setquota -t 864000 864000 /`
+14. set quota(btrfs) on `ironman:/work1` for new user
+    * create a directory for user on `ironman`
+    a. `ssh root@ironman`
+    b. `mkdir NewID`
+    c. `chown NewID:calab NewID/`
+    d. `btrfs subvolume create /volume2/gpucluster4/NewID`
+    e. `btrfs qgroup limit 500MB /volume2/gpucluster4/NewID`
+    f. `btrfs qgroup show .`
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
@@ -105,7 +114,7 @@ First, `ssh` to `tumaz` or `eater`:
    ```bash
    quotaon -auvg
    ```
-*  set quota on NAS
+*  create a directory for user on NAS
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh eureka`
    2. `su`
