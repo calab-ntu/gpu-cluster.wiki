@@ -117,14 +117,12 @@ First, `ssh` to `tumaz` or `eater`:
    ```bash
    quotaon -auvg
    ```
-*  create a directory for user on NAS
+*  create a directory for user on `eater:/projectY`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
-   1. `ssh eureka`
-   2. `su`
-   3. `mkdir [user name]`
-   4. `chown [user name]:calab [user name]/`
-   5. `ssh admincalab@eater`
-   6. `sudo -i`
+   1. `ssh OurLabID@eater`
+   2. `sudo -i`
+   3. `mkdir /volume1/gpucluster3/NewID`
+   4. `chown NewID:calab /volume1/gpucluster3/NewID`
 
 *  set quota for user
    ```
@@ -150,7 +148,13 @@ First, `ssh` to `tumaz` or `eater`:
    ```
 
 ###  btrfs (`ironman:/work1`, `ironman:/projectX`, and `eater:/projectZ`)
-First, `ssh` to `ironman` or `eater`:
+*  create a directory for user on `eater:/projectZ`
+   > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
+   1. `ssh OurLabID@eater`
+   2. `sudo -i`
+   3. `mkdir /volume2/gpucluster4/NewID`
+   4. `chown NewID:calab /volume2/gpucluster4/NewID`
+
 *  set quota
    1. `btrfs subvolume create /volume2/gpucluster4/[userName]`
    2. `btrfs qgroup limit 5T /volume2/gpucluster4/[userName]`
