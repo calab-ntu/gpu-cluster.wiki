@@ -85,7 +85,7 @@ Open tumaz:/etc/passwd, then you will see...
 &Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
-### Ext4 (`tumaz:/`, `eater:/projectY`)
+### Ext4 (`tumaz:/home`, `eater:/projectY`)
 First, `ssh` to `tumaz` or `eater`:
 *  turn off quota
    ```bash
