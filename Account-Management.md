@@ -5,7 +5,7 @@
    ```bash
    sudo -i
    ```
-2. copy the whole line that contains the target user from `/etc/passwd` file on spartan and append it to the same file on tumaz <br>
+2. copy the whole line that contains the target user from `/etc/passwd` on spartan and append it to the same file on tumaz <br>
    > don't modify UID and GID!
 
 3. copy the whole line that contains the target user from shadow file on spartan and append it to the same file on tumaz <br>
