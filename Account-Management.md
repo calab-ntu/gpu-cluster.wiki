@@ -79,7 +79,7 @@
 
 12. initiate eureka environment
     ```bash
-    su NewID
+    su NewID@eureka
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
 13. set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
