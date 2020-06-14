@@ -33,14 +33,20 @@
 
 ### Add new coming user
 * log in as root
+1. add new coming user
    ```bash
    adduser NewID
 > ```
 > click [Enter] successively
 > Is the information correct? [Y/n] Y
 > ```
-   Open `/etc/passwd`
-
+2. Open `/etc/passwd`
+3. cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` and paste to the proper position. e.g., `Master`
+4. add formal English name and email for new user
+   ```bash
+   `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash`
+   `NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash`
+   ```
    ```bash
    mkdir /work1/new_user
    chmod 755 /work1/new_user
