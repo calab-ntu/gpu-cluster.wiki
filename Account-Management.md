@@ -36,7 +36,7 @@
    ```bash
    adduser NewID
 > ```
-> click [Enter]
+> click [Enter] successively
 > Is the information correct? [Y/n] Y
 > ```
    mkdir /work1/new_user
