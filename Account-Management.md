@@ -85,16 +85,16 @@
 
 ## Disk Quota
 ### Ext4 (`tumaz:/`, `eatear:/projectY`)
-
-1. turn off quota
+First, `ssh` to `tumaz` or `eater`:
+*  turn off quota
    ```bash
    quotaoff -a
    ```
-2. turn on quota
+*  turn on quota
    ```bash
    quotaon -auvg
    ```
-3. set quota on NAS
+*  set quota on NAS
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh eureka`
    2. `su`
@@ -103,7 +103,7 @@
    5. `ssh admincalab@eater`
    6. `sudo -i`
 
-4. set quota for user
+*  set quota for user
    ```
    # A: name
    # B: quotaformat
@@ -121,17 +121,18 @@
    # TB = 1073741824 kB
    ```
    > The maximum volume of Ext4 format is limited as 4T.
-5. report quoata
+*  report quoata
    ```bash
    repquota -auvs
    ```
 
 ###  btrfs (`ironman:/work1`, `ironman:/projectX`, and `eatear:/projectZ`)
-1. set quota
+First, `ssh` to `ironman` or `eater`:
+*  set quota
    1. `btrfs subvolume create /volume2/gpucluster4/[userName]`
    2. `btrfs qgroup limit 5T /volume2/gpucluster4/[userName]`
 
-2. show quota
+*  show quota
    ```bash
    btrfs qgroup show -pcreF /volume2/gpucluster4/[userName]/
    btrfs qgroup show .
