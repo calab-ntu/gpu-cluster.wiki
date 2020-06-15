@@ -1,23 +1,23 @@
 ## Add Users
-###  migrate exiting user on spartan to tumaz
+###  Migrate exiting user on spartan to tumaz
 
 1. 
    ```bash
    sudo -i
    ```
-2. copy the whole line that contains the target user from `/etc/passwd` on spartan and append it to the same file on tumaz <br>
+2. Copy the whole line that contains the target user from `/etc/passwd` on spartan and append it to the same file on tumaz <br>
    > don't modify UID and GID!
 
-3. copy the whole line that contains the target user from `/etc/shadow` on spartan and append it to the same file on tumaz <br>
+3. Copy the whole line that contains the target user from `/etc/shadow` on spartan and append it to the same file on tumaz <br>
    > don't modify any characters!
 
-4. keep our database up-to-date and release it to NIS clients
+4. Keep our database up-to-date and release it to NIS clients
    ```bash
    /usr/lib/yp/ypinit -m
    #hit [ctrl]-d 
    #hit [y]
    ```
-5. make home directory for migrating user
+5. Make home directory for migrating user
    ```bash
    mkhomedir_helper <user ID>
    ```
