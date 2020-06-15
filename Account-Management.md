@@ -36,7 +36,7 @@
 1. `sudo -i`<br/>
 2. Add new coming user with specified UID&dagger;/GID&Dagger;
    ```bash
-   adduser NewID --uid <UID> --gid <GID>
+   useradd NewID --uid <UID> --gid <GID> -c "FullName (Email)"
 > ```
 > click [Enter] successively
 > Is the information correct? [Y/n] Y
