@@ -72,7 +72,7 @@
 10. Set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
-    c. `setquota -u tseng 200M 220M 0 0 /`<br/>
+    c. `setquota -u NewID 200M 220M 0 0 /`<br/>
     d. `setquota -t 864000 864000 /`<br/>
     e. `quota -vs NewID`<br/>
 11. Migrating user from `tumaz` to `iromman`<br/>
@@ -81,7 +81,7 @@
 12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
-    c. `setquota -u tseng 515G 639G 0 0 /`<br/>
+    c. `setquota -u NewID 515G 639G 0 0 /`<br/>
     d. `quota -vs NewID`<br/>
 
 &dagger; UID is the number following "next"<br/>
