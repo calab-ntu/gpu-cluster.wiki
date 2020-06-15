@@ -38,7 +38,7 @@
    ```bash
    useradd NewID -m --uid UID --gid GID -c "FullName (Email)" -p PASSWORD
 3. Open `tumaz:/etc/passwd`
-4. Cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste to the proper position. e.g., `Master`
+4. Cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste it to the proper position. e.g., `Master`
 
 5. Add `1` to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
