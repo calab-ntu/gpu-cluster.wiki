@@ -81,7 +81,7 @@
 12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
-    c. `setquota -u NewID 515G 639G 0 0 /`<br/>
+    c. `setquota -u NewID -F vfsv0 540016640 670040064 0 0 /volume1`<br/>
     d. `quota -vs NewID`<br/>
 
 &dagger; UID is the number following "next"<br/>
