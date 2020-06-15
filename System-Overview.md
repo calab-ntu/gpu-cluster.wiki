@@ -1,10 +1,8 @@
 ## Components
-1. Login node with AMD Ryzen 2950x and RTX2080
-2. Computing node <br>
-   * 30 nodes with AMD Ryzen 2950x and RTX 2080super
-   * 1 node with AMD Ryzen 2950x and RTX 2080
-   * 1 node with AMD Ryzen 2950x and 2 GTX titanX
-   * 1 node with AMD Ryzen 2950x and 2 GTX 1080ti
+1. 1 Login node 
+2. 33 Computing nodes <br>
+   Each node has 16 cores 32 tread CPU and a NVIDIA GPU. <br>
+   Click [[System Specification | System Specification ]]o see detail spec.
 3. [[Storage | Storage]] <br>
    Total volume : 266T
 
