@@ -37,10 +37,6 @@
 2. Add new coming user with specified UID&dagger;/GID&Dagger;
    ```bash
    useradd NewID -m --uid <UID> --gid <GID> -c "FullName (Email)" -p PASSWORD
-> ```
-> click [Enter] successively
-> Is the information correct? [Y/n] Y
-> ```
 3. Open `tumaz:/etc/passwd`
 4. Cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste to the proper position. e.g., `Master`
 
