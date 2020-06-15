@@ -34,7 +34,7 @@
 ### Adding new users
 0. `ssh tumaz`<br/>
 1. `sudo -i`<br/>
-2. Add new coming user with specified UID&dagger;/GID&Dagger;
+2. Add new coming user with the specified UID&dagger;/GID&Dagger;
    ```bash
    useradd NewID -m --uid <UID> --gid <GID> -c "FullName (Email)" -p PASSWORD
 3. Open `tumaz:/etc/passwd`
