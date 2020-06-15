@@ -63,7 +63,7 @@
 9. Set quota (ext4) on `tumaz:/home/NewID` for new user (do NOT modify the numbers below) <br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
-    c. `setquota -u NewID 200M 220M 0 0 /`<br/>
+    c. `setquota -u NewID 1024M 1024M 0 0 /`<br/>
     d. `quota -vs NewID` (check)<br/>
 10. Migrating user from `tumaz` to `iromman`<br/>
     a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
