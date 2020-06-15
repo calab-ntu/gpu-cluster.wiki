@@ -50,7 +50,7 @@
     #hit [ctrl]-d 
     #hit [y]
     ```
-7. Check the owership for all user on `eureka00:/home` and `tumaz:/home`
+7. Check the ownership for all user on `eureka00:/home` and `tumaz:/home`
 
 8. Initiate eureka environment
     ```bash
@@ -84,7 +84,7 @@ Open tumaz:/etc/passwd, then you will see...
 #  computational astrophysics lab (next 1053) #
 ###############################################
 ```
-&Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
+&Dagger; GID is `1000` if this new coming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
 ### Ext4 (`tumaz:/home`, `eater:/projectY`, and `ironman:/work1`)
