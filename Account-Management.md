@@ -29,7 +29,7 @@
 >      *) return;;
 > esac
 > ```
-> Directory `/etc/skel/` is used to initiate home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new user will not encounter the same issue.
+> Directory `/etc/skel/` is used to initiate the home directory when a user is first created. So you could modify the `/etc/skel/.bashrc` directly. By doing so, all new users will not encounter the same issue.
 
 ### Adding new users
 0. `ssh tumaz`<br/>
@@ -57,7 +57,7 @@
     su NewID@eureka
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-9. Set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
+9. Set quota (ext4) on `tumaz:/home/NewID` for new user (do NOT modify the numbers below) <br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u NewID 200M 220M 0 0 /`<br/>
