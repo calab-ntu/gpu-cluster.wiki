@@ -51,7 +51,10 @@
     #hit [y]
     ```
 7. Check the ownership for all user on `eureka00:/home` and `tumaz:/home`
-
+    ```bash
+    eureka $ ls -l /home/NewID
+    tumaz  $ ls -l /home/NewID
+    ```
 8. Initiate eureka environment
     ```bash
     su NewID@eureka
