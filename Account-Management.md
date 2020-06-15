@@ -122,7 +122,7 @@ First, `ssh` to `tumaz` or `eater`:
    3. `mkdir /volume1/gpucluster3/NewID`
    4. `chown NewID:calab /volume1/gpucluster3/NewID`
 
-*  Set quota for user
+*  Set quota for user (4TB is limit)
    ```
    # A: name
    # B: quotaformat
