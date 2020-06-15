@@ -72,7 +72,8 @@
     b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
 11. Make directory for `NewID` on `ironman`<br/>
     a. `ssh OurLabID@ironman`<br/>
-    b. `mkdir /volume1/gpucluster1/NewID`<br/>
+    b. `sudo -i`
+    c. `mkdir /volume1/gpucluster1/NewID`<br/>
 12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
