@@ -56,7 +56,7 @@
    ```bash
    vi /etc/passwd
    ```
-7. Keep our database up-to-date and release it to NIS clients
+7. Keep NIS database up-to-date and release it to NIS clients
     ```bash
     /usr/lib/yp/ypinit -m
     #hit [ctrl]-d 
