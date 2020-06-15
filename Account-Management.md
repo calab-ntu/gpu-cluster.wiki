@@ -70,7 +70,10 @@
 10. Migrating user from `tumaz` to `iromman`<br/>
     a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
     b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
-11. Set quota (ext4) on `ironman:/work1` for new user<br/>
+11. Make directory for `NewID` on `ironman`<br/>
+    a. `ssh OurLabID@ironman`<br/>
+    b. `mkdir /volume1/gpucluster1/NewID`<br/>
+12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u NewID -F vfsv0 540016640 670040064 0 0 /volume1`<br/>
