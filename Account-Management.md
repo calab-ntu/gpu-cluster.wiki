@@ -121,7 +121,7 @@ First, `ssh` to `tumaz` or `eater`:
    quotaon -auvg
    ```
 *  create an account on eater
-   1. Go to GUI interface by internet broswer
+   1. Go to GUI interface by internet browser
    2. Control panel
    3. User
    4. Create user
