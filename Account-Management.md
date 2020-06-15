@@ -5,10 +5,10 @@
    ```bash
    sudo -i
    ```
-2. Copy the whole line that contains the target user from `/etc/passwd` on spartan and append it to the same file on tumaz <br>
+2. Copy the whole line that contains the target user from `spartan:/etc/passwd` and append it to `tumaz:/etc/passwd` <br>
    > don't modify UID and GID!
 
-3. Copy the whole line that contains the target user from `/etc/shadow` on spartan and append it to the same file on tumaz <br>
+3. Copy the whole line that contains the target user from `spartan:/etc/shadow` on spartan and append it to `tumaz:/etc/shadow` <br>
    > don't modify any characters!
 
 4. Keep NIS database up-to-date and release it to NIS clients
