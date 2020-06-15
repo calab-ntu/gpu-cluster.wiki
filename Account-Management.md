@@ -34,16 +34,16 @@
 ### Add new coming user
 0. `ssh tumaz`<br/>
 1. `sudo -i`<br/>
-2. add new coming user
+2. Add new coming user
    ```bash
-   adduser NewID
+   adduser NewID --uid <UID>&dagger; --gid <GID>&Dagger;
 > ```
 > click [Enter] successively
 > Is the information correct? [Y/n] Y
 > ```
 3. Open `tumaz:/etc/passwd`
-4. cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste to the proper position. e.g., `Master`
-5. add formal English name and email for new user<br/>
+4. Cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste to the proper position. e.g., `Master`
+5. Add formal English name and email for new user<br/>
    before adding:
    ```bash
    NewID:x:1003:1004:,,,:/home/tester2:/bin/bash
@@ -52,46 +52,33 @@
    ```bash
    NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash
    ```
-6. modify `UID` to UID&dagger;
-   ```bash
-   usermod -u <UID> NewID
-   ```
-7. modify `GID` to GID&Dagger;
-   ```bash
-   usermod -g <GID> NewID
-   ```
-8. change owership on `tumaz:/home/NewID`
-   ```bash
-   chown NewID:calab /home/NewID
-   ```
-   Note that `calab` only applies to one who belong to calab.<br/>
-9. add `1` to the number following `next`&dagger; (In this case 1053->1054)
+6. Add `1` to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
    vi /etc/passwd
    ```
-10. keep our database up-to-date and release it to NIS clients
+7. Keep our database up-to-date and release it to NIS clients
     ```bash
     /usr/lib/yp/ypinit -m
     #hit [ctrl]-d 
     #hit [y]
     ```
-11. check the owership for all user on `eureka00:/home` and `tumaz:/home`
+8. Check the owership for all user on `eureka00:/home` and `tumaz:/home`
 
-12. initiate eureka environment
+9. Initiate eureka environment
     ```bash
     su NewID@eureka
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-13. set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
+10. Set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u tseng 200M 220M 0 0 /`<br/>
     d. `setquota -t 864000 864000 /`<br/>
     e. `quota -vs NewID`<br/>
-14. migrating user from `tumaz` to `iromman`<br/>
+11. Migrating user from `tumaz` to `iromman`<br/>
     a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
     b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
-15. set quota (btrfs) on `ironman:/work1` for new user<br/>
+12. Set quota (btrfs) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@@ironman`<br/>
     b. `sudo -i`<br/>
     c. `mkdir /volume1/gpucluster1/NewID`<br/>
@@ -110,17 +97,17 @@ Open tumaz:/etc/passwd, then you will see...
 &Dagger; GID is `1000` if this new comming user is in calab; otherwise, ask Prof. Schive.
 
 ## Disk Quota
-### Ext4 (`tumaz:/home`, `eater:/projectY`)
+### Ext4 (`tumaz:/home`, `eater:/projectY`, and `ironman:/work1`)
 First, `ssh` to `tumaz` or `eater`:
-*  turn off quota
+*  Turn off quota
    ```bash
    quotaoff -a
    ```
-*  turn on quota
+*  Turn on quota
    ```bash
    quotaon -auvg
    ```
-*  create an account on eater
+*  Create an account on eater
    1. Go to GUI interface by internet browser
    2. Control panel
    3. User
@@ -138,7 +125,7 @@ First, `ssh` to `tumaz` or `eater`:
    3. `mkdir /volume1/gpucluster3/NewID`
    4. `chown NewID:calab /volume1/gpucluster3/NewID`
 
-*  set quota for user
+*  Set quota for user
    ```
    # A: name
    # B: quotaformat
@@ -156,24 +143,24 @@ First, `ssh` to `tumaz` or `eater`:
    # TB = 1073741824 kB
    ```
    > The maximum volume of Ext4 format is limited as 4T.
-*  report quoata
+*  Report quoata
    ```bash
    repquota -auvs
    ```
 
-###  btrfs (`ironman:/work1`, `ironman:/projectX`, and `eater:/projectZ`)
-*  create a directory for user on `eater:/projectZ`
+###  btrfs (`ironman:/projectX` and `eater:/projectZ`)
+*  Create a directory for user on `eater:/projectZ`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
    2. `sudo -i`
    3. `mkdir /volume2/gpucluster4/NewID`
    4. `chown NewID:calab /volume2/gpucluster4/NewID`
 
-*  set quota
+*  Set quota
    1. `btrfs subvolume create /volume2/gpucluster4/NewID`
    2. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
 
-*  show quota
+*  Show quota
    ```bash
    btrfs qgroup show -pcreF /volume2/gpucluster4/NewID/
    btrfs qgroup show .
