@@ -74,6 +74,7 @@
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
     c. `mkdir /volume1/gpucluster1/NewID`<br/>
+    d. `chown NewID:calab /volume1/gpucluster1/NewID`<br/>
 12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
