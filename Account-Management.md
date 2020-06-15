@@ -1,5 +1,5 @@
 ## Add Users
-###  Migrate exiting user on spartan to tumaz
+###  Migrate exiting users from spartan to tumaz
 
 1. 
    ```bash
