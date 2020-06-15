@@ -78,7 +78,7 @@
 11. Migrating user from `tumaz` to `iromman`<br/>
     a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
     b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
-12. Set quota (btrfs) on `ironman:/work1` for new user<br/>
+12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u tseng 515G 639G 0 0 /`<br/>
