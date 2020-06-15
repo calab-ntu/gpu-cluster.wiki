@@ -43,42 +43,34 @@
 > ```
 3. Open `tumaz:/etc/passwd`
 4. Cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste to the proper position. e.g., `Master`
-5. Add formal English name and email for new user<br/>
-   before adding:
-   ```bash
-   NewID:x:1003:1004:,,,:/home/tester2:/bin/bash
-   ```
-   after adding:
-   ```bash
-   NewID:x:1003:1004:My name (mymail@gamil.com):/home/tester2:/bin/bash
-   ```
-6. Add `1` to the number following `next`&dagger; (In this case 1053->1054)
+
+5. Add `1` to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
    vi /etc/passwd
    ```
-7. Keep NIS database up-to-date and release it to NIS clients
+6. Keep NIS database up-to-date and release it to NIS clients
     ```bash
     /usr/lib/yp/ypinit -m
     #hit [ctrl]-d 
     #hit [y]
     ```
-8. Check the owership for all user on `eureka00:/home` and `tumaz:/home`
+7. Check the owership for all user on `eureka00:/home` and `tumaz:/home`
 
-9. Initiate eureka environment
+8. Initiate eureka environment
     ```bash
     su NewID@eureka
     sh /work1/shared/eureka/helper_script/ssh_first_time.sh
     ```
-10. Set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
+9. Set quota (ext4) on `tumaz:/home/NewID` for new user (All numbers in below commands are fixed. Do not modified)<br/>
     a. `ssh OurLabID@tumaz`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u NewID 200M 220M 0 0 /`<br/>
     d. `setquota -t 864000 864000 /`<br/>
     e. `quota -vs NewID`<br/>
-11. Migrating user from `tumaz` to `iromman`<br/>
+10. Migrating user from `tumaz` to `iromman`<br/>
     a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
     b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
-12. Set quota (ext4) on `ironman:/work1` for new user<br/>
+11. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
     c. `setquota -u NewID -F vfsv0 540016640 670040064 0 0 /volume1`<br/>
