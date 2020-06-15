@@ -34,9 +34,9 @@
 ### Add new coming user
 0. `ssh tumaz`<br/>
 1. `sudo -i`<br/>
-2. Add new coming user
+2. Add new coming user with specified UID&dagger;/GID&Dagger;
    ```bash
-   adduser NewID --uid <UID>&dagger; --gid <GID>&Dagger;
+   adduser NewID --uid <UID> --gid <GID>
 > ```
 > click [Enter] successively
 > Is the information correct? [Y/n] Y
