@@ -37,7 +37,7 @@
 | eureka30 | C | 2080S-E       | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 12      |
 | eureka31 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-A | SSD-I256G | 1000W-S | 12      |
 | eureka32 | C | TitanX-G *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 13      |
-| eureka33 | C | 2080-E        | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 13      |
+| eureka33 | C | 1080Ti-E *x2* | 2950X | G6 | P16G *x8*:     | 360-F | SSD-I256G | 1200W-F | 13      |
 | tumaz    | N |               |       |    |                |       |           |         | 14      |
 | ironman  | S |               | C2538 |    |  2G            |       | HDD-S4T * 12 <br> HDD-S8T * 12   |         | 05 *x2* |
 | eater    | S |               |D-1527 |    | 16G            |       | HDD-T8T * 12 <br> HDD-T10T * 12  |         | 05 *x2* |
@@ -51,11 +51,12 @@
 * **S**: Storage server
 
 ### GPU
-* **2080-E**: GeForce RTX 2080 (EVGA)
-* **2080S-A**: GeForce RTX 2080 Super (ASUS)
-* **2080S-E**: GeForce RTX 2080 Super (EVGA)
-* **2080S-G**: GeForce RTX 2080 Super (GIGABYTE)
-* **TitanX-G**: GeForce TITAN X (GIGABYTE)
+* **2080-E**: GeForce RTX 2080 -- 8GB (EVGA)
+* **2080S-A**: GeForce RTX 2080 Super -- 8GB (ASUS)
+* **2080S-E**: GeForce RTX 2080 Super -- 8GB (EVGA)
+* **2080S-G**: GeForce RTX 2080 Super -- 8GB (GIGABYTE)
+* **TitanX-G**: GeForce TITAN X -- 12GB (GIGABYTE)
+* **1080Ti-E**: GeForce GTX 1080 Ti -- 11GB (EVGA)
 
 ### CPU
 * **2950X**: AMD Ryzen Threadripper 2950X 16-Core Processor
