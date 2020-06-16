@@ -88,6 +88,20 @@ Open tumaz:/etc/passwd, then you will see...
 ```
 &Dagger; GID is `1000` if this new coming user is in calab; otherwise, ask Prof. Schive.
 
+### Change user group
+0. Switch to super user.
+   ```bash
+   su
+   ```
+1. Change user group
+   ```bash
+   usermod -g [gid] [user name]
+   ```
+2. Change group of folders and files belongs to the user
+   ```bash
+   chown -R [user name]:[group name] [target folder]
+   ```
+
 ## Disk Quota
 ### Ext4 (`tumaz:/home`, `eater:/projectY`, and `ironman:/work1`)
 First, `ssh` to `tumaz` or `eater`:
