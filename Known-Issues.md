@@ -1,4 +1,8 @@
 * ```
+   [system] Failed to activate service 'org.freedesktop.login1': timed out.
+  ```
+  This failure will slow down the system. After boot up system, check `/var/log/messages` first to see if this problem occurred. If yes, reboot.
+* ```
    mcelog : AMD Processor family 23: mcelog does not support this processor. Please use the edac_mce_amd module instead.
   ```
 * ```
