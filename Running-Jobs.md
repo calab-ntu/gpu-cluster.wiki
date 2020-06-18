@@ -2,7 +2,7 @@
 ### Command
 * Job submitting examples: `/work1/shared/submit_hulk_openmpi-*`
 * Submit job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235) <br>
-  See [[ qsub doc | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for option detail.
+  See [[ qsub doc | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for option details.
 * Query job: `qstat or qstat -n` (also try `showq`)
 * Delete job: `qdel JOB_ID`
 * Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
