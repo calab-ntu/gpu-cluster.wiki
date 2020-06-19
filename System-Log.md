@@ -12,7 +12,7 @@
 | eureka01 | [2020/04/20] Reboot due to GPU hang. | * Failure count: 0 |
 | eureka02 | **[2020/04/21] Replaced RAM which fail test by health RAM on `eureka33`** | * Failure count: 0 <br> * Burn-in test failed |
 | eureka03 |  | * Failure count: 0 |
-| eureka04 | **[2020/05/13] Down unexpectedly.** <br> **[2020/05/14] Down unexpectedly.** <br> [2020/05/15] Kernel: perf: interrupt took too long (2502>2500), lowering kernel.perf_event_max_sample_rate to 79000 <br> **[2020/05/26] Down unexpectedly.** | * Failure count: 3 |
+| eureka04 | **[2020/05/13] Down unexpectedly.** <br> **[2020/05/14] Down unexpectedly.** <br> [2020/05/15] Kernel: perf: interrupt took too long (2502>2500), lowering kernel.perf_event_max_sample_rate to 79000 <br> **[2020/05/26] Down unexpectedly.** <br> **[2020/06/19] Down unexpectedly.** | * Failure count: 4 |
 | eureka05 | [2020/04/06] Memory test passes (120Hr). <br> [2020/04/06] Marked online with the `testq` queue. | * Failure count: 1 <br> * Burn-in test failed |
 | eureka06 | **[2020/04/11] Down unexpectedly.** <br> [2020/04/13] Check PSU line connection was good and reboot. <br>[2020/04/13] Correct `BOOTPROTO` in `/etc/sysconfig/network-scripts/ifcfg-enp4s0` from `dhcp` to `static`. Not sure if it was related to the system crash on 04/11 but note that only nodes 06 and 09 had this incorrect network setup and both nodes crashed on 04/11). <br> **[2020/04/26] Down unexpectedly.** <br> **[2020/05/04] Down unexpectedly.** <br> **[2020/05/17] Down unexpectedly.** <br> [2020/06/05] Clean and reinstall all component. Reboot with only 16G memory. | * Failure count: 4 |
 | eureka07 |  | * Failure count: 0 <br> * Large CPU temperature oscillation <br> * Burn-in test failed |
