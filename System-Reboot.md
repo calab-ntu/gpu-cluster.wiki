@@ -30,7 +30,7 @@
 4. Boot computing nodes
    1. Boot one node on a strip at a time to prevent surge current over the limit of the strip.
 
-## Checlist After Booting Up System
+## Checklist After Booting Up System
 1. `pbsnodes -l all` to confirm that all nodes are online
 2. Check the temperature of each node
 3. **For each node**, ensure there is no error about `[system] Failed to activate service 'org.freedesktop.login1': timed out` in `/var/log/messages`
