@@ -6,7 +6,7 @@
 5. **Optional** Log in to the switch, shut down the switch manually, and then unplug the two power cords. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Shut Down`
 
-## Check List Before Boot Up System
+## Checklist Before Booting Up System
 1. Power lines
    1. IB Switch power cables (2)
    2. Ethernet switch power cables (1)
@@ -20,11 +20,6 @@
    4. GPU (8+6 or 8+8 pins)
    5. IB card and cable
    6. Ethernet cable
-3. After boot up system
-   1. `pbsnodes -l all` check all nodes are online
-   2. Check temperature of each nodes
-   3. **For each node** check there is no error about `[system] Failed to activate service 'org.freedesktop.login1': timed out` in `/var/log/messages`
-   4. **For each node** check IB bandwidth by `ibstatus |grep rate`, ensure every node replies `100 Gb/sec (4X EDR)`.
 
 ## Boot Procedure
 0. **Optional** Plug the two power cords, log in to the switch, and then enable the subnet manager. <br>
@@ -34,6 +29,13 @@
 3. Boot login node
 4. Boot computing nodes
    1. Boot one node on a strip at a time to prevent surge current over the limit of the strip.
+
+## Checlist After Booting Up System
+1. `pbsnodes -l all` to confirm that all nodes are online
+2. Check the temperature of each node
+3. **For each node**, ensure there is no error about `[system] Failed to activate service 'org.freedesktop.login1': timed out` in `/var/log/messages`
+4. **For each node**, check the IB bandwidth returned by `ibstatus |grep rate` is `100 Gb/sec (4X EDR)`.
+
 
 <br>
 
