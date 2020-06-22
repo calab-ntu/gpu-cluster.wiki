@@ -24,6 +24,7 @@
    1. `pbsnodes -l all` check all nodes are online
    2. Check temperature of each nodes
    3. **For each node** check there is no error about `[system] Failed to activate service 'org.freedesktop.login1': timed out` in `/var/log/messages`
+   4. **For each node** check IB bandwidth by `ibstatus |grep rate`, ensure every node replies `100 Gb/sec (4X EDR)`.
 
 ## Boot Procedure
 0. **Optional** Plug the two power cords, log in to the switch, and then enable the subnet manager. <br>
