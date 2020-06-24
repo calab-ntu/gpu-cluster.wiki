@@ -1,4 +1,5 @@
-These softwares are under directory `/software`.
+These software are under directory `/software`.
+Default path are set, user doesn't need to set manually. 
 If you want to use specific version, you can set `PATH` in `~/.bashrc`. Add lines below at the end of `~/.bashrc`
 ```bash
 # User specific aliases and functions
