@@ -29,7 +29,7 @@ Use `#PBS -q queue_name` to specify a queue.
 | Queue Name   | Property |
 |:-------------|:----------|
 | workq        | Daily usage (default queue) |
-| stableq      | Simulations requiring higher stability |
+| stableq      | Simulations requiring high stability |
 | titanxq      | A single node with two GTX TITAN X GPUs |
 | gtx1080tiq   | A single node with two GTX 1080 Ti GPUs |
 | maintenanceq | Maintenance only | 
