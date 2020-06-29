@@ -1,7 +1,7 @@
 ## Mapping Queues to Nodes
 1. Edit `/var/spool/TORQUE/server_priv/nodes` to assign names to the target subset <br>
-     --> For example: `eureka32 np=16 titanxq`
-2. Add a new queue named, for example, `titanxq`
+     --> For example: `eureka32 np=16 queue_name1 queue_name2`
+2. [Optional] Add a new queue if it has not been done yet (the following example adds a queue named `titanxq`)
    ```bash
    qmgr -c 'create queue titanxq'
    qmgr -c 'set queue titanxq queue_type = execution'
@@ -17,6 +17,12 @@
     --> It will take a few minutes to complete restart
 5. Ref: http://www.nordugrid.org/documents/pbs-config.html <br>
          http://docs.adaptivecomputing.com/torque/4-1-4/help.htm#topics/4-serverPolicies/queueConfig.htm
+
+## Deleting an Existing Queue
+   ```bash
+   qmgr -c 'delete queue testq'
+   ```
+
 
 <br>
 
