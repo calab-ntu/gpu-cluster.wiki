@@ -15,7 +15,7 @@
 mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 ```
 > ppr:n -> On each node, launch n processes. <br>
-> pe=1  -> Bind each process to 1 CPUs.
+> pe=1  -> Bind each process to 1 CPU.
 
 ### Commands
 * Submit job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235) <br>
