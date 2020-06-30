@@ -35,7 +35,7 @@ Use `#PBS -q queue_name` to specify a queue.
 | stableq      | Simulations requiring high stability |
 | titanxq      | A single node with two GTX TITAN X GPUs |
 | gtx1080tiq   | A single node with two GTX 1080 Ti GPUs |
-| maintenanceq | Maintenance only | 
+| maintenanceq | Maintenance only |
 
 ## GAMER
 
