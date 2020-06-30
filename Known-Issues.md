@@ -22,3 +22,6 @@
   ```
    Unable to determine the device handle for GPU 0000:41:00.0: GPU is lost. Reboot the system to recover this GPU
   ``` 
+* ```
+   kernel: MG_CPU[2818]: segfault at 0 ip 0000000000405e48 sp 00007fff55c688c0 error 4 in MG_CPU[400000+7000]
+  ```
