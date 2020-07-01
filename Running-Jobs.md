@@ -14,6 +14,13 @@
 
 mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 ```
+> PBS -N -> Give a name to your job on PBS system. <br>
+> PBS -M -> Setting email recipient list. <br>
+> PBS -m -> Specifying email notification. <br>
+> PBS -q -> Specifying queue and/or server. <br>
+> PBS -k -> Retaining output and error files on execution host <br>
+> PBS -l walltime -> Request total wall time <br>
+> PBS -l nodes    -> Request number and/or type of nodes to be reserved for exclusive use by the job. <br>
 > ppr:n -> On each node, launch n processes. <br>
 > pe=1  -> Bind each process to 1 CPU.
 
@@ -24,7 +31,7 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 * Delete job: `qdel JOB_ID`
 * Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
   > lnodes=1  -> use 1 node <br>
-  > ppn=16    -> use 16 threads on each node <br>
+  > ppn=16    -> use 16 CPU cores on each node (always do that) <br>
   > lwalltime -> time limit of the job
 
 ### Supported queues
