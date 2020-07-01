@@ -1,10 +1,9 @@
 ## Components
-1. 1 Login node 
-2. 33 Computing nodes <br>
-   * Each node has 16 cores 32 tread CPU, 128 G RAM and NVIDIA GPU. <br>
-   * Check [[System Specification | System Specification ]] to see detail spec.
-3. [[Storage | Storage]] <br>
-   Total volume : 266 T
+1. One Login node + 33 Computing nodes
+   * Each computing node has one AMD 16-cores CPU, 128G RAM, and one NVIDIA GTX 2080 Super GPU.
+   * Check [[System Specification | System Specification ]] for details.
+3. [[Storage | Storage]]
+   * Total volume: 266 T
 
 ## Links
 
