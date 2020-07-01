@@ -21,7 +21,7 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 > PBS -k -> Retaining output and error files on execution host <br>
 > PBS -l walltime -> Request total wall time <br>
 > PBS -l nodes    -> Request number and/or type of nodes to be reserved for exclusive use by the job. <br>
-> ppr:n -> On each node, launch n processes. <br>
+> ppr:n -> On each node, launch n processes. **Always use -ppn=16 to avoid job conflict.** <br>
 > pe=1  -> Bind each process to 1 CPU.
 
 ### Commands
