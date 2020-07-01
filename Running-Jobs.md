@@ -30,9 +30,9 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 * Query job: `qstat or qstat -n` (also try `showq`)
 * Delete job: `qdel JOB_ID`
 * Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
-  > lnodes=1  -> use 1 node <br>
-  > ppn=16    -> use 16 CPU cores on each node (always do that) <br>
-  > lwalltime -> time limit of the job
+  > `lnodes=1`  -> use 1 node <br>
+  > `ppn=16`    -> use 16 CPU cores on each node (always do that) <br>
+  > `lwalltime` -> time limit of the job
 
 ### Supported queues
 
