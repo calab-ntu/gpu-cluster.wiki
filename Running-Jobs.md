@@ -14,15 +14,15 @@
 
 mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 ```
-> PBS -N -> Give a name to your job on PBS system. <br>
-> PBS -M -> Setting email recipient list. <br>
-> PBS -m -> Specifying email notification. <br>
-> PBS -q -> Specifying queue and/or server. <br>
-> PBS -k -> Retaining output and error files on execution host <br>
-> PBS -l walltime -> Request total wall time <br>
-> PBS -l nodes    -> Request number and/or type of nodes to be reserved for exclusive use by the job. <br>
-> ppr:n -> On each node, launch n processes. **Always use -ppn=16 to avoid job conflict.** <br>
-> pe=1  -> Bind each process to 1 CPU.
+> `PBS -N` -> Give a name to your job on PBS system. <br>
+> `PBS -M` -> Setting email recipient list. <br>
+> `PBS -m` -> Specifying email notification. <br>
+> `PBS -q` -> Specifying queue and/or server. <br>
+> `PBS -k` -> Retaining output and error files on execution host <br>
+> `PBS -l walltime` -> Request total wall time <br>
+> `PBS -l nodes`    -> Request number and/or type of nodes to be reserved for exclusive use by the job. <br>
+> `ppr:n` -> On each node, launch n processes. **Always use -ppn=16 to avoid job conflict.** <br>
+> `pe=1`  -> Bind each process to 1 CPU.
 
 ### Commands
 * Submit job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235) <br>
