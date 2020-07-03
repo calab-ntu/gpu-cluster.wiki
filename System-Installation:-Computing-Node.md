@@ -469,8 +469,6 @@ Choose one of the following two approaches.
 #### For the source machine, installed centos 7 successfully.
 > Boot this machine with Ubuntu Live USB
 
-0. Reference: https://www.wikihow.com/Create-a-Disk-Image-from-a-Linux-System-Using-Systemback
-
 1. Show all the disk found on this machine <br>
    `lsblk`
 
@@ -568,6 +566,8 @@ Choose one of the following two approaches.
    ```
 
 6. Done, reboot the target machine!
+
+* Further reference: https://www.wikihow.com/Create-a-Disk-Image-from-a-Linux-System-Using-Systemback
 
 
 <br>
