@@ -14,15 +14,16 @@
 
 mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 ```
-> `PBS -N` -> Name of your job. <br>
-> `PBS -M` -> Your email address. <br>
-> `PBS -m` -> Specifying email notification. <br>
-> `PBS -q` -> Specifying queue (see [Supported Queues](#supported-queues)). <br>
-> `PBS -k` -> Retaining output and error files on execution host. <br>
-> `PBS -l walltime` -> Total wall time <br>
-> `PBS -l nodes=X:ppn=Y` -> Number and/or type of nodes (`nodes=X`) and the number of processors per node (`ppn=Y`). **Always use -ppn=16 to avoid job conflict.** <br><br>
-> `ppr:n` -> Launch n MPI processes on each node. <br>
-> `pe=m`  -> Bind m threads per MPI process.
+> `PBS -N` &#8594; Name of your job <br>
+> `PBS -M` &#8594; Your email address <br>
+> `PBS -m` &#8594; Specifying email notification <br>
+> `PBS -q` &#8594; Specifying queue (see [Supported Queues](#supported-queues)) <br>
+> `PBS -k` &#8594; Retaining output and error files on execution host <br>
+> `PBS -l walltime` &#8594; Total wall time <br>
+> `PBS -l nodes=X:ppn=Y` &#8594; Number and/or type of nodes (`nodes=X`) and the number of processors per node (`ppn=Y`) <br>
+<br>**Caution: always use -ppn=16 to avoid job conflict** <br><br>
+> `ppr:n` &#8594; Launch n MPI processes on each node <br>
+> `pe=m`  &#8594; Bind m threads per MPI process
 
 ### Commands
 * Submit job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235). <br>
