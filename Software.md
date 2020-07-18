@@ -1,4 +1,4 @@
-## Software List
+## Software list
 
 Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 |Software|Version|
