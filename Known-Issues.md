@@ -40,3 +40,10 @@ This issue usually happens when a GPU code is terminated manually. It will cause
 * ```
    kernel: MG_CPU[2818]: segfault at 0 ip 0000000000405e48 sp 00007fff55c688c0 error 4 in MG_CPU[400000+7000]
   ```
+
+* ```
+   kernel: python invoked oom-killer: gfp_mask=0x280da, order=0, oom_score_adj=0
+   kernel: python cpuset=/ mems_allowed=0-1
+   kernel: CPU: 22 PID: 72686 Comm: python Kdump: loaded Tainted: P           OE  ------------   3.10.0-1062.el7.x86_64 #1
+   kernel: Hardware name: To Be Filled By O.E.M. To Be Filled By O.E.M./X399 Phantom Gaming 6, BIOS P1.30 08/27/2019
+  ```
