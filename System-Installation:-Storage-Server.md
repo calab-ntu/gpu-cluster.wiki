@@ -70,18 +70,45 @@
    8. Click `apply`
 
 3. Add new storage volume
+
+   0. Open DSM
    1. `storage manager`
    2. `volume`
    3. `create`
-   4. Choose `Btrfs`
-   5. 
-   4. `@server: chown 1035:1000 gpucluster4/`
-   5. `@server: chmod 755 gpucluster4/`
-   6. `@server: vi /etc/exports`
-
-      wait for a min...
-
-   7. `@server: exportfs -arv`
+   4. Select RAID 6
+   5. Maximize `Modify allocated size` by click `Max`
+   6. Choose `Btrfs` instead of `ext4`
+   7. `Apply`
+      > This will take a few days to set up new storage volume, and will create `/volume?` automatically.
+   8. `Control Panel` > `Shared Folder` > `Create` > `Create`
+      > General : name: gpucluster? <br>
+      > Advanced: choose <br>
+      > `Enable data checksum for advanced data integrity` <br>
+      > `Enable file compression`
+   9. `@server: chmod 755 gpucluster?/`
+   10. `@server: vi /etc/exports`
+       > append below line to the last line of `/etc/exports` <br>
+       > ```
+       > /volume?/gpucluster?    192.168.0.0/24(rw,async,no_wdelay,no_root_squash,insecure_locks,sec=sys)
+       > ```
+   11. `@server: exportfs -arv`
+   12. Check the new added volume is released to clients:
+       `showmount -e`
+   13. @eureka00: mkdir /projectW
+   14. @eureka00: chmod 755  /project?
+   15. @eureka00: vi /etc/fstab
+       > append below line to the last line of "/etc/fstab" <br>
+       > ```
+       > eater:/volume?/gpucluster?                  /project?   nfs      auto,bg,hard,intr            0 0
+       > ```
+       > repeat the above step on all computing nodes--> Do NOT directly copy the file `eureka00:/etc/fstab` to all computing nodes
+   16. Check NFS client can see the newest volume:
+       ```bash
+       @eureka00: showmount -e  eater
+       @eureka02: showmount -e  eater
+       ```
+   17. Mount the newest volume on all computing nodes: <br>
+       `pdsh -w eureka[00-33] mount -a`
 
 4. change_from_ext4_volume_to_btrfs_volume <br>
    https://www.synology.com/en-us/knowledgebase/DSM/tutorial/Storage/How_to_change_from_ext4_volume_to_btrfs_volume
