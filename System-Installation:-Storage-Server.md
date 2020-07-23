@@ -65,11 +65,16 @@
    3. `storage pool`
    4. `Action`
    5. `add drive`
+   6. Drag HDDs on left side to right.
+   7. Click `next`
+   8. Click `apply`
 
 3. Add new storage volume
    1. `storage manager`
    2. `volume`
    3. `create`
+   4. Choose `Btrfs`
+   5. 
    4. `@server: chown 1035:1000 gpucluster4/`
    5. `@server: chmod 755 gpucluster4/`
    6. `@server: vi /etc/exports`
