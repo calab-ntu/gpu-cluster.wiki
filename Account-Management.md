@@ -189,6 +189,10 @@ First, `ssh` to `tumaz` or `eater`:
    systemctl restart sshd
    ```
 
+## Find support
+* Online costumer service: https://www.synology.com/zh-tw/company/contact_us
+* Click `LiveChat`
+
 <br>
 
 ## Links
