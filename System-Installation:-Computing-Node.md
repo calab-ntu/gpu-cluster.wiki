@@ -156,7 +156,7 @@ Choose one of the following two approaches.
 
 #### 3. System setup
 1. Remove the temporary user <br>
-         ```bash
+         ```
          userdel -r tmp_account
          ```
 2. NFS client
