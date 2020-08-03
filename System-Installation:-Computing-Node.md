@@ -112,9 +112,9 @@ Choose one of the following two approaches.
    3. Unplug the USB stick
 
 6. Validate kernel (switch to root)
-      ```bash
-      uname -r # 3.10.0-1062.el7.x86_64
-      ```
+   ```bash
+   uname -r # 3.10.0-1062.el7.x86_64
+   ```
 7. Set up network
    1. Edit `/etc/sysconfig/network-scripts/ifcfg-XXX`, where XXX is usually "enpXXX"
       ```
@@ -308,12 +308,12 @@ Choose one of the following two approaches.
          ```
 
 5. NTP client <br>
-         ```bash
-         yum -y install ntp
-         systemctl start ntpd
-         systemctl enable ntpd
-         systemctl is-enabled ntpd # enabled
-         ```
+      ```bash
+      yum -y install ntp
+      systemctl start ntpd
+      systemctl enable ntpd
+      systemctl is-enabled ntpd # enabled
+      ```
 
 6. TORQUE
    1. Install the required packages
