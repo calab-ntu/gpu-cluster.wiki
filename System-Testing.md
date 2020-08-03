@@ -60,14 +60,7 @@ WIP
 WIP
 
 ## HD Test
-If drive reconnection errors happen frequently, run **extended S.M.A.R.T. test**:
-  1. Open DSM
-  2. Open `storage manager`
-  3. Click `HDD/SSD` on left column
-  4. Choose one HDD to be tested.
-  5. Click `Health Info`
-  6. Click `S.M.A.R.T.` tab
-  7. Click `Extended test` and `Start`
+WIP
 
 ## GAMER Performance Test
 WIP
