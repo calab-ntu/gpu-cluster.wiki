@@ -130,16 +130,7 @@ If both signal light `power` and `alert` constantly flash ...
 
 2. If `power` and `alert` keeps flashing, which means that the motherboard has a problem.
 
-3. If drive reconnection errors happen frequently, run **extended S.M.A.R.T. test**:
-   1. Open DSM
-   2. Open `storage manager`
-   3. Click `HDD/SSD` on left column
-   4. Choose one HDD to be tested.
-   5. Click `Health Info`
-   6. Click `S.M.A.R.T.` tab
-   7. Click `Extended test` and `Start`
-
-4. If the warranty is expired, send it to 虹谷資訊 for Maintenance <br>
+3. If the warranty is expired, send it to 虹谷資訊 for Maintenance <br>
    https://www.hongku.com.tw/ <br>
    台北市大同區重慶北路一段1號5樓
    
