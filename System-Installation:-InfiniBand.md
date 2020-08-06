@@ -477,7 +477,7 @@
    [  OK  ] Reached target Shutdown.
    [  588.687435] reboot: Power down
    ```
-   After printing the above messages, unplug both power cords
+   After printing the above messages, unplug both power cords.
 
 
 #### Switch Login
