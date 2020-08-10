@@ -54,3 +54,15 @@ This issue usually happens when a GPU code is terminated manually. It will cause
    pbs_mom: LOG_ERROR::req_cpyfile, Unable to copy file /var/spool/TORQUE/spool/5636.eureka00.gpucluster.calab.ER to jared@eureka00.gpucluster.calab:/work1/jared/gamer-fork/bin/plummer/gamer.e5636
    pbs_mom: LOG_ERROR::req_cpyfile, #012#012Unable to copy file /var/spool/TORQUE/spool/5636.eureka00.gpucluster.calab.OU to jared@eureka00.gpucluster.calab:/work1/jared/gamer-fork/bin/plummer/gamer.o5636#012*** error from copy#012Host key verification failed.#015#012lost connection#012*** end error output#012Output retained on that host in: /var/spool/TORQUE/undelivered/5636.eureka00.gpucluster.calab.OU#012#012Unable to copy file /var/spool/TORQUE/spool/5636.eureka00.gpucluster.calab.ER to jared@eureka00.gpucluster.calab:/work1/jared/gamer-fork/bin/plummer/gamer.e5636#012*** error from copy#012Host key verification failed.#015#012lost connection#012*** end error output#012Output retained on that host in: /var/spool/TORQUE/undelivered/5636.eureka00.gpucluster.calab.ER
 ```
+
+* ```
+   nvprof ./matrix_transpose
+   ==15637== NVPROF is profiling process 15637, command: ./matrix_transpose
+   ==15637== Warning: ERR_NVGPUCTRPERM - The user does not have permission to profile on the target device. See the following link for instructions to enable permissions and get more information: 
+   https://developer.nvidia.com/ERR_NVGPUCTRPERM
+   ==15637== Profiling application: ./matrix_transpose
+   ==15637== Profiling result:
+   No kernels were profiled.
+   No API activities were profiled.
+   ==15637== Warning: Some profiling data are not recorded. Make sure cudaProfilerStop() or cuProfilerStop() is called before application exit to flush profile data.
+  ```
