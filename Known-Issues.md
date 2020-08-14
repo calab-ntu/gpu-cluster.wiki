@@ -69,3 +69,11 @@ This issue usually happens when a GPU code is terminated manually. It will cause
    No API activities were profiled.
    ==15637== Warning: Some profiling data are not recorded. Make sure cudaProfilerStop() or cuProfilerStop() is called before application exit to flush profile data.
   ```
+* ```
+   kernel: pcieport 0000:00:03.1: AER: Corrected error received: id=0000
+   kernel: pcieport 0000:00:03.1: PCIe Bus Error: severity=Corrected, type=Data Link Layer, id=0019(Receiver ID)
+   kernel: pcieport 0000:00:03.1:   device [1022:1453] error status/mask=00000040/00006000
+  ```
+* ```
+   kernel: traps: a.out[89599] general protection ip:4090b4 sp:7ffe6c084fa0 error:0 in a.out[400000+aa000]
+  ```
