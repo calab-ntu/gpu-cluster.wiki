@@ -432,7 +432,8 @@ Choose one of the following two approaches.
          cd ..
          rm -rf test-yt
 
-         exit
+         # check HDF5
+         python -c 'import h5py; print( "%s"%h5py.version.hdf5_version )' # 1.0.6
 
 10. Check
     1. NUMA
