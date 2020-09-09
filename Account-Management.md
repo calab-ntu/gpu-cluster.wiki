@@ -36,13 +36,18 @@
 1. `sudo -i`<br/>
 2. Add new coming user with the specified UID&dagger;/GID&Dagger;
    ```bash
-   useradd NewID -m --uid UID --gid GID -c "FullName (Email)" -p PASSWORD
+   useradd NewID -m --uid UID --gid GID -c "FullName (Email)"
+   ```
+3. Set password (under `sudo -i`)
+   ```bash
+   passwd NewID
+   ```
 3. Open `tumaz:/etc/passwd`
 4. Cut the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` (appear on the last line) and paste it to the proper position. e.g., `Master`
 
 5. Add `1` to the number following `next`&dagger; (In this case 1053->1054)
    ```bash
-   vi /etc/passwd
+   vim /etc/passwd
    ```
 6. Keep NIS database up-to-date and release it to NIS clients
     ```bash
@@ -73,6 +78,7 @@
     b. `sudo -i`<br/>
     c. `mkdir /volume1/gpucluster1/NewID`<br/>
     d. `chown NewID:calab /volume1/gpucluster1/NewID`<br/>
+    e. `chmod 755 /volume1/gpucluster1/NewID`
 12. Set quota (ext4) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
