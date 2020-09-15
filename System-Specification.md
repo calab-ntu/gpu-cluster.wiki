@@ -106,6 +106,11 @@
 * **13**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
 * **14**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
 
+## Power consumption
+* login node: 519 W
+* computing node: 544 W
+* titan node: 794 W
+
 <br>
 
 ## Links
