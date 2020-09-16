@@ -260,10 +260,15 @@ Choose one of the following two approaches.
          on nodes running `tensorflow` on pre-Volta GPUs (e.g., `eureka32` and `eureka33`). It is because
          stream callbacks are not supported on pre-Volta MPS clients;
          see https://docs.nvidia.com/deploy/pdf/CUDA_Multi_Process_Service_Overview.pdf.
+      5. [Optional] Edit `/etc/rc.d/rc.local` to make cuda double GPU node could identify both GPUs <br>
+         ```
+         export CUDA_VISIBLE_DEVICE=0,1
+         nvidia-smi -i 0,1 -c EXELUSIVE_PROCESS
+         ```
 
-      5. Reboot
+      6. Reboot
 
-      6. Validate the following
+      7. Validate the following
          ```bash
          nvidia-smi -q | grep Persistence      # Enabled
          nvidia-smi -q | grep "Driver Version" # 440.33.01
