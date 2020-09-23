@@ -21,6 +21,8 @@
    ```bash
    mkhomedir_helper <user ID>
    ```
+6. Copy name and email of new account to the end of `/projectY/job_log/emails`
+
 > When make home directory (`mkhomedir_helper`) for migrating user on ubuntu, this function will automatically set up in `.bashrc`.
 > ```
 > # If not running interactively, don't do anything
@@ -84,6 +86,8 @@
     b. `sudo -i`<br/>
     c. `setquota -u NewID -F vfsv0 540016640 670040064 0 0 /volume1`<br/>
     d. `quota -vs NewID` (check)<br/>
+
+13. Copy name and email of new account to the end of `/projectY/job_log/emails`
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
