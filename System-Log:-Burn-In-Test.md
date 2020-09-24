@@ -39,7 +39,7 @@
 | eureka30 | [2020/05/07] Passed. |
 | eureka31 | [2020/04/07] Passed. |
 | eureka32 | [2020/04/07] Passed. |
-| eureka33 | **[2020/04/06] Crashed.** `ERROR : NPar_Lv_Sum (646758) != expect (646750) !` at `Time: 3.6350235e-03 -> 4.3585089e-03,   Step:       5 ->       6,   dt_base: 7.2348531e-04`. <br> **[2020/04/07] Crashed.** `ERROR : NPar_Lv_Sum (622661) != expect (622653) !!` at `Time: 7.2169275e-02 -> 7.2763142e-02,   Step:     111 ->     112,   dt_base: 5.9386715e-04`. <br>[2020/04/13] No crush, but unclear passed or not due to the lack of ref solution. <br>**[2020/04/13] Crashed.** `ERROR : NPar_Lv_Sum (636498) != expect (636490) !!` at `Time: 1.7177931e-02 -> 1.7878936e-02,   Step:      24 ->      25,   dt_base: 7.0100452e-04`. |
+| eureka33 | **[2020/04/06] Crashed.** `ERROR : NPar_Lv_Sum (646758) != expect (646750) !` at `Time: 3.6350235e-03 -> 4.3585089e-03,   Step:       5 ->       6,   dt_base: 7.2348531e-04`. <br> **[2020/04/07] Crashed.** `ERROR : NPar_Lv_Sum (622661) != expect (622653) !!` at `Time: 7.2169275e-02 -> 7.2763142e-02,   Step:     111 ->     112,   dt_base: 5.9386715e-04`. <br>[2020/04/13] No crush, but unclear passed or not due to the lack of ref solution. <br>**[2020/04/13] Crashed.** `ERROR : NPar_Lv_Sum (636498) != expect (636490) !!` at `Time: 1.7177931e-02 -> 1.7878936e-02,   Step:      24 ->      25,   dt_base: 7.0100452e-04`. <br>[2020/09/24] Passed (after replacing CPU). |
 
 
 <br>
