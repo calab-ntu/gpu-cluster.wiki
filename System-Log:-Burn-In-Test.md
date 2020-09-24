@@ -17,7 +17,7 @@
 | eureka08 | [2020/05/21] Passed. |
 | eureka09 | [2020/05/21] Passed. |
 | eureka10 | [2020/05/15] Passed. |
-| eureka11 | [2020/04/07] Passed. <br>[2020/04/24] Passed (after replacing a broken RAM). <br>[2020/07/16] Passed (after replacing all 8 DIMMs). <br>[2020/08/07] Passed (after reinstalling all hardware and OS). |
+| eureka11 | [2020/04/07] Passed. <br>[2020/04/24] Passed (after replacing a broken RAM). <br>[2020/07/16] Passed (after replacing all 8 DIMMs). <br>[2020/08/07] Passed (after reinstalling all hardware and OS). <br>[2020/09/24] Passed (after replacing CPU). |
 | eureka12 | [2020/05/24] Passed. |
 | eureka13 | [2020/07/16] Passed (after replacing all 8 DIMMs). |
 | eureka14 | [2020/04/13] Passed. <br>**[2020/05/15] Failed.** Inconsistent `Data_000006`. Differences in `Record__Time: Par_Acc` begin on the order of round-off errors. <br>[2020/05/18] Passed. <br>[2020/05/21] Passed. <br>2020/05/24] Passed. |
