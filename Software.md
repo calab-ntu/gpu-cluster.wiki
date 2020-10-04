@@ -1,6 +1,7 @@
-## Software list
+## Software List
 
 Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
+
 |Software|Version|
 |:---------|:---------|
 |  cuda    | 10.1 <br> 10.0 <br> 10.2 &#x1F4CC; |
@@ -14,11 +15,11 @@ Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 | valgrind | 3.15.0 &#x1F4CC; |
 
 
-## How to use non-default software
+## Using Default and Non-Default Software
 
-Nothing needs to be done for using default software. However, for non-default software,
-you will need to set the environment variables `PATH` and `LD_LIBRARY_PATH`
-in `~/.bashrc`. For example, see below for switching to cuda 10.0:
+Nothing needs to be done for using default software. For non-default software,
+one will need to set the environment variables `PATH` and `LD_LIBRARY_PATH`
+in `~/.bashrc`. See below for an example of switching to `cuda 10.0`:
 
 ```bash
 # Edit ~/.bashrc to add the following lines
@@ -27,7 +28,11 @@ export PATH=$CUDA_PATH/bin:$PATH
 export LD_LIBRARY_PATH=$CUDA_PATH/lib64:$LD_LIBRARY_PATH
 ```
 
+A more flexible approach using [Environment Modules ](http://modules.sourceforge.net/)
+will be implemented soon.
 
 
-## Link
+<br>
+
+## Links
 [[ Home | Home ]]
