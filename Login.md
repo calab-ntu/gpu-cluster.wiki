@@ -1,5 +1,5 @@
 ## Login info
-* To apply for an account and get login information, contact Prof. Hsi-Yu Schive (hyschive@phys.ntu.edu.com).
+* To apply for an account and get login information, contact the [[system administrator | home#need-helps]].
 * For macOS and Linux users, use `ssh -Y` to connect to Eureka.
 * For Windows users, install both `Putty` (or `Windows Subsystem for Linux; WSL`) and `Xming` first. Turn on `Xming` and use `Putty` (with X11 forwarding enabled) to connect to Eureka. `WinSCP` can be used for transferring data to/from Eureka.
    * Putty: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
