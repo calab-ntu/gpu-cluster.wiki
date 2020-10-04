@@ -10,5 +10,5 @@
 
 <br>
 
-## Link
+## Links
 [[Home | Home]]
