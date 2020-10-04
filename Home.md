@@ -31,3 +31,4 @@
 
 * System administrator: [Hsi-Yu Schive](https://www.phys.ntu.edu.tw/member/main1.aspx?mem_id=12205)
 * Mailing list: [Google Group](https://groups.google.com/forum/#!forum/calab-cluster)
+* Live chat: [Slack](https://join.slack.com/t/physspace/shared_invite/zt-hun5rlli-fn10pxktFdZCCOaae_C6vA)
