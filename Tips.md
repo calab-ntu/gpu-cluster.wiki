@@ -40,8 +40,8 @@ disconnected. It is thus particularly useful when your network connection
 is not very stable (just reattach it).
 
 Common commands for managing screen sessions:
-* `screen -S SESSION_NAME`: create a new session named `SESSION_NAME`
-* `screen -DR SESSION_NAME`: reattach a session named `SESSION_NAME`
+* `screen -S YOUR_SESSION_NAME`: create a new session named `YOUR_SESSION_NAME`
+* `screen -DR YOUR_SESSION_NAME`: reattach a session named `YOUR_SESSION_NAME`
 * `screen -ls`: list the current running sessions
 
 Common commands within a screen session:
