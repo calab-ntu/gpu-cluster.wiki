@@ -36,7 +36,6 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 > `pe=m`  &#8594; Bind m threads per MPI process
 
 
-
 ### Supported Queues
 
 Use `#PBS -q queue_name` to specify a queue.
@@ -49,10 +48,9 @@ Use `#PBS -q queue_name` to specify a queue.
 | gtx1080tiq   | A single node with two GTX 1080 Ti GPUs |
 | maintenanceq | Maintenance only |
 
-## GAMER
 
-See the tutorial of [[ Running GAMER | Tutorials#running-gamer ]].
+<br>
 
-
-## Link
-[[ Home | Home ]]
+## Links
+* [[ Home | Home ]]
+* [[ Tutorials of running GAMER/FLASH | Tutorials ]]
