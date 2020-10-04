@@ -17,9 +17,9 @@ Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 
 ## Using Default and Non-Default Software
 
-Nothing needs to be done for using default software. For non-default software,
-one will need to set the environment variables `PATH` and `LD_LIBRARY_PATH`
-in `~/.bashrc`. See below for an example of switching to `cuda 10.0`:
+Nothing needs to be done when using default software. To switch to non-default
+software, one will need to set the environment variables `PATH` and `LD_LIBRARY_PATH`
+in `~/.bashrc`. See below for an example of switching to `cuda 10.0`.
 
 ```bash
 # Edit ~/.bashrc to add the following lines
