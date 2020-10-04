@@ -14,6 +14,7 @@ Replace `YOUR_FIGURES_%06d.png` and `YOUR_MOVIE.mp4` by target filenames. Adjust
 
 
 ### Changing password
+
 ```bash
 yppasswd
 
@@ -28,6 +29,7 @@ yppasswd
 
 
 ### GNU Screen
+
 [GNU Screen](https://en.wikipedia.org/wiki/GNU_Screen) is a
 terminal multiplexer for the following tasks.
 * Managing multiple windows/programs with a single command-line interface.
