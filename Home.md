@@ -9,7 +9,7 @@
 * [[ Software | Software ]]
 * [[ Tutorials | Tutorials ]]
 * [[ Tips | Tips ]]
-* [[ User Policy | User Policy ]]
+* [[ User Policies | User Policies ]]
 
 ## Administration Guide
 * [[ System Specification | System-Specification ]]
