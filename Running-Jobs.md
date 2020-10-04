@@ -1,5 +1,15 @@
 ## Queuing System
 
+### Commands
+* Submit a batch job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235). <br>
+  See [[ qsub doc | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for option details.
+
+
+* Query job: `qstat`, `qstat -n`, `showq`
+* Delete job: `qdel JOB_ID`
+* Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
+
+
 ### Job Script Example:
 ```bash
 #!/bin/bash
@@ -25,12 +35,7 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 > `ppr:n` &#8594; Launch n MPI processes on each node <br>
 > `pe=m`  &#8594; Bind m threads per MPI process
 
-### Commands
-* Submit job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235). <br>
-  See [[ qsub doc | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for option details.
-* Query job: `qstat`, `qstat -n`, `showq`
-* Delete job: `qdel JOB_ID`
-* Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
+
 
 ### Supported Queues
 
