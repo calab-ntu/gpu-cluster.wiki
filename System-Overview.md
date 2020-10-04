@@ -9,7 +9,7 @@
 
 
 ## Best Practice
-See [[ User Policies | User Policies ]].
+See [[ User Policy | User Policy ]].
 
 
 ## Links
