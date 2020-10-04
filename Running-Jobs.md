@@ -1,6 +1,5 @@
-## Queuing System
 
-### Commands
+## Common Commands
 * Submit a batch job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235). <br>
   See [[ qsub doc | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for option details.
 
@@ -10,7 +9,7 @@
 * Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
 
 
-### Job Script Example:
+## Example Job Script
 ```bash
 #!/bin/bash
 
@@ -36,7 +35,7 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
 > `pe=m`  &#8594; Bind m threads per MPI process
 
 
-### Supported Queues
+## Available Queues
 
 Use `#PBS -q queue_name` to specify a queue.
 
@@ -52,5 +51,5 @@ Use `#PBS -q queue_name` to specify a queue.
 <br>
 
 ## Links
-* [[ Home | Home ]]
 * [[ Tutorials of running GAMER/FLASH | Tutorials ]]
+* [[ Home | Home ]]
