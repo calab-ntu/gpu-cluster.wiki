@@ -1,5 +1,8 @@
+This page contains some tips when using Eureka. 
 * [Making movies](#making-movies)
 * [Changing password](#changing-password)
+* [Using GNU Screen](#screen)
+
 
 ### Making movies
 
@@ -8,6 +11,7 @@ ffmpeg -framerate 10/1 -i YOUR_FIGURES_%06d.png -c:v libx264 -preset slow -tune 
        -pix_fmt yuv420p -s 1920x1200 YOUR_MOVIE.mp4
 ```
 Replace `YOUR_FIGURES_%06d.png` and `YOUR_MOVIE.mp4` by your filenames. Adjust `-framerate 10/1` and `-s 1920x1200`, if necessary.
+
 
 ### Changing password
 ```bash
@@ -22,7 +26,8 @@ yppasswd
 > The NIS password has been changed on tumaz.
 
 
-<br>
+### Changing password
+
 
 ## Links
 * [[ Home Page | Home ]]
