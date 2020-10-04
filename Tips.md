@@ -1,7 +1,7 @@
 This page contains some tips when using Eureka. 
 * [Making movies](#making-movies)
 * [Changing password](#changing-password)
-* [Using GNU Screen](#screen)
+* [GNU Screen](#gnu-screen)
 
 
 ### Making movies
@@ -16,18 +16,44 @@ Replace `YOUR_FIGURES_%06d.png` and `YOUR_MOVIE.mp4` by your filenames. Adjust `
 ### Changing password
 ```bash
 yppasswd
-```
-> Changing NIS account information for xxxxxx on tumaz. <br>
-> Please enter old password: <br>
-> Changing NIS password for testuser on tumaz. <br>
-> Please enter new password: <br>
-> Please retype new password: <br>
-> <br>
+
+> Changing NIS account information for xxxxxx on tumaz.
+> Please enter old password:
+> Changing NIS password for testuser on tumaz.
+> Please enter new password:
+> Please retype new password:
+
 > The NIS password has been changed on tumaz.
+```
 
 
-### Changing password
+### GNU Screen
+[GNU Screen](https://en.wikipedia.org/wiki/GNU_Screen) is a
+terminal multiplexer for the following tasks.
+* Managing multiple windows/programs with a single command-line interface.
+* Detaching a screen session and reattaching it later.
 
+Programs running in `Screen` will NOT be terminated even when a user is
+disconnected. It is thus particularly useful when your network connection
+is not very stable (just reattach it).
+
+Common commands for managing screen sessions:
+* `screen -S SESSION_NAME`: create a new session named `SESSION_NAME`
+* `screen -DR SESSION_NAME`: reattach a session named `SESSION_NAME`
+* `screen -ls`: list the current running sessions
+
+Common commands within a screen session:
+* `Ctrl+a c`: create a new window
+* `Ctrl+a "`: list all windows
+* `Ctrl+d k`: kill the current window
+* `Ctrl+d`: detach the current screen session (which can be reattached later)
+* `Ctrl+d Ctrl+\`: terminate the current screen session (which cannot be reattached later)
+* `Ctrl+a ?`: help
+
+See https://wiki.archlinux.org/index.php/GNU_Screen for more details.
+
+
+<br>
 
 ## Links
 * [[ Home Page | Home ]]
