@@ -18,5 +18,5 @@ for non-parallel jobs to avoid potential job conflicts.
 
 ## Storage:
 1. Avoid storing simulation data under `/home` (which has a 1 GB quota)
-&#8594; use `/work1` or `/project*`
+&#8594; use `/work1` or `/project*`.
 
