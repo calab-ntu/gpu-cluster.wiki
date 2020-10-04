@@ -6,6 +6,7 @@
 | `ironman:/projectX` | 70 T | This directory is totally full. |
 | `eater:/projectY` | 73 T | This directory still has available volume. Connect administrator to get quota. |
 | `eater:/projectZ` | 88 T | This directory still has available volume. |
+| `eater:/projectW` | 88 T | This directory still has available volume. |
 
 ## Link
 [[ Home | Home ]]
