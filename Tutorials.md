@@ -111,7 +111,7 @@ HDF5_PATH    := /software/hdf5/default
 
 Compile the code.
 ``` bash
-make -j 8 
+make -j 4
 ```
 
 4\. Prepare a working folder.
