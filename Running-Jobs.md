@@ -1,12 +1,16 @@
+This page covers the following topics:
+* [Common commands](#common-commands)
+* [Example Job Script](#example-job-script)
+* [Job Queues](#job-queues)
+
 
 ## Common Commands
-* Submit a batch job: `qsub YOUR_JOB_SCRIPT`  You will get a unique `JOB_ID` for this job (e.g., 7235). <br>
-  See [[ qsub doc | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for option details.
-
-
-* Query job: `qstat`, `qstat -n`, `showq`
-* Delete job: `qdel JOB_ID`
-* Interactive queue: `qsub -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
+* Submit a job: `qsub YOUR_JOB_SCRIPT`, which will return a unique `JOB_ID` (e.g., `7235`).
+  See [[ qsub documentation | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for details.
+* Query jobs: `qstat [-n]`, `showq`
+* Delete a job: `qdel JOB_ID`
+* Interactive queue: `qsub -X -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
+* Query node status: `pbsnodes NODE_NAME`
 
 
 ## Example Job Script
@@ -21,21 +25,29 @@
 #PBS -l walltime=4:00:00
 #PBS -l nodes=1:ppn=16
 
-mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdou 2>>stderr
+mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdout 2>>stderr
 ```
-> `PBS -N` &#8594; Name of your job <br>
-> `PBS -M` &#8594; Your email address <br>
-> `PBS -m` &#8594; Specifying email notification <br>
-> `PBS -q` &#8594; Specifying queue (see [Supported Queues](#supported-queues)) <br>
-> `PBS -k` &#8594; Retaining output and error files on execution host <br>
-> `PBS -l walltime` &#8594; Total wall time <br>
-> `PBS -l nodes=X:ppn=Y` &#8594; Number and/or type of nodes (`nodes=X`) and the number of processors per node (`ppn=Y`) <br>
-<br>**Caution: always use -ppn=16 to avoid job conflict** <br><br>
-> `ppr:n` &#8594; Launch n MPI processes on each node <br>
-> `pe=m`  &#8594; Bind m threads per MPI process
+
+* `PBS -N` &#8594; Your job name
+* `PBS -M` &#8594; Your email address
+* `PBS -m` &#8594; Email notification
+* `PBS -q` &#8594; Job queue (see [Job Queues](#job-queues))
+* `PBS -k` &#8594; Whether or not to retain standard output and/or standard error on the execution host
+* `PBS -l walltime` &#8594; Total wall time
+* `PBS -l nodes=X:ppn=Y` &#8594; Numbers of nodes (`nodes=X`) and processors per node (`ppn=Y`)
+* `ppr:n` &#8594; Launch `n` MPI processes on each node
+* `pe=m`  &#8594; Bind `m` threads per MPI process
+
+**Caution:**
+* **Always use `-ppn=16` to request the entire node to avoid job conflicts.**
+* **Ensure `n*m=16`.**
 
 
-## Available Queues
+An example job script for running GAMER can also be found at
+`gamer/example/queue/submit_eureka.job`.
+
+
+## Job Queues
 
 Use `#PBS -q queue_name` to specify a queue.
 
@@ -43,8 +55,8 @@ Use `#PBS -q queue_name` to specify a queue.
 |:-------------|:----------|
 | workq        | Daily usage (default queue) |
 | stableq      | Simulations requiring high stability |
-| titanxq      | A single node with two GTX TITAN X GPUs |
-| gtx1080tiq   | A single node with two GTX 1080 Ti GPUs |
+| titanxq      | A single node with two NVIDIA GeForce GTX TITAN X GPUs |
+| gtx1080tiq   | A single node with two NVIDIA GeForce GTX 1080 Ti GPUs |
 | maintenanceq | Maintenance only |
 
 
