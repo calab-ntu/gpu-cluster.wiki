@@ -1,5 +1,17 @@
-## Login info
-* To apply for an account and get login information, contact the [[system administrator | home#need-helps]].
+## Account
+
+To apply for an account and get login information, contact the [[system administrator | home#need-helps]]
+with the following information:
+* Full name in English
+* Account (in lowercase letters)
+* Email
+* Affiliation
+
+**Caution: we will generate a random password for you. Please modify it IMMEDIATELY.**
+
+
+## Login
+
 * For macOS and Linux users, use `ssh -Y` to connect to Eureka.
 * For Windows users, install both `Putty` (or `Windows Subsystem for Linux; WSL`) and `Xming` first. Turn on `Xming` and use `Putty` (with X11 forwarding enabled) to connect to Eureka. `WinSCP` can be used for transferring data to/from Eureka.
    * Putty: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
