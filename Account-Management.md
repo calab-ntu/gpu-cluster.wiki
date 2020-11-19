@@ -203,6 +203,13 @@ First, `ssh` to `tumaz` or `eater`:
 * Online costumer service: https://www.synology.com/zh-tw/company/contact_us
 * Click `LiveChat`
 
+## Back up or Move data to Other place.
+1. Copy files from source path to target.
+   ```rsync -vrh [source] [target] > rsync.rep 2> rsync.error &```
+
+2. Check if there is lost file or directory by using tool wrote in `/work1/xuanshan/file_consistancy_check/file_check.sh`
+   Replace the target and source path in the file and execute.
+
 <br>
 
 ## Links
