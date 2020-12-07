@@ -1,6 +1,6 @@
 ## Shutdown Procedure
 1. Shutdown computing nodes
-   `pdsh -w eureka[00-33] poweroff`
+   `pdsh -w eureka[01-33] poweroff`
 2. [Optional] Log in to the switch, shut down the switch manually, and then unplug the two power cords. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Shut Down`.
 3. Disable `ssh` from other user except root. Check [[ Account Management | Account Management ]] `SSH access`. 
