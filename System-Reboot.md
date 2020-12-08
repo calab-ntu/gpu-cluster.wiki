@@ -6,6 +6,12 @@
    1. `ssh admin@192.168.0.10`
    2. `enable`
    3. `reload halt`
+   ```
+   ...
+   [  OK  ] Reached target Shutdown.
+   [  588.687435] reboot: Power down
+   ```
+   After printing the above messages, unplug both power cords.
 3. Disable `ssh` from other user except root. Check [[ Account Management | Account Management ]] `SSH access`. 
 4. Shutdown login node
 5. Shutdown Tumaz
