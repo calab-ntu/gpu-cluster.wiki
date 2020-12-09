@@ -220,7 +220,12 @@ Repeat step 5 and 6 until all disks are replaced.
 #### eater
 1. Connect master and insert disks.
 2. `儲存空間管理員` > `儲存集區` > `新增`
-3. Choose `raid6`
+   1. Choose disks in new extension.
+   2. Choose `raid6`.
+3. Create new disk volume.
+   `儲存空間管理員` > `儲存空間` > `新增` <br>
+   Choose file system as `Btrfs`
+
 
 <br>
 
