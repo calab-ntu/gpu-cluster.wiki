@@ -169,12 +169,11 @@ First, `ssh` to `tumaz` or `eater`:
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
    2. `sudo -i`
-   3. `mkdir /volume2/gpucluster4/NewID`
+   3. `btrfs subvolume create /volume2/gpucluster4/NewID`
    4. `chown NewID:calab /volume2/gpucluster4/NewID`
 
 *  Set quota
-   1. `btrfs subvolume create /volume2/gpucluster4/NewID`
-   2. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
+   1. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
 
 *  Show quota
    ```bash
