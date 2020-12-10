@@ -170,7 +170,7 @@ After the repair is completed:
 
 ### Rebuild disks array
 #### Master machine
-System is spread in all disks in master machine. Disks can only be replaced one at a time.
+OS system is spread in all disks in master machine. Disks can only be replaced one at a time.
 1. Back up data in the disk volume.
 2. Delete target directory. <br>
    `控制台` > `共用資料夾` > `刪除`
