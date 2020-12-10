@@ -176,18 +176,24 @@ System is spread in all disks in master machine. Disks can only be replaced one 
    `控制台` > `共用資料夾` > `刪除`
 3. Delete volume. <br>
    * `ironman`: `儲存空間管理員` > `儲存空間` > `刪除`
+   * `eater`: `儲存空間管理員` > `儲存空間` > `刪除`
 4. [Optional] Delete or Modify disk group. 
    * `ironman`: `儲存空間管理員` > `磁碟群組` > `刪除`
+   * `eater`: `儲存空間管理員` > `儲存集區` > `刪除`
 5. [Optional] Rebuild disk group.
-   * `ironman`: `儲存空間管理員` > `磁碟群組` > `新增` <br>
+   * `ironman`: `儲存空間管理員` > `磁碟群組` > `新增`
+   * `eater`: `儲存空間管理員` > `儲存集區` > `新增`
      Choose `raid6`
 6. Rebuild volume. <br>
    * `ironman`: `儲存空間管理員` > `儲存空間` > `新增` <br>
      Choose file system as `Btrfs`
+   * `eater`: `儲存空間管理員` > `儲存空間` > `新增` <br>
+     Choose file system as `Btrfs`
 7. After build up new disk volume. Directly draw out one disk and replace it.
 8. Repair the disk array. <br>
-   `儲存空間管理員` > `儲存集區` > `動作` > `修復`
-Repeat step 5 and 6 until all disks are replaced.
+   * `ironman`: `儲存空間管理員` > `磁碟群組` > `修復`
+   * `eater`: `儲存空間管理員` > `儲存集區` > `動作` > `修復`
+Repeat step 7 and 8 until all disks are replaced.
 
 #### extension
 1. Back up data in the disk volume.
@@ -195,22 +201,27 @@ Repeat step 5 and 6 until all disks are replaced.
    `控制台` > `共用資料夾` > `刪除`
 3. Delete volume. <br>
    * `ironman`: `儲存空間管理員` > `儲存空間` > `刪除`
+   * `eater`: `儲存空間管理員` > `儲存空間` > `刪除`
 4. Delete or Modify disk group. 
    * `ironman`: `儲存空間管理員` > `磁碟群組` > `刪除`
+   * `eater`: `儲存空間管理員` > `儲存集區` > `刪除`
 5. Replace all disks in NAS extension.
 6. Rebuild disk group.
    * `ironman`: `儲存空間管理員` > `磁碟群組` > `新增` <br>
      Choose `raid6`
+   * `eater`: `儲存空間管理員` > `儲存集區` > `新增` <br>
+     Choose `raid6`
 7. Rebuild volume. <br>
    * `ironman`: `儲存空間管理員` > `儲存空間` > `新增` <br>
      Choose file system as `Btrfs`
-
+   * `eater`: `儲存空間管理員` > `儲存空間` > `新增` <br>
+     Choose file system as `Btrfs`
 
 ### Add extension
 #### ironman
 1. Connect master and insert disks.
 2. Create new disk group.
-   `儲存空間管理員` > `磁碟群組` > `新增` <br>
+   `儲存空間管理員` > `磁碟群組`/`儲存集區` > `新增` <br>
    1. Choose disks in new extension. 
    2. Choose array type as `raid6`
 3. Create new disk volume.
@@ -219,7 +230,7 @@ Repeat step 5 and 6 until all disks are replaced.
 
 #### eater
 1. Connect master and insert disks.
-2. `儲存空間管理員` > `儲存集區` > `新增`
+2. `儲存空間管理員` > `儲存空間`/`儲存集區` > `新增`
    1. Choose disks in new extension.
    2. Choose `raid6`.
 3. Create new disk volume.
