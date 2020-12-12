@@ -22,7 +22,8 @@
    ```bash
    qmgr -c 'delete queue testq'
    ```
-
+## Reading submit history
+`/var/spool/TORQUE/server_logs`
 
 <br>
 
