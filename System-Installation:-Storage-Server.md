@@ -191,7 +191,7 @@ OS system is spread in all disks in master machine. Disks can only be replaced o
      Choose file system as `Btrfs`
 7. After build up new disk volume. Directly draw out one disk and replace it.
 8. Repair the disk array. <br>
-   * `ironman`: `儲存空間管理員` > `磁碟群組` > `修復`
+   * `ironman`: `儲存空間管理員` > `磁碟群組` > `管理` > `修復`
    * `eater`: `儲存空間管理員` > `儲存集區` > `動作` > `修復`
 Repeat step 7 and 8 until all disks are replaced.
 
