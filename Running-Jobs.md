@@ -9,6 +9,7 @@ This page covers the following topics:
   See [[ qsub documentation | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for details.
 * Query jobs: `qstat [-n]`, `showq`
 * Delete a job: `qdel JOB_ID`
+* Remove a job dependency: `qalter -W depend=afterany JOB_ID`
 * Interactive queue: `qsub -X -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
 * Query node status: `pbsnodes NODE_NAME`
 
