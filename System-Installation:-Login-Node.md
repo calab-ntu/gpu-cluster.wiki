@@ -196,7 +196,7 @@
       systemctl get-default # graphical.target
       ```
 
-5. Intel compiler
+5. Intel compiler<br>
    <b>oneAPI Basic & HPC toolkit<b>
    1. Install Basic toolkit
    ```bash
