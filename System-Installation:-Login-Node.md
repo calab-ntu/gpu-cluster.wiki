@@ -197,6 +197,21 @@
       ```
 
 5. Intel compiler
+   <b>oneAPI Basic & HPC toolkit<b>
+   1. Install Basic toolkit
+   ```bash
+   wget https://registrationcenter-download.intel.com/akdlm/irc_nas/17431/l_BaseKit_p_2021.1.0.2659.sh
+
+   sudo bash l_BaseKit_p_2021.1.0.2659.sh
+   ```
+   2. Install HPC toolkit
+   ```bash
+   wget https://registrationcenter-download.intel.com/akdlm/irc_nas/17427/l_HPCKit_p_2021.1.0.2684.sh
+
+   sudo bash l_HPCKit_p_2021.1.0.2684.sh
+   ```
+
+   <b>Parallel Studio XE 2020 Cluster Edition (license expired)<b>
    ```bash
    mkdir -p /software/intel/
    cd /work1/shared/eureka/package/intel/parallel_studio_xe_2020_cluster_edition_online
