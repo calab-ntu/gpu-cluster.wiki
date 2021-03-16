@@ -48,7 +48,7 @@
 
 ## Checklist After Booting Up System
 1. `pbsnodes -l all` to confirm that all nodes are online
-2. Check the temperature of each node
+2. Check the temperature of each node, and check the fans behind rack are turned on
 3. **For each node**, ensure there is no error about `[system] Failed to activate service 'org.freedesktop.login1': timed out` in `/var/log/messages`
 4. **For each node**, check the IB bandwidth returned by `ibstatus |grep rate` is `100 Gb/sec (4X EDR)`.
 
