@@ -238,6 +238,10 @@ Repeat step 7 and 8 until all disks are replaced.
    Choose file system as `Btrfs`
 
 
+### NAS Data scrubbing
+1. Log in to DSM
+2. Open storage manager
+3. `Storage pool` > `Data Scrubbing` > `action` > `manual run`
 <br>
 
 ## Links
