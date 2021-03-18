@@ -209,6 +209,11 @@ First, `ssh` to `tumaz` or `eater`:
 2. Check if there is lost file or directory by using tool wrote in `/work1/xuanshan/file_consistancy_check/file_check.sh`
    Replace the target and source path in the file and execute.
 
+## NAS Data scrubbing
+1. Log in to DSM
+2. Open storage manager
+3. `Storage pool` > `Data Scrubbing` > `action` > `manual run`
+
 <br>
 
 ## Links
