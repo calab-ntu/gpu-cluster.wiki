@@ -78,14 +78,14 @@
 11. Make directory for `NewID` on `eureka:/work1`<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
-    c. `mkdir /volume1/gpucluster1/NewID`<br/>
+    c. `btrfs subvolume create /volume1/gpucluster1/NewID`<br/>
     d. `chown NewID:calab /volume1/gpucluster1/NewID`<br/>
     e. `chmod 755 /volume1/gpucluster1/NewID`
-12. Set quota (ext4) on `ironman:/work1` for new user<br/>
+12. Set quota (btrfs) on `ironman:/work1` for new user<br/>
     a. `ssh OurLabID@ironman`<br/>
     b. `sudo -i`<br/>
-    c. `setquota -u NewID -F vfsv0 540016640 670040064 0 0 /volume1`<br/>
-    d. `quota -vs NewID` (check)<br/>
+    c. `btrfs qgroup limit 500G /volume1/gpucluster1/NewID`<br/>
+    d. `btrfs qgroup show -pcreF /volume1/gpucluster1/NewID/` (check)<br/>
 
 13. Copy name and email of new account to the end of `/projectY/job_log/emails`
 
