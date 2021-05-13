@@ -15,7 +15,9 @@
 3. Disable `ssh` from other user except root. Check [[ Account Management | Account Management ]] `SSH access`. 
 4. Shutdown login node
 5. Shutdown Tumaz
-6. Shutdown eater & ironman
+6. Shutdown eater & ironman<br>
+   1. Login to DSM of eater and ironman
+   2. Shut down in DSM
 7. [Optional] Turn off the big cooling fans.
 
 ## Checklist Before Booting Up System
