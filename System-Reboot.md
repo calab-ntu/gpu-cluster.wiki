@@ -11,7 +11,7 @@
    [  OK  ] Reached target Shutdown.
    [  588.687435] reboot: Power down
    ```
-   After printing the above messages, unplug both power cords.
+   **After printing the above messages, unplug both power cords.**
 3. Disable `ssh` from other user except root. Check [[ Account Management | Account Management ]] `SSH access`. 
 4. Shutdown login node
 5. Shutdown Tumaz
@@ -42,6 +42,18 @@
 3. Boot Tumaz
 4. Boot login node
 5. Log in to the switch, enable the subnet manager.
+   In `eureka`
+   ```bash
+   ssh admin@192.168.0.10
+   ```
+   In `switch`
+   ```
+   enable                           # to enter the "Enable" mode
+   configure terminal               # to enter the "Config" mode
+   ib smnode switch-sb7800 enable   # enable OpenSM
+   show ib sm                       # check --> should show "enabled"
+   no configure                     # to exit the "Config" mode
+   ```
 6. Boot computing nodes
    1. Boot one node on a strip at a time to prevent surge current over the limit of the strip.
 7. [Optional] Turn on the big cooling fans.
