@@ -41,7 +41,7 @@
 2. Boot eater & ironman
 3. Boot Tumaz
 4. Boot login node
-5. Log in to the switch, enable the subnet manager.
+5. Log in to the switch, enable the subnet manager. <br>
    In `eureka`
    ```bash
    ssh admin@192.168.0.10
