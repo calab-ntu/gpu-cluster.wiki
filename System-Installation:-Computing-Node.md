@@ -246,7 +246,7 @@ Choose one of the following two approaches.
          ```
       2. Install with
          ```bash
-         sh /work1/shared/eureka/package/cuda/cuda_10.2.89_440.33.01_linux.run --silent --driver
+         sh /work1/shared/eureka/package/cuda/cuda_11.3.1_465.19.01_linux.run --silent --driver
          ```
       3. Validate with
          ```bash
