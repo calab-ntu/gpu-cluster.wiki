@@ -239,15 +239,20 @@ Choose one of the following two approaches.
          lsmod | grep nouveau # It should print nothing
          ```
    6. Install the CUDA driver
-      1. Install with
+      1. [Optional] Disable persistence and MPS daemons if you are *upgrading* an existing driver
+         ```bash
+         nvidia-smi -pm 0
+         echo quit | nvidia-cuda-mps-control
+         ```
+      2. Install with
          ```bash
          sh /work1/shared/eureka/package/cuda/cuda_10.2.89_440.33.01_linux.run --silent --driver
          ```
-      2. Validate with
+      3. Validate with
          ```bash
          cat /proc/driver/nvidia/version # NVIDIA driver: 440.33.01; gcc: 4.8.5
          ```
-      3. Copy initialization scripts
+      4. Copy initialization scripts
          ```bash
          cp /work1/shared/eureka/init_script/*.sh  /etc/profile.d/
          cp /work1/shared/eureka/init_script/*.csh /etc/profile.d/
@@ -256,19 +261,19 @@ Choose one of the following two approaches.
          chmod +x /etc/rc.d/rc.local
          ```
 
-      4. [Optional] Comment out the line `nvidia-cuda-mps-control -d` in `/etc/rc.d/rc.local` to disable MPS
+      5. [Optional] Comment out the line `nvidia-cuda-mps-control -d` in `/etc/rc.d/rc.local` to disable MPS
          on nodes running `tensorflow` on pre-Volta GPUs (e.g., `eureka32` and `eureka33`). It is because
          stream callbacks are not supported on pre-Volta MPS clients;
          see https://docs.nvidia.com/deploy/pdf/CUDA_Multi_Process_Service_Overview.pdf.
-      5. [Optional] Edit `/etc/rc.d/rc.local` to make cuda double GPU node could identify both GPUs <br>
+      6. [Optional] Edit `/etc/rc.d/rc.local` to make cuda double GPU node could identify both GPUs <br>
          ```
          export CUDA_VISIBLE_DEVICE=0,1
          nvidia-smi -i 0,1 -c EXELUSIVE_PROCESS
          ```
 
-      6. Reboot
+      7. Reboot
 
-      7. Validate the following
+      8. Validate the following
          ```bash
          nvidia-smi -q | grep Persistence      # Enabled
          nvidia-smi -q | grep "Driver Version" # 440.33.01
