@@ -101,11 +101,21 @@
       It should have been installed when following [[System Installation: Computing Node | System Installation: Computing Node]]
 
    2. Libraries and samples
-      > Refer to `/work1/shared/eureka/package/cuda/Fish_Install.sh`
+
       ```bash
-      mkdir /software/cuda /software/cuda/10.0 /software/cuda/10.1 /software/cuda/10.2
-      ln -s /software/cuda/10.2 /software/cuda/default
+      mkdir /software/cuda /software/cuda/10.0 /software/cuda/10.1 /software/cuda/10.2 /software/cuda/11.3
+      ln -s /software/cuda/11.3 /software/cuda/default
       ```
+
+      Install 11.3
+      ```bash
+      cd /work1/shared/eureka/package/cuda/
+      sh cuda_11.3.1_465.19.01_linux.run  --silent --toolkit --installpath=/software/cuda/11.3
+      sh cuda_11.3.1_465.19.01_linux.run  --silent --samples --installpath=/software/cuda/11.3
+      ```
+
+      Install 10.2
+
       Somehow toolkit and samples need to be installed separately <br>
       --> Likely a bug in the installer since the older version works
       ```bash
