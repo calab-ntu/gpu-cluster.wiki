@@ -250,7 +250,7 @@ Choose one of the following two approaches.
          ```
       3. Validate with
          ```bash
-         cat /proc/driver/nvidia/version # NVIDIA driver: 440.33.01; gcc: 4.8.5
+         cat /proc/driver/nvidia/version # NVIDIA driver: 465.19.01; gcc: 4.8.5
          ```
       4. Copy initialization scripts
          ```bash
