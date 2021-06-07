@@ -172,6 +172,9 @@ First, `ssh` to `tumaz` or `eater`:
    3. `btrfs subvolume create /volume2/gpucluster4/NewID`
    4. `chown NewID:calab /volume2/gpucluster4/NewID`
 
+*  Delete a directory
+   `btrfs subvolume delete [Directory Path]`
+
 *  Set quota
    1. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
 
