@@ -84,3 +84,18 @@ This issue usually happens when a GPU code is terminated manually. It will cause
    pbs_mom: LOG_ERROR::req_cpyfile, Unable to copy file /var/spool/TORQUE/spool/7172.eureka00.gpucluster.calab.ER to jared@eureka00.gpucluster.calab:/work1/jared/gamer-fork/bin/CDM/gamer.e7172                                                                                                                                                      Aug 17 16:52:09 eureka04 pbs_mom: LOG_ERROR::req_cpyfile, #012#012Unable to copy file /var/spool/TORQUE/spool/7172.eureka00.gpucluster.calab.OU to jared@eureka00.gpucluster.calab:/work1/jared/gamer-fork/bin/CDM/gamer.o7172#012*** error from copy#012Host key verification failed.#015#012lost connection#012*** end error output#012Output retained on that host in: /var/spool/TORQUE/undelivered/7172.eureka00.gpucluster.calab.OU#012#012Unable to copy file /var/spool/TORQUE/spool/7172.eureka00.gpucluster.calab.ER to jared@eureka00.gpucluster.calab:/work1/jared/gamer-fork/bin/CDM/gamer.e7172#012*** error from copy#012Host key verification failed.#015#012lost connection#012*** end error output#012Output retained on that host in: /var/spool/TORQUE/undelivered/7172.eureka00.gpucluster.calab.ER
   ```
 * FTR. HDF5 on `33` is malfunctioning with the error `Unable to create file (unable to lock file, errno = 37, error message = 'No locks available')`. Setting `export HDF5_USE_FILE_LOCKING=FALSE` fixes it, as suggested here: https://github.com/h5py/h5py/issues/1082. But I don’t know why.
+* GPU freezes from time to time on all nodes. `/var/log/messages` shows 
+  ```
+  kernel: NVRM: Xid (PCI:0000:41:00): 31, Ch 00000019, intr 00000000. MMU Fault: ENGINE GRAPHICS GPCCLIENT_GCC faulted @ 0x7fc0_e2d4b000. Fault is of type FAULT_PDE ACCESS_TYPE_VIRT_READ
+  ```
+  Reference: https://devtalk.nvidia.com/default/topic/1058707/linux/will-the-fault_pde-access_type_read-bug-in-the-nvidia-driver-ever-be-fixed-/
+  Useful info
+  1. Uninstall driver: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#package-manager-installation
+  2. Uninstall driver: https://medium.com/@philliplakis/removing-nvidia-drivers-on-centos-7-for-upgrading-bf00a2a5f0df
+  3. Package Manager Installation: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#package-manager-installation
+* Node 192.168.0.153 is unstable. Seg fault occurs frequently after running gamer for a few hours. In addition, system freezes from time to time
+  ```
+  Error message example: kernel:watchdog: BUG: soft lockup - CPU#4 stuck for 23s! 
+  ```
+* Low I/O bandwidth in the new storage system (~ 20 MB/s reported by @tseng)
+* `eater` does not recognize user names
