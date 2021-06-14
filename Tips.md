@@ -1,7 +1,8 @@
 This page contains some tips when using Eureka. 
 * [Making movies](#making-movies)
 * [Changing password](#changing-password)
-* [GNU Screen](#gnu-screen)
+* [GNU screen](#gnu-screen)
+* [GPU hangs](#gpu-hangs)
 
 
 ### Making movies
@@ -28,14 +29,14 @@ yppasswd
 ```
 
 
-### GNU Screen
+### GNU screen
 
-[GNU Screen](https://en.wikipedia.org/wiki/GNU_Screen) is a
+[GNU screen](https://en.wikipedia.org/wiki/GNU_Screen) is a
 terminal multiplexer for the following tasks.
 * Managing multiple windows/programs with a single command-line interface.
 * Detaching a screen session and reattaching it later.
 
-Programs running in `Screen` will NOT be terminated even when a user is
+Programs running in `screen` will NOT be terminated even when a user is
 disconnected. It is thus particularly useful when your network connection
 is not very stable (just reattach it).
 
@@ -54,6 +55,16 @@ Common commands within a screen session:
 
 See https://wiki.archlinux.org/index.php/GNU_Screen for more details.
 
+
+### GPU hangs
+Sometimes a GPU hangs (i.e., stop responding) after terminating a GPU job improperly.
+If this happens, follow the steps below to restart the MPS server:
+``` bash 
+nvidia-smi              # get the PID of nvidia-cuda-mps-server
+nvidia-cuda-mps-control # enter the MPS user interface
+shutdown_server PID     # kill nvidia-cuda-mps-server
+CRTL-C                  # leave the MPS user interface
+```
 
 <br>
 
