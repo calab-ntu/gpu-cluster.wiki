@@ -10,6 +10,85 @@
 | `eater:/projectZ` | 88 TB | Flexible |
 | `eater:/projectW` | 88 TB | Flexible |
 
+## User Quota
+### Work1
+| Folder Name | Quota | Usage |
+|:------------|------:|------:|
+| aeoline     | 500G  | 490G  |
+| albert      | 500G  | 465G  |
+| arthurhsu   | 500G  | 265G  |
+| bairong     | 500G  | 21G   |
+| barrytzc    | 500G  | 433G  |
+| bonwood     | 500G  | 500G  |
+| chunyenc    | 500G  | 468G  |
+| cindytsai   | 500G  | 223G  |
+| cjhsu       | 500G  | 486G  |
+| clifflin    | 500G  | 472G  |
+| edward      | 500G  | 479G  |
+| fish        | 500G  | 176G  |
+| hfhsieh     | 500G  | 1.8G  |
+| hhchiu      | 500G  | 0B    |
+| hsinhao     | 5.49T | 1.1T  |
+| hyang       | 500G  | 0B    |
+| hypu        | 500G  | 0B    |
+| ihsong      | 500G  | 4.7G  |
+| jared       | 500G  | 431G  |
+| jason886997 | 500G  | 324G  |
+| koarakawaii | 500G  | 469G  |
+| mike30805   | 500G  | 0B    |
+| mklin       | 500G  | 57M   |
+| mlehmann    | 500G  | 0B    |
+| pan         | 500G  | 171M  |
+| rc56321987  | 500G  | 464G  |
+| root        | 500G  | 32K   |
+| rukia175    | 500G  | 724M  |
+| sandor      | 500G  | 198G  |
+| sclin       | 500G  | 492G  |
+| shared      | 500G  | 388G  |
+| shuang      | 500G  | 152G  |
+| stark       | 500G  | 4K    |
+| tester      | 500G  | 1.7G  |
+| weinin      | 500G  | 246G  |
+| xuanshan    | 500G  | 43G   |
+| yglee       | 500G  | 77G   |
+| yixuan      | 500G  | 24G   |
+| ynlee       | 500G  | 0K    |
+| zhanguihan  | 500G  | 0K    |
+| Tseng       | 500G  | 23G   |
+
+### projectW
+| Folder Name | Quota | Usage |
+|:------------|------:|------:|
+| aeoline     | 2T    | 1.2T  |
+| bairong     | 2T    | 2T    |
+| bonwood     | 18T   | 17T   |
+| cliffiln    | 15T   | 14T   |
+| edward      | 2T    | 862G  |
+| fish        | 20T   | 19T   |
+| hsinhao     | 14T   | 13T   |
+| job_log     | 2T    | 343M  |
+| rc56321987  | 2T    | 2T    |
+| tseng       | 2T    | 125G  |
+| yixuan      | 2T    | 1.8T  |
+
+### projectX
+| Folder Name  | Quota | Usage |
+|:-------------|------:|------:|
+|backup_project| none  | 218G  |
+| backup_uiuc  | 20T   | 17T   |
+| cosmos       | 37T   | 37T   |
+| gamerdev     | 20T   | 16T   |
+
+### projcetZ
+| Folder Name | Quota | Usage |
+|:------------|------:|------:|
+| clifflin    | 1T    | 930G  |
+| fish        | 5T    | 968G  |
+| hsinhao     | 30T   | 30T   |
+| koarakawaii | 4T    | 3.4T  |
+| project     | 25T   | 25T   |
+| tseng       | 30T   | 29T   |
+|work1.old-users| none| 2.9T  |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
