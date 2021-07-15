@@ -11,7 +11,7 @@
 | `eater:/projectW` | 88 TB | Flexible |
 
 ## User Quota
-### Work1
+### Work1 (70T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
 | aeoline     | 500G  | 490G  |
@@ -56,7 +56,7 @@
 | zhanguihan  | 500G  | 0K    |
 | Tseng       | 500G  | 23G   |
 
-### projectW
+### projectW (88T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
 | aeoline     | 2T    | 1.2T  |
@@ -71,7 +71,7 @@
 | tseng       | 2T    | 125G  |
 | yixuan      | 2T    | 1.8T  |
 
-### projectX
+### projectX (70T)
 | Folder Name  | Quota | Usage |
 |:-------------|------:|------:|
 |backup_project| none  | 218G  |
@@ -79,7 +79,7 @@
 | cosmos       | 37T   | 37T   |
 | gamerdev     | 20T   | 16T   |
 
-### projcetZ
+### projcetZ (88T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
 | clifflin    | 1T    | 930G  |
