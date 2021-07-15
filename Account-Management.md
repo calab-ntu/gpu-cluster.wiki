@@ -21,7 +21,7 @@
    ```bash
    mkhomedir_helper <user ID>
    ```
-6. Copy name and email of new account to the end of `/projectY/job_log/emails`
+6. Copy name and email of new account to the end of `/projectW/job_log/emails`
 
 > When make home directory (`mkhomedir_helper`) for migrating user on ubuntu, this function will automatically set up in `.bashrc`.
 > ```
