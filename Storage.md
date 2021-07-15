@@ -3,7 +3,7 @@
 | Directory | Volume | Quota |
 |:----------|:-------|:------|
 | `tumaz:/home` | 208 GB | 1 GB |
-| `ironman:/work1` | 9.7 TB | 500 GB |
+| `ironman:/work1` | 70 TB | 500 GB |
 | `ironman:/project` | 25 TB | This directory is full |
 | `ironman:/projectX` | 70 TB | This directory is full |
 | `eater:/projectY` | 73 TB | 4 TB |
