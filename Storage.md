@@ -55,6 +55,7 @@
 | ynlee       | 500G  | 0K    |
 | zhanguihan  | 500G  | 0K    |
 | Tseng       | 500G  | 23G   |
+| vivi235711  | 500G  | 0K    |
 
 ### projectW (88T)
 | Folder Name | Quota | Usage |
