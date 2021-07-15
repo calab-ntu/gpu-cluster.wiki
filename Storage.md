@@ -84,7 +84,7 @@
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
 | clifflin    | 1T    | 930G  |
-| fish        | 5T    | 968G  |
+| fish        | 1T    | 968G  |
 | hsinhao     | 30T   | 30T   |
 | koarakawaii | 4T    | 3.4T  |
 | project     | 25T   | 25T   |
