@@ -57,7 +57,7 @@
 6. Boot computing nodes
    1. Boot one node on a strip at a time to prevent surge current over the limit of the strip.
 7. [Optional] Turn on the big cooling fans.
-8. Enable `ssh`.
+8. Enable `ssh`. Check [[ Account Management | Account Management ]] `SSH access`.
 
 
 ## Checklist After Booting Up System
