@@ -35,7 +35,7 @@
    5. IB card and cable
    6. Ethernet cable
 
-## Boot Procedure
+## Boot Procedure (the boot order is important)
 1. [Optional] Plug the two power cords of switch into the socket. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Login`, and `Enable OpenSM` (Subnet Manager).
 2. Boot eater & ironman
