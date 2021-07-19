@@ -6,7 +6,7 @@
 | `ironman:/work1` | 70 TB | 500 GB |
 | `ironman:/project` | 25 TB | This directory is full |
 | `ironman:/projectX` | 70 TB | This directory is full |
-| `eater:/projectY` | 73 TB | 4 TB |
+| `eater:/projectY` | 70 TB | 4 TB |
 | `eater:/projectZ` | 88 TB | Flexible |
 | `eater:/projectW` | 88 TB | Flexible |
 
@@ -79,6 +79,11 @@
 | backup_uiuc  | 20T   | 17T   |
 | cosmos       | 37T   | 37T   |
 | gamerdev     | 20T   | 16T   |
+
+## projectY (70T)
+| Folder Name | Quota | Usage |
+|:------------|------:|------:|
+| prdx        | 6T    | 6T    |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
