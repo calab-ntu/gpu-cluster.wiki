@@ -80,7 +80,7 @@
 | cosmos       | 37T   | 37T   |
 | gamerdev     | 20T   | 16T   |
 
-## projectY (70T)
+### projectY (70T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
 | prdx        | 6T    | 6T    |
@@ -92,7 +92,7 @@
 | fish        | 1T    | 968G  |
 | hsinhao     | 30T   | 30T   |
 | koarakawaii | 4T    | 3.4T  |
-| project     | 25T   | 25T   |
+| project     | 19T   | 19T   |
 | tseng       | 30T   | 29T   |
 |work1.old-users| none| 2.9T  |
 
