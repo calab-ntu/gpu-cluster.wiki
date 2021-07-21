@@ -75,7 +75,7 @@
       systemctl status pbs
       ```
 
-2. **Optional** Create the SSH key of root
+2. [Optional] Create the SSH key of root
    ```bash
    ssh-keygen -t rsa
    cd ~/.ssh
@@ -201,7 +201,7 @@
       1. Host <-> Devince bandwidth ~13 GB/s.
       2. "Result = PASS"
 
-   5. **Optional** Reset the default mode to `graphical.target` (a.k.a. runlevel 5)
+   5. [Optional] Reset the default mode to `graphical.target` (a.k.a. runlevel 5)
       ```bash
       systemctl set-default graphical.target
       systemctl get-default # graphical.target
@@ -250,9 +250,7 @@
    ```bash
    mkdir -p /software/valgrind
    cd /work1/shared/eureka/package/valgrind/valgrind-3.15.0
-   ```
-   * **Optional** Edit `Fish_Install.sh`
-   ```bash
+   # [Optional] Edit Fish_Install.sh
    sh Fish_Install.sh >& log.eureka
    ```
    After installation
@@ -267,10 +265,8 @@
 7. OpenMPI
    ```bash
    mkdir -p /software/openmpi
-   cd /work1/shared/eureka/package/openmpi/openmpi-3.1.5
-   ```
-   * **Optional** Edit `Fish_Install.sh`
-   ```bash
+   cd /work1/shared/eureka/package/openmpi/openmpi-3.1.5 
+   # [Optional] Edit Fish_Install.sh
    sh Fish_Install.sh >& log.eureka-intel
    ```
    After installation
@@ -280,6 +276,7 @@
    ln -s 3.1.5-intel default
    ```
    Check `/etc/profile.d/openmpi.sh`
+
    Check debugger
    ```bash
    ompi_info | grep "MCA memchecker" # MCA memchecker: valgrind (MCA v2.1.0, API v2.0.0, Component v3.1.5)
@@ -288,9 +285,7 @@
 8. Maui
    ```bash
    cd /work1/fish/Code_Backup/GPU_Cluster_Setup/eureka/package/maui/maui-3.3.1
-   ```
-   * **Optional** Edit `Fish_Install.sh`
-   ```bash
+   # [Optional] Edit Fish_Install.sh
    sh Fish_Install.sh >& log.eureka
    cd etc/
    cp maui.d /etc/init.d/
@@ -337,9 +332,7 @@
       ```bash
       mkdir -p /software/fftw
       cd /work1/shared/eureka/package/fftw/fftw-2.1.5-revised
-      ```
-      * **Optional** Edit `Fish_Install.sh`
-      ```bash
+      # [Optional] Edit Fish_Install.sh
       sh Fish_Install.sh >& log.eureka-intel
       ```
       After installation
@@ -353,9 +346,7 @@
       ```bash
       mkdir -p /software/hdf5
       cd /work1/shared/eureka/package/hdf5/hdf5-1.10.6
-      ```
-      * **Optional** Edit `Fish_Install.sh`
-      ```bash
+      # [Optional] Edit Fish_Install.sh
       sh Fish_Install.sh >& log.eureka
       ```
       After installation
@@ -369,8 +360,7 @@
       ```bash
       mkdir -p /software/gsl
       cd /work1/shared/eureka/package/gsl/gsl-2.6
-      * **Optional** Edit `Fish_Install.sh`
-      ```bash
+      # [Optional] Edit Fish_Install.sh
       sh Fish_Install.sh >& log.eureka
       ```
       After installation
@@ -384,8 +374,7 @@
       ```bash
       mkdir -p /software/gnuplot
       cd /work1/shared/eureka/package/gnuplot/gnuplot-5.2.8
-      * **Optional** Edit `Fish_Install.sh`
-      ```bash
+      # [Optional] Edit Fish_Install.sh
       sh Fish_Install.sh >& log.eureka
       ```
       After installation
@@ -406,14 +395,12 @@
          ```bash
          mkdir -p /software/gcc
          cd /work1/shared/eureka/package/gcc/gcc-9.3.0
+         # [Optional] Edit Fish_Install.sh
+         sh Fish_Install.sh >& log.eureka
          ```
-         * **Optional** Edit `Fish_Install.sh` <br>
          >Ref: https://gcc.gnu.org/install/configure.html <br>
          >     https://gcc.gnu.org/install/ <br>
          >     https://gist.github.com/nchaigne/ad06bc867f911a3c0d32939f1e930a11
-         ```bash
-         sh Fish_Install.sh >& log.eureka
-         ```
          After installation
          ```bash
          cd /software/gcc
