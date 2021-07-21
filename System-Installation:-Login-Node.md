@@ -407,7 +407,23 @@
          ln -s /work1/shared/eureka/package/gcc src
          ln -s 9.3.0 default
          ```
-
+   7. `UCX` library
+      * [Optional] Download the latest version
+         ```
+         mkdir -p /software/openucx
+         cd /software/openucx/
+         git clone https://github.com/openucx/ucx.git ucx
+         ```
+      1. Installation
+         ```
+         cd /software/openucx/ucx
+         ./autogen.sh
+         mkdir build
+         cd build
+         ../configure --prefix=/install_path_for_ucx
+         make && make install
+         ```
+         >Ref: https://github.com/openucx/ucx/wiki/OpenMPI-and-OpenSHMEM-installation-with-UCX#%20UCX%20installation 
 10. Miscellaneous
    1. Language <br>
       Add the following lines to `/etc/environment`
