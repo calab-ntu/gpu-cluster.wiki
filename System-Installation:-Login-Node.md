@@ -265,19 +265,25 @@
 7. OpenMPI
    ```bash
    mkdir -p /software/openmpi
-   cd /work1/shared/eureka/package/openmpi/openmpi-3.1.5 
-   # [Optional] Edit Fish_Install.sh
-   sh Fish_Install.sh >& log.eureka-intel
+   cd /software/openmpi/src/openmpi-4.1.1
+   # [Optional] Edit Fish_Install_with_UCX.sh (remember to un-comment the configuration flags)
+   sh Fish_Install_with_UCX.sh >& log.eureka-intel
    ```
    After installation
+   1. check linking to `UCX` libraries
+   ```bash
+   cd /software/openmpi/4.1.1-intel-oneapi/bin
+   objdump -p mpicxx | grep PATH    # see whether /software/openucx/ucx-1.12.0/lib is in RPATH
+   ldd mpicxx | grep ucx            # see whether dynamic linker can find UCX libraries
+   ```
+   2. make soft link
    ```bash
    cd /software/openmpi
    ln -s /work1/shared/eureka/package/openmpi src
    ln -s 3.1.5-intel default
    ```
-   Check `/etc/profile.d/openmpi.sh`
-
-   Check debugger
+   3. Check `/etc/profile.d/openmpi.sh`
+   4. Check debugger
    ```bash
    ompi_info | grep "MCA memchecker" # MCA memchecker: valgrind (MCA v2.1.0, API v2.0.0, Component v3.1.5)
    ```
@@ -409,13 +415,13 @@
          ```
    7. `UCX` library
       * [Optional] Download the latest version
-         ```
+         ```bash
          mkdir -p /software/openucx
          cd /software/openucx/
          git clone https://github.com/openucx/ucx.git ucx
          ```
       1. Installation
-         ```
+         ```bash
          cd /software/openucx/ucx
          ./autogen.sh
          mkdir build
