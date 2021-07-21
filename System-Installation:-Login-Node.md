@@ -280,7 +280,8 @@
    ```bash
    cd /software/openmpi
    ln -s /work1/shared/eureka/package/openmpi src
-   ln -s 3.1.5-intel default
+   unlink default                   # optional, if default already existed
+   ln -s /software/openmpi/4.1.1-intel-oneapi default
    ```
    3. Check `/etc/profile.d/openmpi.sh`
    4. Check debugger
