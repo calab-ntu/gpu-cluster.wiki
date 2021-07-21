@@ -426,7 +426,7 @@
          ./autogen.sh
          mkdir build
          cd build
-         ../configure --prefix=/install_path_for_ucx
+         ../contrib/configure-release --prefix=/install_path_for_ucx
          make && make install
          ```
          >Ref: https://github.com/openucx/ucx/wiki/OpenMPI-and-OpenSHMEM-installation-with-UCX#%20UCX%20installation 
