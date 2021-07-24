@@ -300,7 +300,7 @@
        [eureka01:45901] common_ucx.c:364 Warning: UCX is unable to handle VM_UNMAP event. This may cause performance degradation or data corruption. Pls try adding --mca opal_common_ucx_opal_mem_hooks 1 to mpirun/oshrun command line to resolve this issue.
        ```
        2. [Reference](https://github.com/open-mpi/ompi/issues/5280) for excluding `openib` if `UCX` library is installed.
-       3. [Reference](https://www.open-mpi.org/faq/?category=tuning#setting-mca-params) for setting `MCA` parameters by configure file (**10. How do I set the value of MCA parameters?**, point 4)
+       3. [Reference](https://www.open-mpi.org/faq/?category=tuning#setting-mca-params) for setting `MCA` parameters by configure file (**10. How do I set the value of MCA parameters?**, **4. Files**)
 8. Maui
    ```bash
    cd /work1/fish/Code_Backup/GPU_Cluster_Setup/eureka/package/maui/maui-3.3.1
