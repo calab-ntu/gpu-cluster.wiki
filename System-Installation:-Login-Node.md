@@ -288,7 +288,19 @@
    ```bash
    ompi_info | grep "MCA memchecker" # MCA memchecker: valgrind (MCA v2.1.0, API v2.0.0, Component v3.1.5)
    ```
-
+   5. Set the `MCA` parameters [Optional]
+       1. Edit the configure file `/software/openmpi/4.1.1-intel-oneapi/etc/openmpi-mca-params.conf` by root (for querying the path for configure file, one can use: `ompi_info --params mca all --level 9 | grep mca_param_files`). Add the below lines (2021/07/24):
+       ```bash
+       pml=ucx                                       # include only ucx for pml
+       osc=ucx                                       # include only ucx for osc
+       btl=^openib                                   # exclude openib from btl
+       ``` 
+       which works for `OpenMPI 4.1.1` and `UCX 1.12.0`, without giving warning message:
+       ```
+       [eureka01:45901] common_ucx.c:364 Warning: UCX is unable to handle VM_UNMAP event. This may cause performance degradation or data corruption. Pls try adding --mca opal_common_ucx_opal_mem_hooks 1 to mpirun/oshrun command line to resolve this issue.
+       ```
+       2. [Reference](https://github.com/open-mpi/ompi/issues/5280) for excluding `openib` if `UCX` library is installed.
+       3. [Reference](https://www.open-mpi.org/faq/?category=tuning#setting-mca-params) for setting `MCA` parameters by configure file (**10. How do I set the value of MCA parameters?**, point 4)
 8. Maui
    ```bash
    cd /work1/fish/Code_Backup/GPU_Cluster_Setup/eureka/package/maui/maui-3.3.1
