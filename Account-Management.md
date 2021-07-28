@@ -176,7 +176,9 @@ First, `ssh` to `tumaz` or `eater`:
    `btrfs subvolume delete [Directory Path]`
 
 *  Set quota
-   1. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
+   1. Make sure the total quota left is enough.(Check https://github.com/calab-ntu/eureka/wiki/Storage)
+   2. `btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
+   3. Up date the page https://github.com/calab-ntu/eureka/wiki/Storage
 
 *  Show quota
    ```bash
