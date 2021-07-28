@@ -71,6 +71,7 @@
 | rc56321987  | 2T    | 2T    |
 | tseng       | 2T    | 125G  |
 | yixuan      | 2T    | 1.8T  |
+| shuang      | 1T    | 0K    |
 
 ### projectX (70T)
 | Folder Name  | Quota | Usage |
