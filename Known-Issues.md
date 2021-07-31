@@ -10,7 +10,7 @@
    NVRM: Xid (PCI:0000:41:00): 31, pid=6286, Ch 00000008, intr 00000000. MMU Fault: ENGINE GRAPHICS GPCCLIENT_T1_3 faulted @ 0x7fd7_654f5000. Fault is of type FAULT_PDE ACCESS_TYPE_VIRT_WRITE
   ```
 This issue usually happens when a GPU code is terminated manually. It will cause the GPU to hang.
-<br>*Solution*: reboot
+<br>*Solution*: (1) see [[GPU Hangs | Tips#gpu-hangs]], (2) reboot
 
 * ```
    mcelog : AMD Processor family 23: mcelog does not support this processor. Please use the edac_mce_amd module instead.
