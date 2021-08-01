@@ -439,10 +439,11 @@
          ./autogen.sh
          mkdir build
          cd build
-         ../contrib/configure-release --prefix=/install_path_for_ucx
+         ../contrib/configure-release --prefix=/install_path_for_ucx --enable-mt  #enable MPI_THREAD_MULTIPLE
          make && make install
          ```
-         >Ref: https://github.com/openucx/ucx/wiki/OpenMPI-and-OpenSHMEM-installation-with-UCX#%20UCX%20installation 
+         >Ref: https://github.com/openucx/ucx/wiki/OpenMPI-and-OpenSHMEM-installation-with-UCX#%20UCX%20installation <br>
+         >Ref: https://github.com/openucx/ucx/issues/5284 Enable `MPI_THREAD_MULTIPLE` allows using parapllel `yt` with `UCX`, without the need to exclude `ucx` from `pml` in the script.
 10. Miscellaneous
    1. Language <br>
       Add the following lines to `/etc/environment`
