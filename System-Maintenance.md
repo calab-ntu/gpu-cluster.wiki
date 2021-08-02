@@ -7,3 +7,8 @@
 
 ### INDUSTRIAL FANS
 1. Keep away from working fans.
+
+### Check power and connection cable
+1. Cable plugs on PSU
+2. Network cable 
+3. IB cable
