@@ -12,3 +12,4 @@
 1. Cable plugs on PSU
 2. Network cable 
 3. IB cable
+4. RAM
