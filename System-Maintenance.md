@@ -9,7 +9,8 @@
 1. Keep away from working fans.
 
 ### Check power and connection cable
-1. Cable plugs on PSU
-2. Network cable 
-3. IB cable
-4. RAM
+ - [ ] 1. Cable plugs on PSU
+ - [ ] 2. Network cable
+ - [ ] 3. IB cable
+ - [ ] 4. RAMs
+ - [ ] 5. Power cables on CPU, GPU, MB.
