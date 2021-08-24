@@ -60,18 +60,21 @@
 ### projectW (88T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
-| aeoline     | 2T    | 1.2T  |
+| aeoline     | 2T    | 1.13T |
+| albert      | 1T    | 357G  |
 | bairong     | 2T    | 2T    |
-| bonwood     | 18T   | 17T   |
-| cliffiln    | 15T   | 14T   |
-| edward      | 2T    | 862G  |
-| fish        | 20T   | 19T   |
+| bonwood     | 18T   | 14.7T |
+| cliffiln    | 15T   | 10T   |
+| edward      | 2T    | 585G  |
+| fish        | 20T   | 16.5T |
 | hsinhao     | 14T   | 13T   |
 | job_log     | 2T    | 343M  |
+| koarakawaii | 1T    | 266.5G|
 | rc56321987  | 2T    | 2T    |
+| shuang      | 3T    | 0K    |
 | tseng       | 2T    | 125G  |
 | yixuan      | 2T    | 1.8T  |
-| shuang      | 1T    | 0K    |
+#### Used 86T!
 
 ### projectX (70T)
 | Folder Name  | Quota | Usage |
