@@ -74,7 +74,6 @@
 | shuang      | 3T    | 0K    |
 | tseng       | 2T    | 125G  |
 | yixuan      | 2T    | 1.8T  |
-#### Used 86T!
 
 ### projectX (70T)
 | Folder Name  | Quota | Usage |
