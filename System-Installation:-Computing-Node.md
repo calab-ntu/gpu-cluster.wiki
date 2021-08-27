@@ -414,6 +414,11 @@ Choose one of the following two approaches.
          rpm -Uvh http://li.nux.ro/download/nux/dextop/el7/x86_64/nux-dextop-release-0-5.el7.nux.noarch.rpm
          yum -y install ffmpeg ffmpeg-devel
          ```
+   6. Time stamp of command history
+      1. `su`
+      2. Add `export HISTTIMEFORMAT='%d/%m/%y %T '` to the end of file `/etc/profile`
+      3. `source /etc/profile`
+      4. Check by `history`
 
 9. Python <br>
 
