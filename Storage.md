@@ -70,7 +70,7 @@
 | hsinhao     | 14T   | 13T   |
 | job_log     | 2T    | 343M  |
 | koarakawaii | 1T    | 266.5G|
-| rc56321987  | 2T    | 2T    |
+| rc56321987  | 3T    | 2T    |
 | shuang      | 3T    | 0K    |
 | tseng       | 2T    | 125G  |
 | yixuan      | 2T    | 1.8T  |
