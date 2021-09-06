@@ -87,6 +87,7 @@
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
 | prdx        | 6T    | 6T    |
+| jared       | 1T    | 0K    |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
