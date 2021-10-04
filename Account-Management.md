@@ -113,7 +113,7 @@ Open tumaz:/etc/passwd, then you will see...
    ```
 
 ## Disk Quota
-### Ext4 (`tumaz:/home`, `eater:/projectY`, and `ironman:/work1`)
+### Ext4 (`tumaz:/home`)
 First, `ssh` to `tumaz` or `eater`:
 *  Turn off quota
    ```bash
@@ -164,7 +164,7 @@ First, `ssh` to `tumaz` or `eater`:
    repquota -auvs
    ```
 
-###  btrfs (`ironman:/projectX` and `eater:/projectZ`)
+###  btrfs (`ironman:/work1`, `ironman:/projectX` and `eater:/projectY`, `eater:/projectZ`)
 *  Create a directory for user on `eater:/projectZ`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
