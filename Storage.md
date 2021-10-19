@@ -90,6 +90,7 @@
 | prdx        | 6T    | 6T    |
 | jared       | 1T    | 0K    |
 | jason88697  | 1T    | 0K    |
+| hhchiu      | 1T    | 0K    |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
