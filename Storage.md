@@ -64,7 +64,7 @@
 | albert      | 1T    | 357G  |
 | bairong     | 2T    | 2T    |
 | bonwood     | 18T   | 14.7T |
-| cliffiln    | 15T   | 10T   |
+| cliffln     | 15T   | 10T   |
 | edward      | 2T    | 585G  |
 | fish        | 20T   | 16.5T |
 | hsinhao     | 14T   | 13T   |
@@ -95,7 +95,7 @@
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
-| clifflin    | 1T    | 930G  |
+| clifflin    | 2T    | 930G  |
 | fish        | 1T    | 968G  |
 | hsinhao     | 30T   | 30T   |
 | koarakawaii | 4T    | 3.4T  |
