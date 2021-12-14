@@ -86,7 +86,7 @@
 ### projectY (70T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
-| koarakawaii | 20T   | 9T    |
+| koarakawaii | 22T   | 19T   |
 | prdx        | 6T    | 6T    |
 | jared       | 2T    | 0K    |
 | jason88697  | 1T    | 0K    |
