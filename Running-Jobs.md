@@ -56,7 +56,7 @@ Use `#PBS -q queue_name` to specify a queue.
 |:-------------|:----------|
 | workq        | Daily usage (default queue) |
 | stableq      | Simulations requiring high stability |
-| rtx3080tiq   | A single node with two NVIDIA GeForce GTX TITAN X GPUs |
+| rtx3080tiq   | A single node with an NVIDIA GeForce RTX 3080 Ti GPU |
 | gtx1080tiq   | A single node with two NVIDIA GeForce GTX 1080 Ti GPUs |
 | maintenanceq | Maintenance only |
 
