@@ -112,6 +112,25 @@ Open tumaz:/etc/passwd, then you will see...
    chown -R [user name]:[group name] [target folder]
    ```
 
+## Delete Users
+1. `ssh OurLabID@tumaz`
+2. `sudo -i`
+3. Delete user <br>
+   1. `userdel [username]`
+   2. ```
+      /usr//lib/yp/ypinit -m
+      #hit [ctrl]-d 
+      #hit [y]
+      ```
+   3. Edit `/etc/passwd`
+5. Delete user files and directories
+   1. @tumaz <br>
+      `rm -r /home/[username]`
+   2. @ironman and eater
+      1. `ssh [OurLabID]@ironman/eater`
+      2. `sudo -i`
+      3. `btrfs subvolume delete [target directory]`
+
 ## Disk Quota
 ### Ext4 (`tumaz:/home`)
 First, `ssh` to `tumaz` or `eater`:
