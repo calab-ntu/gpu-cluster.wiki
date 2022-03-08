@@ -157,3 +157,5 @@ This issue usually happens when a GPU code is terminated manually. It will cause
   #           local memory handle is required for zcopy
   #   < no supported devices found >
   ```
+
+* `df` command stuck or mounted directories <br> *Solution*: Reboot the problematic node.
