@@ -158,4 +158,4 @@ This issue usually happens when a GPU code is terminated manually. It will cause
   #   < no supported devices found >
   ```
 
-* `df` command stuck or mounted directories <br> *Solution*: Reboot the problematic node.
+* `df` command stuck or mounted directories stuck <br> *Solution*: Reboot the problematic node.
