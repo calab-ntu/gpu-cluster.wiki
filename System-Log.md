@@ -8,7 +8,7 @@
 
 | Node | Logs | Issues |
 |:---|:---|:---|
-| eureka00 | **[2020/04/03] IB card is missing.** `lspci -v \| grep Mellanox` shows nothing. | * Failure count: 0 <br> * RAM frequency is 2667 instead of 2933 |
+| eureka00 | **[2020/04/03] IB card is missing.** `lspci -v \| grep Mellanox` shows nothing. <br>[2022/03/07]  `df` command stuck or mounted directories stuck <br> ```kernel: INFO: task scp:48089 blocked for more than 120 seconds. kernel: "echo 0 > /proc/sys/kernel/hung_task_timeout_secs" disables this message. kernel: scp             D ffff88937b43d230     0 48089  48088 0x00000080```*Solution*: Reboot the problematic node. | * Failure count: 0 <br> * RAM frequency is 2667 instead of 2933 |
 | eureka01 | [2020/04/20] Reboot due to GPU hang. | * Failure count: 0 |
 | eureka02 | **[2020/04/21] Replaced RAM which fail test by health RAM on `eureka33`** <br> [2021/04/13] Reboot for system hangs while using gpu. | * Failure count: 0 <br> * Burn-in test failed |
 | eureka03 | ** [2021/04/07] Down unexpectedly.** | * Failure count: 1 |
