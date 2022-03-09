@@ -158,4 +158,10 @@ This issue usually happens when a GPU code is terminated manually. It will cause
   #   < no supported devices found >
   ```
 
-* `df` command stuck or mounted directories stuck <br> *Solution*: Reboot the problematic node.
+* `df` command stuck or mounted directories stuck <br> 
+  ```
+  kernel: INFO: task scp:48089 blocked for more than 120 seconds.                                                       
+  kernel: "echo 0 > /proc/sys/kernel/hung_task_timeout_secs" disables this message.                                     
+  kernel: scp             D ffff88937b43d230     0 48089  48088 0x00000080
+  ```
+  *Solution*: Reboot the problematic node.
