@@ -88,7 +88,7 @@
 |:------------|------:|------:|
 | koarakawaii | 22T   | 19T   |
 | prdx        | 6T    | 6T    |
-| jared       | 2T    | 0K    |
+| jared       | 3T    | 2T    |
 | jason88697  | 1T    | 0K    |
 | hhchiu      | 1T    | 0K    |
 | barrytzc    | 1T    | 0K    |
