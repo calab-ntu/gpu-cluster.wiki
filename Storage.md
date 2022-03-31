@@ -6,7 +6,7 @@
 | `ironman:/work1` | 70 TB | 500 GB |
 | `ironman:/project` | 25 TB | This directory is full |
 | `ironman:/projectX` | 70 TB | This directory is full |
-| `eater:/projectY` | 70 TB | 4 TB |
+| `eater:/projectY` | 70 TB | Flexible |
 | `eater:/projectZ` | 88 TB | Flexible |
 | `eater:/projectW` | 88 TB | Flexible |
 
@@ -28,7 +28,7 @@
 | fish        | 500G  | 176G  |
 | hfhsieh     | 500G  | 1.8G  |
 | hhchiu      | 500G  | 0B    |
-| hsinhao     | 5.49T | 1.1T  |
+| hsinhao     | 500G  | 233G  |
 | hyang       | 500G  | 0B    |
 | hypu        | 500G  | 0B    |
 | ihsong      | 500G  | 4.7G  |
@@ -56,6 +56,7 @@
 | zhanguihan  | 500G  | 0K    |
 | Tseng       | 500G  | 23G   |
 | vivi235711  | 500G  | 0K    |
+| **TOTAL**   | **20.5T** | **-----** |
 
 ### projectW (88T)
 | Folder Name | Quota | Usage |
@@ -74,6 +75,7 @@
 | shuang      | 3T    | 0K    |
 | tseng       | 2T    | 125G  |
 | yixuan      | 2T    | 1.8T  |
+| **TOTAL**   | **86T** | **-----** |
 
 ### projectX (70T)
 | Folder Name  | Quota | Usage |
@@ -82,6 +84,7 @@
 | backup_uiuc  | 20T   | 17T   |
 | cosmos       | 37T   | 37T   |
 | gamerdev     | 20T   | 16T   |
+| **TOTAL**   | **77T** | **-----** |
 
 ### projectY (70T)
 | Folder Name | Quota | Usage |
@@ -94,6 +97,7 @@
 | barrytzc    | 1T    | 0K    |
 | vivi235711  | 4T    | 0K    |
 | chunyenc    | 1T    | 0K    |
+| **TOTAL**   | **39T** | **-----** |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
@@ -105,6 +109,7 @@
 | project     | 19T   | 19T   |
 | tseng       | 30T   | 29T   |
 |work1.old-users| none| 2.9T  |
+| **TOTAL**   | **86T** | **-----** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
