@@ -87,7 +87,7 @@
     c. `btrfs qgroup limit 500G /volume1/gpucluster1/NewID`<br/>
     d. `btrfs qgroup show -pcreF /volume1/gpucluster1/NewID/` (check)<br/>
 
-13. Copy name and email of new account to the end of `/projectY/job_log/emails`
+13. Copy name and email of new account to the end of `/projectW/job_log/emails`
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
