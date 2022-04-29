@@ -95,9 +95,9 @@
 | jason88697  | 3T    | 0K    |
 | hhchiu      | 1T    | 0K    |
 | barrytzc    | 1T    | 0K    |
-| vivi235711  | 6T    | 0K    |
+| vivi235711  | 8T    | 0K    |
 | chunyenc    | 1T    | 0K    |
-| **TOTAL**   | **45T** | **-----** |
+| **TOTAL**   | **47T** | **-----** |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
