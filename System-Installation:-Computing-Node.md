@@ -480,6 +480,30 @@ Choose one of the following two approaches.
          ```bash
          /work1/shared/eureka/benchmark/temperature
          ```
+
+    5. Malware scanner `ClamAV`
+        1. Install `ClamVA`: `yum install -y clamav clamd clamav-update`
+        2. Download and update ClamAV’s official virus signature databases: `freshclam`
+        3. Scan directories: `clamscan /etc/* /opt/* /boot/* /usr/* /tmp/* /sys/* /run/* /root/* /var/*`
+        4. Check result: 
+            ```
+            ----------- SCAN SUMMARY -----------
+            Engine version: 0.103.5
+            Scanned directories: 5
+            Scanned files: 2774
+            Infected files: 0
+            Data scanned: 565.18 MB
+            Data read: 668.04 MB (ratio 0.85:1) 
+            Time: 50.516 sec (0 m 50 s)
+            Start Date: 2022:05:12 10:21:31
+            End Date:   2022:05:12 10:22:22
+            ```
+            If `Infected files` is 0, then pass.
+
+Ref:
+* https://docs.clamav.net/Introduction.html
+* https://openfind.freshdesk.com/support/solutions/articles/35000185768-centos-7-%E5%AE%89%E8%A3%9D-clamav-sop
+
 ### Clone From Another Computer
 
 #### For the source machine, installed centos 7 successfully.
