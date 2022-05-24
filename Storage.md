@@ -97,7 +97,8 @@
 | barrytzc    | 1T    | 0K    |
 | vivi235711  | 8T    | 0K    |
 | chunyenc    | 1T    | 0K    |
-| **TOTAL**   | **47T** | **-----** |
+| cindytsai   | 1T    | 0K    |
+| **TOTAL**   | **48T** | **-----** |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
