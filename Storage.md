@@ -89,7 +89,7 @@
 ### projectY (70T)
 | Folder Name | Quota | Usage |
 |:------------|------:|------:|
-| koarakawaii | 24T   | 19T   |
+| koarakawaii | 25T   | 19T   |
 | prdx        | 6T    | 6T    |
 | jared       | 3T    | 2T    |
 | jason88697  | 3T    | 0K    |
@@ -98,7 +98,7 @@
 | vivi235711  | 8T    | 0K    |
 | chunyenc    | 1T    | 0K    |
 | cindytsai   | 1T    | 0K    |
-| **TOTAL**   | **48T** | **-----** |
+| **TOTAL**   | **49T** | **-----** |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
