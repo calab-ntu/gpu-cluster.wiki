@@ -97,7 +97,7 @@
 | barrytzc    | 1T    | 0K    |
 | vivi235711  | 8T    | 0K    |
 | chunyenc    | 1T    | 0K    |
-| cindytsai   | 1T    | 0K    |
+| cindytsai   | 2T    | 0K    |
 | **TOTAL**   | **50T** | **-----** |
 
 ### projcetZ (88T)
