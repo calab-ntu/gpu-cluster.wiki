@@ -91,14 +91,14 @@
 |:------------|------:|------:|
 | koarakawaii | 25T   | 19T   |
 | prdx        | 6T    | 6T    |
-| jared       | 3T    | 2T    |
+| jared       | 4T    | 3T    |
 | jason88697  | 3T    | 0K    |
 | hhchiu      | 2T    | 0K    |
 | barrytzc    | 1T    | 0K    |
 | vivi235711  | 8T    | 0K    |
 | chunyenc    | 1T    | 0K    |
 | cindytsai   | 2T    | 0K    |
-| **TOTAL**   | **50T** | **-----** |
+| **TOTAL**   | **51T** | **-----** |
 
 ### projcetZ (88T)
 | Folder Name | Quota | Usage |
