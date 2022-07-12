@@ -7,9 +7,14 @@
    2. `enable`
    3. `reload halt`
    ```
-   ...
-   [  OK  ] Reached target Shutdown.
-   [  588.687435] reboot: Power down
+   Configuration has been modified; save first? [yes] yes
+   Configuration changes saved.
+   Halting system...
+   switch-sb7800 [standalone: master] # 
+
+   System shutdown initiated -- logging off.
+   
+   Connection to 192.168.0.10 closed.
    ```
    **After printing the above messages, unplug both power cords.**
 3. Disable `ssh` from other user except root. Check [[ Account Management | Account Management ]] `SSH access`. 
