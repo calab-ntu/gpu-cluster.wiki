@@ -105,12 +105,12 @@
 |:------------|------:|------:|
 | clifflin    | 2T    | 930G  |
 | fish        | 1T    | 968G  |
-| hsinhao     | 30T   | 30T   |
+| hsinhao     | 32T   | 30T   |
 | koarakawaii | 4T    | 3.4T  |
 | project     | 19T   | 19T   |
 | tseng       | 30T   | 29T   |
 |work1.old-users| none| 2.9T  |
-| **TOTAL**   | **86T** | **-----** |
+| **TOTAL**   | **88T** | **-----** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
