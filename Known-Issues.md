@@ -1,3 +1,5 @@
+*`eureka05`: `Jul 27 20:10:05 eureka05 kernel: NVRM: Going over RM unhandled interrupt threshold for irq 400`
+
 * ```
    [system] Failed to activate service 'org.freedesktop.login1': timed out.
   ```
