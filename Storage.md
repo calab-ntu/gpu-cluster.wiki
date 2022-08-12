@@ -93,13 +93,13 @@
 | chunyenc    | 1T    |
 | cindytsai   | 2T    |
 | hhchiu      | 2T    |
-| hsinhao     | 4T    |
+| hsinhao     | 14T   |
 | jared       | 4T    |
 | jason88697  | 3T    |
 | koarakawaii | 25T   |
 | prdx        | 6T    |
 | vivi235711  | 8T    |
-| **TOTAL**   | **56T** |
+| **TOTAL**   | **66T** |
 
 ### projcetZ (88T)
 | Folder Name | Quota |
