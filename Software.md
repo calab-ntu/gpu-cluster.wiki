@@ -31,6 +31,8 @@ export LD_LIBRARY_PATH=$CUDA_PATH/lib64:$LD_LIBRARY_PATH
 A more flexible approach using [Environment Modules ](http://modules.sourceforge.net/)
 will be implemented soon.
 
+## Module Usage
+
 
 <br>
 
