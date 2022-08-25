@@ -19,6 +19,7 @@
 1. Login to DSM
 2. `Control Panel` > `File Services` > `SMB / AFP / NFS`
 3. Activate `Enable NFS`
+> Reference: https://kb.synology.com/zh-tw/DSM/help/DSM/AdminCenter/file_winmacnfs_nfs?version=7
 
 ### Client
 1. Restart
