@@ -32,7 +32,18 @@ A more flexible approach using [Environment Modules ](http://modules.sourceforge
 will be implemented soon.
 
 ## Module Usage
-
+* Load module
+  ```
+  module load [module name]
+  ```
+* Unload module
+  ```
+  module unload [module name]
+  ```
+* Show available modules
+  ```
+  module avail
+  ```
 
 <br>
 
