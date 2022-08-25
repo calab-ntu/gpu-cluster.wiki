@@ -1,5 +1,6 @@
 ## Installation Procedure
-### Server
+### Server 
+#### For tumaz
 1. 
    ```bash
    apt-get install nfs-kernel-server nfs-common
@@ -14,6 +15,11 @@
    
    #GUI: enable NFS
    ```
+#### For Synology NAS
+1. Login to DSM
+2. `Control Panel` > `File Services` > `SMB / AFP / NFS`
+3. Activate `Enable NFS`
+
 ### Client
 1. Restart
    ```bash
