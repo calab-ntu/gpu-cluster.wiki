@@ -44,6 +44,10 @@ will be implemented soon.
   ```
   module avail
   ```
+* Show loaded modules
+  ```
+  module list
+  ```
 
 <br>
 
