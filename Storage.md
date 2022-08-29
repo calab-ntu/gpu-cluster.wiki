@@ -91,7 +91,7 @@
 |:------------|------:|
 | barrytzc    | 1T    |
 | chunyenc    | 1T    |
-| cindytsai   | 2T    |
+| cindytsai   | 5T    |
 | hhchiu      | 2T    |
 | hsinhao     | 14T   |
 | jared       | 4T    |
@@ -99,7 +99,7 @@
 | koarakawaii | 25T   |
 | prdx        | 6T    |
 | vivi235711  | 8T    |
-| **TOTAL**   | **66T** |
+| **TOTAL**   | **69T** |
 
 ### projcetZ (88T)
 | Folder Name | Quota |
