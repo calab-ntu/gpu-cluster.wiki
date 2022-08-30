@@ -32,6 +32,10 @@ A more flexible approach using [Environment Modules ](http://modules.sourceforge
 will be implemented soon.
 
 ## Module Usage
+* Show available modules
+  ```
+  module avail
+  ```
 * Load module
   ```
   module load [module name]
@@ -45,10 +49,6 @@ will be implemented soon.
   ```
   module unload [module name]
   ```
-* Show available modules
-  ```
-  module avail
-  ```
 * Show loaded modules
   ```
   module list
@@ -57,7 +57,6 @@ will be implemented soon.
   ```
   module purge
   ```
-*
 
 
 <br>
