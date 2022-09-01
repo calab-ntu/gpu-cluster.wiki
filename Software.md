@@ -41,6 +41,10 @@ will be implemented soon.
   module load [module name]
   ```
   > Notice that modules under the same category are conflict. e.g. cuda/10.2 and cuda/11.3
+* Switch modules in the same category
+  ```
+  module switch [module 1] [module 2]
+  ```
 * Load your own modulefile
   ```
   module add [module file]
