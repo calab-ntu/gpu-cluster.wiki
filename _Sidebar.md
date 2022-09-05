@@ -19,4 +19,5 @@
 * [[ Account Management | Account-Management ]]
 * [[ Queuing System | Queuing-System ]]
 * [[ System Maintenance | System Maintenance ]]
+* [[ System Monitoring | System Monitoring ]]
 * [[ Known Issues | Known-Issues ]]
