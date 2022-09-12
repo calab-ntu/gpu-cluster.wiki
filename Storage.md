@@ -28,7 +28,7 @@
 | fish        | 500G  |
 | hfhsieh     | 500G  |
 | hhchiu      | 500G  |
-| hsinhao     | 500G  |
+| hsinhao     | **10.0T**   |
 | hyang       | 500G  |
 | hypu        | 500G  |
 | ihsong      | 500G  |
@@ -56,7 +56,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **20.5T** |
+| **TOTAL**   | **30.0T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
