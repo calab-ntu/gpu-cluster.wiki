@@ -28,13 +28,13 @@
 | fish        | 500G  |
 | hfhsieh     | 500G  |
 | hhchiu      | 500G  |
-| hsinhao     | **10.0T**   |
+| hsinhao     | **10.0T** |
 | hyang       | 500G  |
 | hypu        | 500G  |
 | ihsong      | 500G  |
 | jared       | 500G  |
 | jason886997 | 500G  |
-| koarakawaii | 500G  |
+| koarakawaii | **2.0T** |
 | mike30805   | 500G  |
 | mklin       | 500G  |
 | mlehmann    | 500G  |
@@ -56,7 +56,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **30.0T** |
+| **TOTAL**   | **31.5T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
