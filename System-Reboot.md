@@ -1,4 +1,9 @@
 ## Shutdown Procedure
+1. After `su root`, press `w` to confirm whether there is any user hasn't logged out yet. If yes, use
+   ```bash=
+   pkill -u USER_NAME
+   ```
+   to logout that user.
 1. Shutdown computing nodes
    `pdsh -w eureka[01-33] poweroff`
 2. [Optional] Log in to the switch, shut down the switch manually, and then unplug the two power cords. <br>
