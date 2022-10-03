@@ -18,7 +18,7 @@
 | albert      | 500G  |
 | arthurhsu   | 500G  |
 | bairong     | 500G  |
-| barrytzc    | 500G  |
+| barrytzc    | **1.5T** |
 | bonwood     | 500G  |
 | chunyenc    | 500G  |
 | cindytsai   | 500G  |
@@ -56,7 +56,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **31.5T** |
+| **TOTAL**   | **33T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
