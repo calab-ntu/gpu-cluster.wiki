@@ -14,6 +14,8 @@ ffmpeg -framerate 10/1 -i YOUR_FIGURES_%06d.png -c:v libx264 -preset slow -tune 
 ```
 Replace `YOUR_FIGURES_%06d.png` and `YOUR_MOVIE.mp4` by target filenames. Adjust `-framerate 10/1` and `-s 1920x1200`, if necessary.
 
+`ffmpeg` [reference](https://blog.miniasp.com/post/2022/10/08/Useful-tool-FFmpeg?fbclid=IwAR2v4Un21QXv2v9AWvvBf0LIVO5nK0bptX5mViRPrRiwoSWjib0hfw9vT64).
+
 
 ### Changing password
 
