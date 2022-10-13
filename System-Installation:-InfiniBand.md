@@ -50,7 +50,7 @@
    ```
    /etc/init.d/openibd restart
    ```
-4. Check 1 (before reboot)
+4. Check before reboot
    ```
    ibstatus
    ```
