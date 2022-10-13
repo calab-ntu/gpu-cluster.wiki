@@ -1,7 +1,49 @@
 ## Installation Procedure
 
+### ADAPTOR
 
-### ADAPTOR 
+#### Update or install Driver
+> kernel version > 3.10.0-1126.el7.x86_64
+1. Install new driver and uninstall origin one.
+   ```
+   cd /work1/xuanshan/caler_packages/MLNX_OFED_LINUX-5.7-1.0.2.0-rhel7.9-x86_64/
+   ./mlnxofedinstall --add-kernel-support
+   ```
+   Result:
+   ```
+   Device #1:
+   ----------
+     Device Type:      ConnectX5
+     Part Number:      MCX555A-ECA_Ax
+     Description:      ConnectX-5 VPI adapter card; EDR IB (100Gb/s) and 100GbE; single-port QSFP28; PCIe3.0 x16; tall bracket; ROHS R6     PSID:             MT_0000000010
+     PCI Device Name:  09:00.0
+     Base GUID:        1c34da03005bd158
+     Versions:         Current        Available
+     FW             16.27.1016     16.34.1002
+     PXE            3.5.0901       3.6.0700
+     UEFI           14.20.0019     14.27.0014
+     Status:           Update required
+   ---------
+   Found 1 device(s) requiring firmware update...
+   Device #1: Updating FW ...
+   FSMST_INITIALIZE -   OK
+   Writing Boot image component -   OK
+   Done
+   ```
+2. Update your initramfs
+   ```
+   dracut -f
+   ```
+3. Load new dirver
+   ```
+   /etc/init.d/openibd restart
+   ```
+4. Check 1
+   ```
+   ibstatus
+   ```
+5. Reboot
+6. Check2
 
 #### Install Driver
 
