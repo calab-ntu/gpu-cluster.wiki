@@ -64,7 +64,7 @@
    link_layer:      InfiniBand
    ```
 5. Reboot
-6. Check2 (After reboot)
+6. Check `ibstatus` again after reboot
 
 #### Install Driver
 > kernel version < 3.10.0-1126.el7.x86_64
