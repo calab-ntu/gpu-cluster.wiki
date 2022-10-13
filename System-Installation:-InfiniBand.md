@@ -4,6 +4,18 @@
 
 #### Update or install Driver
 > kernel version > 3.10.0-1126.el7.x86_64
+0. [Optional] If no origin driver is installed
+   1. Check  hardware
+      ```
+      lspci -v | grep Mellanox
+
+         # 09:00.0 Infiniband controller: Mellanox Technologies MT27800 Family [ConnectX-5]
+         # Subsystem: Mellanox Technologies Device 0003
+      ```  
+   2. Uninstall conflicting Intel Omni-Path packages first
+      ```bash
+      yum -y remove opa-libopamgt opa-address-resolution
+      ```
 1. Install new driver and uninstall origin one.
    ```
    cd /work1/xuanshan/caler_packages/MLNX_OFED_LINUX-5.7-1.0.2.0-rhel7.9-x86_64/
