@@ -38,15 +38,24 @@
    ```
    /etc/init.d/openibd restart
    ```
-4. Check 1
+4. Check 1 (before reboot)
    ```
    ibstatus
    ```
+   ```
+   default gid:     fe80:0000:0000:0000:1c34:da03:005b:d1ac (It could be different from different machine)
+   base lid:        0x3
+   sm lid:          0x1
+   state:           4: ACTIVE
+   phys state:      5: LinkUp
+   rate:            100 Gb/sec (4X EDR)                     (It need to be 100Gb/sec)
+   link_layer:      InfiniBand
+   ```
 5. Reboot
-6. Check2
+6. Check2 (After reboot)
 
 #### Install Driver
-
+> kernel version < 3.10.0-1126.el7.x86_64
 0. Ref: https://docs.mellanox.com/display/OFEDv501000
 
 
