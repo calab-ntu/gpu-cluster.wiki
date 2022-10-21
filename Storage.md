@@ -34,7 +34,7 @@
 | ihsong      | 500G  |
 | jared       | 500G  |
 | jason886997 | 500G  |
-| koarakawaii | **2.0T** |
+| koarakawaii | **3.0T** |
 | mike30805   | 500G  |
 | mklin       | 500G  |
 | mlehmann    | 500G  |
@@ -56,7 +56,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **34.5T** |
+| **TOTAL**   | **35.5T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
