@@ -1,5 +1,7 @@
 ## Temperature
 * CPU : `sensors`
+  > For CPU Threadripper 2000
+  > Driver k10temp report 27 degree higher than actual temperature
 
 * GPU : `nvidia-smi -a | grep 'GPU Current Temp'`
 
