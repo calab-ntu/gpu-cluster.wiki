@@ -424,7 +424,10 @@ Choose one of the following two approaches.
       3. `source /etc/profile`
       4. Check by `history`
 
-9. Python <br>
+9. Python (Choose) <br>
+   *. [For current system]
+      `sh /work1/xuanshan/install-python-packages.sh`
+   *. [Original steps] (Not usable due to pip version is too old to be update.)
 
          # install packages
          sh /work1/shared/eureka/package/python/install-packages.sh
