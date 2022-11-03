@@ -189,6 +189,10 @@ Choose one of the following two approaches.
          df # Check if all folders have been mounted
          ```
 3. CUDA
+   0. [For current system] Update system
+        ```
+        yum -y update
+        ```
    1. Set the text mode as default (since the NVIDIA driver cannot be installed while X window is running)
          ```bash
          systemctl set-default multi-user.target
