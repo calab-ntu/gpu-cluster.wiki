@@ -189,7 +189,7 @@ Choose one of the following two approaches.
          df # Check if all folders have been mounted
          ```
 3. CUDA
-   0. [For current system] Update system
+   1. [For current system] Update system
         ```
         yum -y update
         ```
