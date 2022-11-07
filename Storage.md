@@ -39,6 +39,7 @@
 | mklin       | 500G  |
 | mlehmann    | 500G  |
 | pan         | 500G  |
+| pfwu        | 500G  |
 | rc56321987  | 500G  |
 | root        | 500G  |
 | rukia175    | 500G  |
@@ -56,7 +57,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **35.5T** |
+| **TOTAL**   | **36T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
