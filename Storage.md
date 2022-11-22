@@ -46,6 +46,7 @@
 | sandor      | 500G  |
 | sclin       | 500G  |
 | shared      | 500G  |
+| shih001     | 500G  |
 | shuang      | 500G  |
 | stark       | 500G  |
 | tester      | 500G  |
@@ -57,7 +58,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **37T** |
+| **TOTAL**   | **37.5T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
