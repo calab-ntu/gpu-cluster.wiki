@@ -20,7 +20,7 @@
 | bairong     | 500G  |
 | barrytzc    | **1.5T** |
 | bonwood     | 500G  |
-| chunyenc    | 500G  |
+| chunyenc    | **1.5T**  |
 | cindytsai   | 500G  |
 | cjhsu       | 500G  |
 | clifflin    | 500G  |
@@ -57,7 +57,7 @@
 | zhanguihan  | 500G  |
 | Tseng       | 500G  |
 | vivi235711  | 500G  |
-| **TOTAL**   | **36T** |
+| **TOTAL**   | **37T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
