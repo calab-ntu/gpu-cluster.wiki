@@ -47,7 +47,7 @@
 | sclin       | 500G  |
 | shared      | 500G  |
 | shih001     | 500G  |
-| shuang      | 500G  |
+| shuang      | 700G  |
 | stark       | 500G  |
 | tester      | 500G  |
 | weinin      | 500G  |
