@@ -47,7 +47,7 @@
 | sclin       | 500G  |
 | shared      | 500G  |
 | shih001     | 500G  |
-| shuang      | **700G** |
+| shuang      | 500G  |
 | stark       | 500G  |
 | tester      | 500G  |
 | weinin      | 500G  |
@@ -74,10 +74,10 @@
 | job_log     | 2T    |
 | koarakawaii | 1T    |
 | rc56321987  | 2T    |
-| shuang      | 3T    |
+| shuang      | 3.2T  |
 | tseng       | 2T    |
 | yixuan      | 2T    |
-| **TOTAL**   | **86T** |
+| **TOTAL**   | **86.2T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
