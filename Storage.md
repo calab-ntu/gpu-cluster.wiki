@@ -13,52 +13,53 @@
 ## User Quota
 ### Work1 (70T)
 | Folder Name | Quota |
-|:------------|------:|
-| aeoline     | 500G  |
-| albert      | 500G  |
-| arthurhsu   | 500G  |
-| bairong     | 500G  |
-| barrytzc    | **1.5T** |
-| bonwood     | 500G  |
-| chunyenc    | **1.5T**  |
-| cindytsai   | 500G  |
-| cjhsu       | 500G  |
-| clifflin    | 500G  |
-| edward      | 500G  |
-| fish        | 500G  |
-| hfhsieh     | 500G  |
-| hhchiu      | **1.5T** |
-| hsinhao     | **10.0T** |
-| hyang       | 500G  |
-| hypu        | 500G  |
-| ihsong      | 500G  |
-| jared       | 500G  |
-| jason886997 | 500G  |
-| koarakawaii | **11T** |
-| mike30805   | 500G  |
-| mklin       | 500G  |
-| mlehmann    | 500G  |
-| pan         | 500G  |
-| pfwu        | 500G  |
-| rc56321987  | 500G  |
-| root        | 500G  |
-| rukia175    | 500G  |
-| sandor      | 500G  |
-| sclin       | 500G  |
-| shared      | 500G  |
-| shih001     | 500G  |
-| shuang      | 500G  |
-| stark       | 500G  |
-| tester      | 500G  |
-| weinin      | 500G  |
-| xuanshan    | 500G  |
-| yglee       | 500G  |
-| yixuan      | 500G  |
-| ynlee       | 500G  |
-| zhanguihan  | 500G  |
-| Tseng       | 500G  |
-| vivi235711  | 500G  |
-| **TOTAL**   | **48.5T** |
+|:----------------|------:|
+| aeoline         | 500G  |
+| albert          | 500G  |
+| arthurhsu       | 500G  |
+| bairong         | 500G  |
+| barrytzc        | **1.5T** |
+| bonwood         | 500G  |
+| chunyenc        | **1.5T**  |
+| cindytsai       | 500G  |
+| cjhsu           | 500G  |
+| clifflin        | 500G  |
+| edward          | 500G  |
+| fish            | 500G  |
+| hfhsieh         | 500G  |
+| hhchiu          | **1.5T** |
+| hsinhao         | **10.0T** |
+| hyang           | 500G  |
+| hypu            | 500G  |
+| ihsong          | 500G  |
+| jared           | 500G  |
+| jason886997     | 500G  |
+| koarakawaii     | **11T** |
+| kunkelalexander | **1.5T**|
+| mike30805       | 500G  |
+| mklin           | 500G  |
+| mlehmann        | 500G  |
+| pan             | 500G  |
+| pfwu            | 500G  |
+| rc56321987      | 500G  |
+| root            | 500G  |
+| rukia175        | 500G  |
+| sandor          | 500G  |
+| sclin           | 500G  |
+| shared          | 500G  |
+| shih001         | 500G  |
+| shuang          | 500G  |
+| stark           | 500G  |
+| tester          | 500G  |
+| weinin          | 500G  |
+| xuanshan        | 500G  |
+| yglee           | 500G  |
+| yixuan          | 500G  |
+| ynlee           | 500G  |
+| zhanguihan      | 500G  |
+| Tseng           | 500G  |
+| vivi235711      | 500G  |
+| **TOTAL**       | **50T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
