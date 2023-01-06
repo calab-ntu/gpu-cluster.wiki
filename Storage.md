@@ -19,8 +19,8 @@
 | arthurhsu       | 500G  |
 | bairong         | 500G  |
 | barrytzc        | **1.5T** |
-| bonwood         | 500G  |
-| chunyenc        | **1.5T**  |
+| bonwood         | **1.5T** |
+| chunyenc        | **1.5T** |
 | cindytsai       | 500G  |
 | cjhsu           | 500G  |
 | clifflin        | 500G  |
@@ -28,14 +28,14 @@
 | fish            | 500G  |
 | hfhsieh         | 500G  |
 | hhchiu          | **1.5T** |
-| hsinhao         | **10.0T** |
+| hsinhao         | **10T** |
 | hyang           | 500G  |
 | hypu            | 500G  |
 | ihsong          | 500G  |
 | jared           | 500G  |
 | jason886997     | 500G  |
-| koarakawaii     | **12T** |
-| kunkelalexander | **1.5T**|
+| koarakawaii     | **12T**  |
+| kunkelalexander | **1.5T** |
 | mike30805       | 500G  |
 | mklin           | 500G  |
 | mlehmann        | 500G  |
@@ -59,7 +59,7 @@
 | zhanguihan      | 500G  |
 | Tseng           | 500G  |
 | vivi235711      | 500G  |
-| **TOTAL**       | **50T** |
+| **TOTAL**       | **51T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
