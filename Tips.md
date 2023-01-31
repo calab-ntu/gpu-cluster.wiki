@@ -6,6 +6,7 @@ This page contains some tips when using Eureka.
 * [GPU hangs](#gpu-hangs)
 * [Debug for "No components were able to be opened in the pml framework" when running MPI](#debug-for-no-components-were-able-to-be-opened-in-the-pml-framework-when-running-mpi-with-ucx-library)
 
+
 ### Checking node status
 * `node`   : List node names, properties, and status
 * `node f` : List all free nodes
@@ -15,7 +16,6 @@ The followings can only work on `eureka00`.
 * `node t` : List the start time of each job.
 * `node a` : List the content with option i, j, and t.
 * `node q` : List the "showq" content.
-```
 
 ### Making movies
 
