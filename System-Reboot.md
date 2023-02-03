@@ -1,5 +1,5 @@
 ## Shutdown Procedure
-1. After `su root`, press `w` to confirm whether there is any user hasn't logged out yet. If yes, use
+1. After `su root`, press `who` to confirm whether there is any user hasn't logged out yet. If yes, use
    ```bash=
    pkill -u USER_NAME
    ```
