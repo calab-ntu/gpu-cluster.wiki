@@ -34,7 +34,7 @@
 | ihsong          | 500G  |
 | jared           | 500G  |
 | jason886997     | 500G  |
-| koarakawaii     | **12T**  |
+| koarakawaii     | **20T**  |
 | kunkelalexander | **1.5T** |
 | mike30805       | 500G  |
 | mklin           | 500G  |
