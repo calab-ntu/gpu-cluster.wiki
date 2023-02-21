@@ -32,7 +32,7 @@
 | hyang           | 500G  |
 | hypu            | 500G  |
 | ihsong          | 500G  |
-| jared           | 500G  |
+| jared           | **2.5T** |
 | jason886997     | 500G  |
 | koarakawaii     | **20T**  |
 | kunkelalexander | **1.5T** |
@@ -59,7 +59,7 @@
 | zhanguihan      | 500G  |
 | Tseng           | 500G  |
 | vivi235711      | 500G  |
-| **TOTAL**       | **52T** |
+| **TOTAL**       | **54T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
