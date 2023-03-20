@@ -59,7 +59,7 @@
 | zhanguihan      | 500G  |
 | Tseng           | 500G  |
 | vivi235711      | 500G  |
-| **TOTAL**       | **55T** |
+| **TOTAL**       | **57T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
