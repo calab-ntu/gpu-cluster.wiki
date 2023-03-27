@@ -16,7 +16,8 @@
 |:----------------|------:|
 | aeoline         | 500G  |
 | albert          | 500G  |
-| arthurhsu       | 500G  |
+| arthur          | 500G  |
+| arthurhsu       | **2.5T** |
 | bairong         | 500G  |
 | barrytzc        | **2.5T** |
 | bonwood         | **1.5T** |
@@ -59,7 +60,7 @@
 | zhanguihan      | 500G  |
 | Tseng           | 500G  |
 | vivi235711      | 500G  |
-| **TOTAL**       | **57T** |
+| **TOTAL**       | **60T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
