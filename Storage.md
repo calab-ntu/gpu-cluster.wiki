@@ -14,19 +14,24 @@
 ### Work1 (70T)
 | Folder Name | Quota |
 |:----------------|------:|
+| 60841032S       | 500G  |
 | aeoline         | 500G  |
 | albert          | 500G  |
 | arthur          | 500G  |
 | arthurhsu       | **2.5T** |
 | bairong         | 500G  |
 | barrytzc        | **2.5T** |
+| bche            | 500G  |
 | bonwood         | **1.5T** |
+| chenpoju        | 500G  |
 | chunyenc        | **1.5T** |
 | cindytsai       | 500G  |
 | cjhsu           | 500G  |
 | clifflin        | 500G  |
 | edward          | 500G  |
+| ej1211          | 500G  |
 | fish            | 500G  |
+| grace_chen      | 500G  |
 | hfhsieh         | 500G  |
 | hhchiu          | **2.5T** |
 | hsinhao         | **10T** |
@@ -35,6 +40,7 @@
 | ihsong          | 500G  |
 | jared           | **2.5T** |
 | jason886997     | 500G  |
+| kaixiang        | 500G  |
 | koarakawaii     | **20T**  |
 | kunkelalexander | **1.5T** |
 | mike30805       | 500G  |
@@ -49,18 +55,21 @@
 | sclin           | 500G  |
 | shared          | 500G  |
 | shih001         | 500G  |
-| shuang          | **2.49T** |
+| shuang          | **2.5T** |
 | stark           | 500G  |
+| sylvestchou     | 500G  |
 | tester          | 500G  |
+| Tseng           | 500G  |
+| tsungchi        | 500G  |
+| vivi235711      | 500G  |
 | weinin          | 500G  |
 | xuanshan        | 500G  |
 | yglee           | 500G  |
 | yixuan          | 500G  |
 | ynlee           | 500G  |
+| yvng            | 500G  |
 | zhanguihan      | 500G  |
-| Tseng           | 500G  |
-| vivi235711      | 500G  |
-| **TOTAL**       | **60T** |
+| **TOTAL**       | **69.5T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
