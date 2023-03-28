@@ -86,9 +86,9 @@
 | koarakawaii | 1T    |
 | rc56321987  | 2T    |
 | shuang      | 3.2T  |
-| tseng       | 2T    |
+| tseng       | 100G    |
 | yixuan      | 2T    |
-| **TOTAL**   | **84.2T** |
+| **TOTAL**   | **82.3T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
