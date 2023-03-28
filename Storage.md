@@ -81,14 +81,14 @@
 | cliffln     | 14T   |
 | edward      | 2T    |
 | fish        | 20T   |
-| hsinhao     | 14T   |
+| hsinhao     | 13T   |
 | job_log     | 2T    |
 | koarakawaii | 1T    |
 | rc56321987  | 2T    |
 | shuang      | 3.2T  |
 | tseng       | 2T    |
 | yixuan      | 2T    |
-| **TOTAL**   | **85.2T** |
+| **TOTAL**   | **84.2T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
