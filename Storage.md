@@ -122,9 +122,9 @@
 | hsinhao     | 32T   |
 | koarakawaii | 4T    |
 | project     | 19T   |
-| tseng       | 30T   |
+| tseng       | 8T   |
 |work1.old-users| none|
-| **TOTAL**   | **88T** |
+| **TOTAL**   | **66T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
