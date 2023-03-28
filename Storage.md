@@ -78,7 +78,7 @@
 | albert      | 1T    |
 | bairong     | 2T    |
 | bonwood     | 18T   |
-| cliffln     | 15T   |
+| cliffln     | 14T   |
 | edward      | 2T    |
 | fish        | 20T   |
 | hsinhao     | 14T   |
@@ -88,7 +88,7 @@
 | shuang      | 3.2T  |
 | tseng       | 2T    |
 | yixuan      | 2T    |
-| **TOTAL**   | **86.2T** |
+| **TOTAL**   | **85.2T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
