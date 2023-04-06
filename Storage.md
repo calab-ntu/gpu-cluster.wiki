@@ -33,7 +33,7 @@
 | fish            | 500G  |
 | grace_chen      | 500G  |
 | hfhsieh         | 500G  |
-| hhchiu          | **2.5T** |
+| hhchiu          | **3.5T** |
 | hsinhao         | **8T** |
 | hyang           | 500G  |
 | hypu            | 500G  |
@@ -69,7 +69,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **67.5T** |
+| **TOTAL**       | **68.5T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
