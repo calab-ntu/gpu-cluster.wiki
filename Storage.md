@@ -61,6 +61,7 @@
 | tester          | 500G  |
 | Tseng           | 500G  |
 | tsungchi        | 500G  |
+| violence3150    | 500G  |
 | vivi235711      | 500G  |
 | weinin          | 500G  |
 | xuanshan        | 500G  |
@@ -69,7 +70,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **68.5T** |
+| **TOTAL**       | **69T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
