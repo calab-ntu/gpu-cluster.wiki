@@ -20,7 +20,7 @@
 | arthur          | 500G  |
 | arthurhsu       | **2.5T** |
 | bairong         | 500G  |
-| barrytzc        | **3.5T** |
+| barrytzc        | **2.5T** |
 | bche            | 500G  |
 | bonwood         | **1.5T** |
 | chenpoju        | 500G  |
@@ -70,7 +70,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **70T** |
+| **TOTAL**       | **69T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
@@ -118,6 +118,7 @@
 ### projcetZ (88T)
 | Folder Name | Quota |
 |:------------|------:|
+| barrytzc    | 2T|
 | clifflin    | 2T    |
 | fish        | 1T    |
 | hsinhao     | 32T   |
@@ -125,7 +126,7 @@
 | project     | 19T   |
 | tseng       | 8T   |
 |work1.old-users| none|
-| **TOTAL**   | **66T** |
+| **TOTAL**   | **68T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
