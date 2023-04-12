@@ -20,7 +20,7 @@
 | arthur          | 500G  |
 | arthurhsu       | **2.5T** |
 | bairong         | 500G  |
-| barrytzc        | **2.5T** |
+| barrytzc        | **3.5T** |
 | bche            | 500G  |
 | bonwood         | **1.5T** |
 | chenpoju        | 500G  |
@@ -70,7 +70,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **69T** |
+| **TOTAL**       | **70T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
