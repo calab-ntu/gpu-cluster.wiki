@@ -23,6 +23,7 @@
 | barrytzc        | **2.5T** |
 | bche            | 500G  |
 | bonwood         | **1.5T** |
+| bxliu           | 500G  |
 | chenpoju        | 500G  |
 | chunyenc        | **1.5T** |
 | cindytsai       | 500G  |
@@ -70,7 +71,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **69T** |
+| **TOTAL**       | **69.5T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
