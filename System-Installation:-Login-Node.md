@@ -348,18 +348,30 @@
       ```
 
    2. `FFTW`
-      ```bash
-      mkdir -p /software/fftw
-      cd /work1/shared/eureka/package/fftw/fftw-2.1.5-revised
-      # [Optional] Edit Fish_Install.sh
-      sh Fish_Install.sh >& log.eureka-intel
-      ```
-      After installation
-      ```bash
-      cd /software/fftw
-      ln -s /work1/shared/eureka/package/fftw src
-      ln -s 2.1.5-intel default
-      ```
+      * `fftw2`
+         ```bash
+         mkdir -p /software/fftw
+         cd /work1/shared/eureka/package/fftw/fftw-2.1.5-revised
+         # [Optional] Edit Fish_Install.sh
+         sh Fish_Install.sh >& log.eureka-intel
+         ```
+         After installation
+         ```bash
+         cd /software/fftw
+         ln -s /work1/shared/eureka/package/fftw src
+         ln -s 2.1.5-intel default
+         ```
+      * `fftw3`
+         ```
+         cd /work1/shared/eureka/package/fftw/fftw-3.3.10
+         # [Optional] Edit Fish_Install.sh
+         sh Fish_Install.sh >& log.eureka-intel
+         ```
+         After installation
+         ```
+         cd /software/fftw
+         ln -s 3.3.10-intel-2022.0.1-openmpi-4.1.1-ucx_mt default3
+         ```
 
    3. `HDF5`
       ```bash
