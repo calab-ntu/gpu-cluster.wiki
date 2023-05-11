@@ -119,8 +119,9 @@
 ### projcetZ (88T)
 | Folder Name | Quota |
 |:------------|------:|
-| barrytzc    | 2T|
+| barrytzc    | 2T    |
 | clifflin    | 2T    |
+| ej1211      | 1T    |
 | fish        | 1T    |
 | hsinhao     | 32T   |
 | koarakawaii | 4T    |
