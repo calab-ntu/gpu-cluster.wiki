@@ -124,12 +124,12 @@
 | ej1211      | 1T    |
 | fish        | 1T    |
 | hsinhao     | 32T   |
-| koarakawaii | 4T    |
+| koarakawaii | 12T   |
 | project     | 19T   |
 | tseng       | 8T    |
 | vivi235711  | 1T    |
 |work1.old-users| none|
-| **TOTAL**   | **69T** |
+| **TOTAL**   | **77T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
