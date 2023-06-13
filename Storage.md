@@ -119,7 +119,7 @@
 ### projcetZ (88T)
 | Folder Name | Quota |
 |:------------|------:|
-| barrytzc    | 2T    |
+| barrytzc    | 3T    |
 | clifflin    | 2T    |
 | ej1211      | 1T    |
 | fish        | 1T    |
@@ -129,7 +129,7 @@
 | tseng       | 8T    |
 | vivi235711  | 1T    |
 |work1.old-users| none|
-| **TOTAL**   | **77T** |
+| **TOTAL**   | **79T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
