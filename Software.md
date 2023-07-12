@@ -4,14 +4,14 @@ Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 
 |Software|Version|
 |:---------|:---------|
-|  cuda    | 10.1 <br> 10.0 <br> 10.2 <br> 11.3 &#x1F4CC; |
-|  fftw    | 2.1.5-intel-oneapi &#x1F4CC; <br> 2.1.5-gnu |
+|  cuda    | 10.1 <br> 10.0 <br> 10.2 <br> 11.3 &#x1F4CC; <br> 11.4 |
+|  fftw    | 2.1.5-intel-2022.0.1-oneapi &#x1F4CC; <br> 2.1.5-intel-2023.0.0-oneapi <br> 2.1.5-gnu <br> 3.3.10-intel-2022.0.1-onepai &#x1F4CC; <br> 3.3.10-gnu-9.3.0 |
 |  gcc     | 8.4.0  <br> 9.3.0 &#x1F4CC; |
 | gnuplot  | 5.2.8 &#x1F4CC; |
 |  gsl     | 2.6 &#x1F4CC; |
 |  hdf5    | 1.8.13 <br> 1.10.6 &#x1F4CC; |
-| intel    | oneAPI 2021 &#x1F4CC; |
-| openmpi  | 3.1.5-intel-oneapi &#x1F4CC; <br> 3.1.5-gnu <br> 4.0.3-gnu-mlnx |
+| intel    | oneAPI-2021 <br> oneAPI-2022 &#x1F4CC; <br> oneAPI-2023 |
+| openmpi  | 4.1.1-intel-2022.0.1-oneapi &#x1F4CC; <br> 4.1.1-intel-2023.0.0 <br> 4.1.1-gnu-9.3.0 |
 | valgrind | 3.15.0 &#x1F4CC; |
 
 
