@@ -4,7 +4,6 @@ This page contains some tips when using Eureka.
 * [Changing password](#changing-password)
 * [GNU screen](#gnu-screen)
 * [GPU hangs](#gpu-hangs)
-* [Debug for "No components were able to be opened in the pml framework" when running MPI](#debug-for-no-components-were-able-to-be-opened-in-the-pml-framework-when-running-mpi-with-ucx-library)
 
 
 ### Checking node status
