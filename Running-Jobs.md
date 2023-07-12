@@ -1,5 +1,5 @@
 This page covers the following topics:
-* [Common commands](#common-commands)
+* [Common Commands](#common-commands)
 * [Example Job Script](#example-job-script)
 * [Job Queues](#job-queues)
 
