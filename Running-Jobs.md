@@ -2,6 +2,7 @@ This page covers the following topics:
 * [Common Commands](#common-commands)
 * [Example Job Script](#example-job-script)
 * [Job Queues](#job-queues)
+* [Monitoring Jobs](#monitoring-jobs)
 
 
 ## Common Commands
