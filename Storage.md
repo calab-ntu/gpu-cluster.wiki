@@ -29,6 +29,7 @@
 | cindytsai       | 500G  |
 | cjhsu           | 500G  |
 | clifflin        | 500G  |
+| cychang         | 500G  |
 | edward          | 500G  |
 | ej1211          | 500G  |
 | fish            | 500G  |
@@ -71,7 +72,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **69.5T** |
+| **TOTAL**       | **70T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
