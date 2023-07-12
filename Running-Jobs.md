@@ -62,6 +62,9 @@ Use `#PBS -q queue_name` to specify a queue.
 | maintenanceq | Maintenance only |
 
 
+## Monitoring Jobs
+[[ node | Tips#Checking-node-status ]]
+
 <br>
 
 ## Links
