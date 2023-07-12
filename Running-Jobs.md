@@ -7,7 +7,7 @@ This page covers the following topics:
 ## Common Commands
 * Submit a job: `qsub YOUR_JOB_SCRIPT`, which will return a unique `JOB_ID` (e.g., `7235`).
   See [[ qsub documentation | http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/commands/qsub.htm ]] for details.
-* Query jobs: `qstat [-n]`, `showq`
+* Query jobs: `qstat [-n]`, `showq`, [[ node| Tips#Checking-node-status ]]
 * Delete a job: `qdel JOB_ID`
 * Remove a job dependency: `qalter -W depend=afterany JOB_ID`
 * Interactive queue: `qsub -X -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
