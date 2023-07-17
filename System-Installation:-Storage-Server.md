@@ -124,6 +124,12 @@
    1. `Control Panel` &#8594; `System` &#8594; `Regional Options` &#8594; `Time`
    2. Choose `Synchronize with an NTP server` and pick `pool.ntp.org` &#8594; `Update Now` &#8594; `Apply`
 
+6. Set up network link aggregation
+   1. `Control pannel` > `Network` > `Network Interface` > `Create` > `Create Bond`
+   2. Follow the steps of create with default settings, choose all (4) network interface to create bond.
+   3. Check and test: Write four 2G files to NAS from 4 individual nodes at the same time.
+      `for i in 01 02 03 04; do ssh eureka$i dd if=/dev/zero of=[target file name] bs=2G count=1 & done`
+
 ## Maintenance
 
 If both signal light `power` and `alert` constantly flash ...
