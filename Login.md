@@ -21,6 +21,8 @@ during your first login.**
    * Xming: https://sourceforge.net/projects/xming
    * WinSCP: https://winscp.net/eng/download.php
 
+## Monitoring node status
+* `node` : check node state. Check [[ usage | Tips#Checking-node-status ]] for further information.
 
 <br>
 
