@@ -21,7 +21,7 @@ This page contains some tips when using Eureka.
   * `-a`         : List the content with option `i`, `j`, and `t`.
   * `-q`         : List the "showq" content.
   * `-u <user>`  : Only display the specific user.
-  * `-l <label>` : Only display the specific user.
+  * `-l <label>` : Only display the specific node label (e.g., `stableq`).
 
 ### Making movies
 
