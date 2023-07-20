@@ -64,7 +64,7 @@ Use `#PBS -q queue_name` to specify a queue.
 
 
 ## Monitoring Jobs
-[[ node | Tips#Checking-node-status ]]
+* `node`: Monitor[[ node | Tips#Checking-node-status ]]
 
 <br>
 
