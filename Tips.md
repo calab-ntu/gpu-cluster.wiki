@@ -8,13 +8,20 @@ This page contains some tips when using Eureka.
 
 ### Checking node status
 * `node`   : List node names, properties, and status
-* `node f` : List all free nodes
-The followings can only work on `eureka00`.
-* `node i` : List the idle users.
-* `node j` : List the job ID and job user of each node.
-* `node t` : List the start time of each job.
-* `node a` : List the content with option i, j, and t.
-* `node q` : List the "showq" content.
+  * `-h`         : Display the help messages.
+  * `-v`         : Display the version.
+  * `-f`         : Only list the free nodes.
+  * `-d`         : Only list the down nodes.
+  * `-o`         : Only list the offline nodes.
+  * `-s <jobId>` : Only display the specific job id.
+  <br>The followings can only work on login node.
+  * `-i`         : List the idle users.
+  * `-j`         : List the job ID and job user of each node.
+  * `-t`         : List the start time of each job.
+  * `-a`         : List the content with option `i`, `j`, and `t`.
+  * `-q`         : List the "showq" content.
+  * `-u <user>`  : Only display the specific user.
+  * `-l <label>` : Only display the specific user.
 
 ### Making movies
 
