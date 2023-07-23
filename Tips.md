@@ -66,12 +66,12 @@ Common commands for managing screen sessions:
 * `screen -ls`: list the current running sessions
 
 Common commands within a screen session:
+* `Ctrl+a ?`: help
 * `Ctrl+a c`: create a new window
 * `Ctrl+a "`: list all windows
-* `Ctrl+d k`: kill the current window
-* `Ctrl+d`: detach the current screen session (which can be reattached later)
-* `Ctrl+d Ctrl+\`: terminate the current screen session (which cannot be reattached later)
-* `Ctrl+a ?`: help
+* `Ctrl+a k`: kill the current window
+* `Ctrl+a \`: terminate the current screen session (which cannot be reattached later)
+* `Ctrl+a`: detach the current screen session (which can be reattached later)
 
 See https://wiki.archlinux.org/index.php/GNU_Screen for more details.
 
