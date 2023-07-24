@@ -2,6 +2,9 @@
 * [System-wide Logs](#system-wide-logs)
 * [System Testing Results](#system-testing-results)
 
+### Spock logs
+* [Per-node Logs](#Spock-log)
+
 ***
 
 ## Per-node-Logs
