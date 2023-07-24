@@ -3,7 +3,8 @@
 * [System Testing Results](#system-testing-results)
 
 ### Spock logs
-* [[Per-node Logs | Spock log ]]
+* [[ System Logs | Spock log#system-logs ]]
+* [[ Per-node Logs | Spock log#per-node-logs ]]
 
 ***
 
