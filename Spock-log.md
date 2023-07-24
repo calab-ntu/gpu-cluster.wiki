@@ -1,31 +1,31 @@
 | Node Name | description |
 |:----------|:------------|
 | spock00   |             |
-| spock01   |             |
-| spock02   |             |
-| spock03   |             |
-| spock04   |             |
-| spock05   |             |
-| spock06   |             |
-| spock07   |             |
-| spock08   |             |
-| spock09   |             |
-| spock10   |             |
-| spock11   |             |
-| spock12   |             |
-| spock13   |             |
-| spock14   |             |
-| spock15   |             |
-| spock16   |             |
-| spock17   |             |
-| spock18   |             |
-| spock19   |             |
-| spock20   |             |
-| spock21   |             |
-| spock22   |             |
-| spock23   |             |
-| spock24   |             |
-| spock25   |             |
-| spock26   |             |
-| spock27   |             |
-| spock28   |             |
+| spock01   | [2023/7/24] RAMtest passed |
+| spock02   | [2023/7/24] RAMtest passed |
+| spock03   | [2023/7/24] RAMtest passed |
+| spock04   | [2023/7/24] RAMtest passed |
+| spock05   | [2023/7/24] RAMtest passed |
+| spock06   | [2023/7/24] RAMtest passed |
+| spock07   | [2023/7/24] RAMtest passed |
+| spock08   | [2023/7/24] RAMtest passed |
+| spock09   | [2023/7/24] RAMtest passed |
+| spock10   | [2023/7/24] RAMtest passed |
+| spock11   | [2023/7/24] RAMtest passed |
+| spock12   | [2023/7/24] RAMtest failed w/ 2 errors |
+| spock13   | [2023/7/24] RAMtest passed |
+| spock14   | [2023/7/24] RAMtest passed |
+| spock15   | [2023/7/24] RAMtest passed |
+| spock16   | [2023/7/24] RAMtest passed |
+| spock17   | [2023/7/24] RAMtest failed w/ 6 errors |
+| spock18   | [2023/7/24] RAMtest passed |
+| spock19   | [2023/7/24] RAMtest passed |
+| spock20   | [2023/7/24] RAMtest passed |
+| spock21   | [2023/7/24] RAMtest passed |
+| spock22   | [2023/7/24] RAMtest passed |
+| spock23   | [2023/7/24] RAMtest passed |
+| spock24   | [2023/7/24] RAMtest passed |
+| spock25   | [2023/7/24] RAMtest passed |
+| spock26   | [2023/7/24] RAMtest passed |
+| spock27   | [2023/7/24] RAMtest passed |
+| spock28   | [2023/7/24] RAMtest passed |
