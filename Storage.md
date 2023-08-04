@@ -120,6 +120,7 @@
 ### projcetZ (88T)
 | Folder Name | Quota |
 |:------------|------:|
+| arthurhsu   | 2T    |
 | barrytzc    | 3T    |
 | clifflin    | 2T    |
 | ej1211      | 1T    |
@@ -131,7 +132,6 @@
 | tseng       | 8T    |
 | vivi235711  | 1T    |
 |work1.old-users| none|
-| zhanguihan  | 2T    |
 | **TOTAL**   | **82T** |
 
 ## Allocation
