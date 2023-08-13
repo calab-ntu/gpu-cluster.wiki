@@ -75,6 +75,10 @@ Common commands within a screen session:
 
 See https://wiki.archlinux.org/index.php/GNU_Screen for more details.
 
+**Caution:** On `spock`, we recommend creating a file `~/.screenrc` and putting
+`shell -$SHELL` on the top of this file. It helps inherit all aliases by sourcing
+`/etc/profile.d/alias.sh`.
+
 
 ### GPU hangs
 Sometimes a GPU hangs (i.e., stop responding) after terminating a GPU job improperly.
