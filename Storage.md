@@ -74,6 +74,14 @@
 | zhanguihan      | 500G  |
 | **TOTAL**       | **70T** |
 
+### projectV (140T)
+| Folder Name | Quota |
+|:------------|------:|
+| fish        | 2T    |
+| hsinhao     | 1T    |
+| xuanshan    | 100G  |
+| **TOTAL**   | **3.1T** |
+
 ### projectW (88T)
 | Folder Name | Quota |
 |:------------|------:|
