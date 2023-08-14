@@ -424,7 +424,7 @@ Choose one of the following two approaches.
       3. `source /etc/profile`
       4. Check by `history`
 
-9. Python (Choose) <br>
+9. Python2 (Choose) <br>
    *. [For current system]
       `sh /work1/xuanshan/install-python-packages.sh`
    *. [Original steps] (Not usable due to pip version is too old to be update.)
@@ -457,7 +457,46 @@ Choose one of the following two approaches.
          # check HDF5
          python -c 'import h5py; print( "%s"%h5py.version.hdf5_version )' # 1.0.6
 
-10. Check
+10. Python3
+    1. `cd /work1/shared/eureka/package/python3/Python3.9.10`
+    2. `make clean`
+    3. `./configure --enable-optimizations --enable-shared`
+    4. `make altinstall`
+    5. `cp libpython3.9.so.1.0 /usr/lib64/`
+    6. Check `python3.9`
+    7. Make link python3 to python3.9:
+       `rm /usr/bin/python3`
+       `ln -s /usr/local/bin/python3.9 /usr/bin/python3`
+    8. Update pip `pip3 install -U pip`
+    9. Install necessary packages
+       ```
+       pip3 install --ignore-installed pyparsing
+       pip3 install --upgrade dnspython
+       pip3 install --upgrade pyudev
+       pip3 install --ignore-installed --upgrade python-ldap
+       pip3 install --upgrade ipython
+       pip3 install --upgrade numpy
+       pip3 install --upgrade cython
+       pip3 install --upgrade six
+       pip3 install --upgrade urllib3
+       pip3 install idna==2.10
+       pip3 install --upgrade certifi
+       pip3 install chardet==4.0.0
+       pip3 install --upgrade jupyter
+       export HDF5_DIR=/software/hdf5/default
+       pip3 install --no-binary=h5py h5py
+       pip3 install --upgrade scipy
+       pip3 install --upgrade astropy
+       pip3 install --upgrade matplotlib
+       pip3 install --upgrade gitpython
+       pip3 install --upgrade pandas
+       ```
+    8. Install yt [Choose one]
+        * [Option 1] `pip3 intsall -U yt`
+        * [Option 2]
+            1. `cd `
+
+11. Check
     1. NUMA
          ```bash
          lscpu | grep NUMA # It should show **2** NUMA nodes
