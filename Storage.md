@@ -79,8 +79,9 @@
 |:------------|------:|
 | fish        | 2T    |
 | hsinhao     | 1T    |
+| koarakawaii | 35T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **3.1T** |
+| **TOTAL**   | **38.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
