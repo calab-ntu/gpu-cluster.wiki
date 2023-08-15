@@ -501,6 +501,12 @@ Choose one of the following two approaches.
             2. `pip3 install -e .`
             3. Check: `python3 -c "import yt"`
         * Final check: `yt version`
+    9. Install remain packages
+       ```
+       pip3 install mpi4py
+       pip3 install dulwich
+       pip3 install girder-client
+       ```
 
 11. Check
     1. NUMA
