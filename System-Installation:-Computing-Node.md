@@ -492,9 +492,15 @@ Choose one of the following two approaches.
        pip3 install --upgrade pandas
        ```
     8. Install yt [Choose one]
-        * [Option 1] `pip3 intsall -U yt`
+       > If option 1 failed, remove yt package and try option 2
+        * [Option 1] 
+            1. Install: `pip3 intsall -U yt`
+            2. Check: `python3 -c "import yt"`
         * [Option 2]
-            1. `cd `
+            1. `cd /work1/shared/eureka/package/python3/yt`
+            2. `pip3 install -e .`
+            3. Check: `python3 -c "import yt"`
+        * Final check: `yt version`
 
 11. Check
     1. NUMA
