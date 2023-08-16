@@ -49,7 +49,7 @@ First, `ssh` to `tumaz` or `eater`:
    repquota -auvs
    ```
 
-##  btrfs (`ironman:/work1`, `ironman:/projectX` and `eater:/projectY`, `eater:/projectZ`)
+##  btrfs (`ironman:/work1`, `ironman:/projectX` and `eater:/projectY`, `eater:/projectZ`, `pacific:/projectV`)
 *  Create a directory for user on `eater:/projectZ`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
@@ -62,11 +62,12 @@ First, `ssh` to `tumaz` or `eater`:
 
 *  Set quota
    1. Make sure the total quota left is enough.(Check https://github.com/calab-ntu/eureka/wiki/Storage)
-   2. `sudo btrfs qgroup limit 5T /volume2/gpucluster4/NewID`
-   3. Update the page https://github.com/calab-ntu/eureka/wiki/Storage
+   2. `sudo btrfs qgroup limit [quota] /volume2/gpucluster4/NewID`
+   3. `sudo btrfs usrquota limit -u [userID_number] [quota] /volume[]/gpucluster[]/NewID`
+   4. Update the page https://github.com/calab-ntu/eureka/wiki/Storage
 
 *  Show quota
    ```bash
    sudo btrfs qgroup show -pcreF /volume2/gpucluster4/NewID/
-   sudo btrfs qgroup show .
+   sudo btrfs usrquota show /volume[]/gpucluster[]/NewID
    ```
