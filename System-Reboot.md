@@ -51,6 +51,7 @@
 2. Boot eater & ironman
 3. Boot Tumaz
 4. Boot login node
+   * Hold the `SET UP `(`PC-Link`) button on thermometer for 3 secont to enable the data transmition from thermometer to PC.
 5. Log in to the switch, enable the subnet manager. <br>
    In `eureka`
    ```bash
