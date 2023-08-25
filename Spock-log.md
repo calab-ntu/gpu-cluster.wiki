@@ -29,7 +29,7 @@
 | spock20   | [2023/07/24] RAMtest passed |
 | spock21   | [2023/07/24] RAMtest passed |
 | spock22   | [2023/07/24] RAMtest passed |
-| spock23   | [2023/07/24] RAMtest passed |
+| spock23   | [2023/07/24] RAMtest passed <br> [2023/08/25] Recorded GPU replay counts increase ~3 per gpu burn-in test. |
 | spock24   | [2023/07/24] RAMtest passed |
 | spock25   | [2023/07/24] RAMtest passed |
 | spock26   | [2023/07/24] RAMtest passed |
