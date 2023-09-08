@@ -86,6 +86,9 @@
     b. `sudo -i`<br/>
     c. `btrfs qgroup limit 500G /volume1/gpucluster1/NewID`<br/>
     d. `btrfs qgroup show -pcreF /volume1/gpucluster1/NewID/` (check)<br/>
+    e. `btrfs usrquota limit -u NewID_number 500G /volume1/gpucluster1/NewID` <br/>
+    f. `btrfs usrquota show /volume1/gpucluster1/NewID` (check)
+    g. Edit the quota settings in [[ storage | storage ]] wiki page.
 
 13. Copy name and email of new account to the end of `/projectW/job_log/emails`
 
