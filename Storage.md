@@ -21,6 +21,7 @@
 | arthurhsu       | **2.5T** |
 | bairong         | 500G  |
 | barrytzc        | **2.5T** |
+| baronyou        | 500G  |
 | bche            | 500G  |
 | bonwood         | **1.5T** |
 | bxliu           | 500G  |
@@ -72,7 +73,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **70T** |
+| **TOTAL**       | **70.5T** |
 
 ### projectV (140T)
 | Folder Name | Quota |
