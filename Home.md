@@ -1,6 +1,6 @@
 # Welcome to NTU calab clusters
-* [[ Eureka | Welcome to Eureka ]]
-* [[ Spock | Welcome to Spock ]]
+* [Eureka](#Welcome-to-Eureka)
+* [Spock](#Welcome-to-Spock)
 
 ## Welcome to Eureka
 
