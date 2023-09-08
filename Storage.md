@@ -78,11 +78,12 @@
 ### projectV (140T)
 | Folder Name | Quota |
 |:------------|------:|
+| arthurhsu   | 2T    |
 | fish        | 2T    |
 | hsinhao     | 1T    |
 | koarakawaii | 35T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **38.1T** |
+| **TOTAL**   | **40.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
