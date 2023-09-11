@@ -23,6 +23,7 @@ Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 ## Spock
 
 Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
+* Default package modules will be automatically loaded while login `Spock`.
 
 |Software|Version|
 |:---------|:---------|
