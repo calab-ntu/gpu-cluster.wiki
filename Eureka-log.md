@@ -1,3 +1,3 @@
-## system log
+## System Log
 
-## per-node log
+## Per-node Log
