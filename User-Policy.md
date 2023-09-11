@@ -1,5 +1,6 @@
 ## Login Node
 
+### Eureka
 * Maximum number of CPUs: 4
 * Maximum CPU memory: 32 GB
 * Maximum wall time: 1 min
@@ -7,6 +8,14 @@
 Users violating the above policies will receive a warning email and
 the corresponding jobs will be terminated without further notice.
 
+### Spock
+* Maximum number of CPUs: 4
+* Maximum CPU memory: 32 GB
+* Maximum wall time: 1 min
+
+Users exceed the CPU number policies will receive a warning email and
+the corresponding jobs will be terminated without further notice. <br>
+Jobs violating the runtime and memory usage policy will be killed automatically.
 
 ## Computing Node
 
