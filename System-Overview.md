@@ -12,10 +12,6 @@
 * [[ Storage | Storage ]]: ~350 TB
 * Interconnect: InfiniBand 100 Gb/s EDR
 
-## Best Practice
-
-See [[ User Policy | User Policy ]].
-
 
 ## Spock
 * One Login node + 28 Computing nodes
@@ -26,6 +22,13 @@ See [[ User Policy | User Policy ]].
 * Operating system: Ubuntu server 22.04 
 * [[ Storage | Storage ]]: ~350 TB
 * Interconnect: InfiniBand 200 Gb/s EDR
+
+
+## Best Practice
+
+See [[ User Policy | User Policy ]].
+
+
 <br>
 
 ## Links
