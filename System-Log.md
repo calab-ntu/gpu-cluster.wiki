@@ -1,7 +1,7 @@
 ### Eureka logs
 * [[ Per-node Logs | Eureka log#per-node-logs ]]
 * [[ System Logs | Eureka log#system-logs ]]
-* [System Testing Results](#system-testing-results)
+* [[ System Testing Results | Eureka log#system-testing-results ]]
 
 ### Spock logs
 * [[ System Logs | Spock log#system-logs ]]
@@ -17,10 +17,6 @@
 | ironman  | Synchronize with pool.ntp.org <br> [2020/12/08] Rebuild disk group in master. | * Failure count: 0 |
 | eater    | Synchronize with pool.ntp.org <br> [2020/09/08] Replace IB cable. <br> [2021/04/12] Switch extension port of two extension. <br> [2021/05/12] Replace IB cabel | * Failure count: 0 |
 | pacific  |      | * Failure count: 0 |
-
-## System Testing Results
-### [[ Burn-in Test | System-Log:-Burn-In-Test ]]
-### [[ RAM Test | System-Log:-RAM-Test ]]
 
 
 <br>
