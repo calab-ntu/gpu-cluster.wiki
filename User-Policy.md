@@ -1,21 +1,17 @@
 ## Login Node
 
-### Eureka
 * Maximum number of CPUs: 4
 * Maximum CPU memory: 32 GB
 * Maximum wall time: 1 min
 
-Users violating the above policies will receive a warning email and
-the corresponding jobs will be terminated without further notice.
-
-### Spock
-* Maximum number of CPUs: 4
-* Maximum CPU memory: 32 GB
-* Maximum wall time: 1 min
-
-Users exceed the CPU number policies will receive a warning email and
-the corresponding jobs will be terminated without further notice. <br>
-Jobs violating the runtime and memory usage policy will be killed automatically.
+#### Policy Violating Handling Method
+* `Eureka`: <br>
+  Users violating the above policies will receive a warning email and
+  the corresponding jobs will be terminated without further notice.
+* `Spock`: <br>
+  Users exceed the CPU number policies will receive a warning email and
+  the corresponding jobs will be terminated without further notice. <br>
+  Jobs violating the runtime and memory usage policy will be killed automatically.
 
 ## Computing Node
 
@@ -23,7 +19,7 @@ Jobs violating the runtime and memory usage policy will be killed automatically.
 * Do not `ssh` to computing nodes unless they have been assigned to you
 by the queuing system. Consider using the interactive queue
 (see [[Running Jobs|Running Jobs]]).
-* Always request the entire node (i.e., with `ppn=16` in your job script) even
+* Always request the entire node (i.e.,`eureka`: with `ppn=16`; `spock`: with `ppn=32` in your job script) even
 for non-parallel jobs to avoid potential job conflicts. 
 
 
