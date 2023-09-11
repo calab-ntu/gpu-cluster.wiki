@@ -1,9 +1,9 @@
-### Eureka logs
+## Eureka logs
 * [[ Per-node Logs | Eureka log#per-node-logs ]]
 * [[ System Logs | Eureka log#system-logs ]]
 * [[ System Testing Results | Eureka log#system-testing-results ]]
 
-### Spock logs
+## Spock logs
 * [[ System Logs | Spock log#system-logs ]]
 * [[ Per-node Logs | Spock log#per-node-logs ]]
 
