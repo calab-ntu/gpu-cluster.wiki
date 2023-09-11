@@ -1,4 +1,4 @@
-This page contains some tips when using Eureka. 
+This page contains some tips when using Eureka and Spock.
 * [Checking node status](#Checking-node-status)
 * [Making movies](#making-movies)
 * [Changing password](#changing-password)
