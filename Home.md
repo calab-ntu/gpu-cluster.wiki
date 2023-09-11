@@ -9,7 +9,7 @@
 
 ### User Guide
 
-* [[ System Overview | System Overview ]]
+* [[ System Overview | System Overview#eureka ]]
 * [[ Login | Login ]]
 * [[ Running Jobs | Running Jobs ]]
 * [[ Storage | Storage ]]
@@ -42,3 +42,11 @@
 
 ## Welcome to Spock
 
+* [[ System Overview | System Overview#spock ]]
+* [[ Login | Login ]]
+* [[ Running Jobs | Running Jobs ]]
+* [[ Storage | Storage ]]
+* [[ Software | Software ]]
+* [[ Tutorials | Tutorials ]]
+* [[ Tips | Tips ]]
+* [[ User Policy | User Policy ]]
