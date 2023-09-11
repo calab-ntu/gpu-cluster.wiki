@@ -18,7 +18,7 @@
 * Each computing node has
    * One AMD 32-cores CPU (Ryzen Threadripper Pro 5975wx) with 256 GB memory
    * One NVIDIA GPU (GeForce RTX 3080 Ti) with 12 GB memory
-   * See [[ System Specification | System Specification ]] for details
+   * See [[ System Specification | Spock Specification ]] for details
 * Operating system: Ubuntu server 22.04 
 * [[ Storage | Storage ]]: ~350 TB
 * Interconnect: InfiniBand 200 Gb/s EDR
