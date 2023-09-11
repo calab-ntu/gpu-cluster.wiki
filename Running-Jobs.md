@@ -11,7 +11,9 @@ This page covers the following topics:
 * Query jobs: `qstat [-n]`, `showq`, [[ node| Tips#Checking-node-status ]]
 * Delete a job: `qdel JOB_ID`
 * Remove a job dependency: `qalter -W depend=afterany JOB_ID`
-* Interactive queue: `qsub -X -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
+* Interactive queue:
+  * `Eureka`: `qsub -X -I -lnodes=1:ppn=16 -lwalltime=4:0:0`
+  * `Spock` : `qsub -X -I -lnodes=1:ppn=32 -lwalltime=4:0:0`
 * Query node status: `pbsnodes NODE_NAME`
 
 
@@ -64,7 +66,7 @@ Use `#PBS -q queue_name` to specify a queue.
 
 
 ## Monitoring Jobs
-* `node`: Monitor[[ node | Tips#Checking-node-status ]]
+* `node`: Monitor [[ node | Tips#Checking-node-status ]]
 
 <br>
 
