@@ -1,4 +1,9 @@
-## Software List
+# Software List
+* [Eureka](#Eureka)
+* [Spock](#Spock)
+
+
+## Eureka
 
 Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 
@@ -15,21 +20,22 @@ Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 | valgrind | 3.15.0 &#x1F4CC; |
 
 
-## Using Default and Non-Default Software
+## Spock
 
-Nothing needs to be done when using default software. To switch to non-default
-software, one will need to set the environment variables `PATH` and `LD_LIBRARY_PATH`
-in `~/.bashrc`. See below for an example of switching to `cuda 10.0`.
+Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 
-```bash
-# Edit ~/.bashrc to add the following lines
-CUDA_PATH=/software/cuda/10.0
-export PATH=$CUDA_PATH/bin:$PATH
-export LD_LIBRARY_PATH=$CUDA_PATH/lib64:$LD_LIBRARY_PATH
-```
+|Software|Version|
+|:---------|:---------|
+|  cuda    | 12.1 &#x1F4CC; |
+|  fftw    | 2.1.5-intel-2023.1.0-openmpi-4.1.5-ucx_mt <br> 2.1.5-gnu-11.4.0-openmpi-4.1.5-ucx_mt <br> 3.3.10-intel-2023.1.0-openmpi-4.1.5-ucx_mt &#x1F4CC; <br> 3.3.10-gnu-11.4.0-openmpi-4.1.5-ucx_mt <br> 3.3.10-hpcx-2.15-gcc-cuda12-mt-ompi |
+|  gcc     | 11.4.0 &#x1F4CC; |
+|  gsl     | 2.6-intel-2023.1.0 &#x1F4CC; <br> 2.6-gnu-11.4.0 |
+|  hdf5    | 1.10.6-intel-2023.1.0 &#x1F4CC; <br> 1.10.6-gnu-11.4.0 <br> 1.10.6-hpcx-2.15-gcc-cuda12-mt-ompi |
+| intel    | oneAPI-2023.1.0 &#x1F4CC; |
+| openmpi  | 4.1.5-ucx_mt-intel-2023.1.0 &#x1F4CC; <br> 4.1.1-ucx_mt-gnu-11.3.0 |
+| hpcx     | 2.15-gcc-cuda12-mt-ompi |
+| valgrind | 3.15.0 &#x1F4CC; |
 
-A more flexible approach using [Environment Modules ](http://modules.sourceforge.net/)
-will be implemented soon.
 
 ## Module Usage
 * Show available modules
@@ -61,7 +67,21 @@ will be implemented soon.
   ```
   module purge
   ```
+Ref. [Environment Modules ](http://modules.sourceforge.net/)
 
+
+## Using Default and Non-Default Software (Eureka only)
+
+Nothing needs to be done when using default software. To switch to non-default
+software, one will need to set the environment variables `PATH` and `LD_LIBRARY_PATH`
+in `~/.bashrc`. See below for an example of switching to `cuda 10.0`.
+
+```bash
+# Edit ~/.bashrc to add the following lines
+CUDA_PATH=/software/cuda/10.0
+export PATH=$CUDA_PATH/bin:$PATH
+export LD_LIBRARY_PATH=$CUDA_PATH/lib64:$LD_LIBRARY_PATH
+```
 
 <br>
 
