@@ -140,12 +140,12 @@
 | hhchiu      | 1T    |
 | hsinhao     | 32T   |
 | hyang       | 2T    |
-| koarakawaii | 12T   |
+| koarakawaii | 6T   |
 | project     | 19T   |
 | tseng       | 8T    |
 | vivi235711  | 1T    |
 |work1.old-users| none|
-| **TOTAL**   | **84T** |
+| **TOTAL**   | **78T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
