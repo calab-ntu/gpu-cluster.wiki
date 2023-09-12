@@ -1,3 +1,6 @@
+* [[ Eureka | Eureka Specification ]]
+* [[ Spock | Spock Specification ]]
+
 ## Node List
 
 *Definitions of all abbreviations (e.g., WC, PS) are given under this table*.
