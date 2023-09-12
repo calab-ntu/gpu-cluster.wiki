@@ -45,7 +45,7 @@
 | jared           | **2.5T** |
 | jason886997     | 500G  |
 | kaixiang        | 500G  |
-| koarakawaii     | **20T**  |
+| koarakawaii     | **13T**  |
 | kunkelalexander | **1.5T** |
 | mike30805       | 500G  |
 | mklin           | 500G  |
@@ -74,7 +74,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **70.5T** |
+| **TOTAL**       | **63.5T** |
 
 ### projectV (140T)
 | Folder Name | Quota |
