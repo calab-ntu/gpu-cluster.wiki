@@ -2,37 +2,37 @@
 
 *Definitions of all abbreviations (e.g., WC, PS) are given under this table*.
 
-|   Node  |Type|   GPU   |  CPU   |   MB   |    RAM     |  WC   |        HD       |   PSU   | PS |
-|:--------|:--:|:--------|:-------|:-------|:-----------|:------|:----------------|:--------|:---|
-| spock00 | L | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C1000G *x2* | 1200W-P | 01 |
-| spock01 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 01 |
-| spock02 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 02 |
-| spock03 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 02 |
-| spock04 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 02 |
-| spock05 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-P | 03 |
-| spock06 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 03 |
-| spock07 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 03 |
-| spock08 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 04 |
-| spock09 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 04 |
-| spock10 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 04 |
-| spock11 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-P | 05 |
-| spock12 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 06 |
-| spock13 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 06 |
-| spock14 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-P | 06 |
-| spock15 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-P | 07 |
-| spock16 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-P | 07 |
-| spock17 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-P | 07 |
-| spock18 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 08 |
-| spock19 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 08 |
-| spock20 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 08 |
-| spock21 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 09 |
-| spock22 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 09 |
-| spock23 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 10 |
-| spock24 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 10 |
-| spock25 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 10 |
-| spock26 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 11 |
-| spock27 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 11 |
-| spock28 | C | 3080Ti-M | 5975WX | WRX80E | G32G *x8*: | 360-N | SSD-C500G       | 1200W-C | 11 |
+|   Node  |Type|   GPU   |  CPU   |   MB   |  RAM  |  WC   |        HD       |   PSU   |
+|:--------|:--:|:--------|:-------|:-------|:------|:------|:----------------|:--------|
+| spock00 | L | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C1000G *x2* | 1200W-P |
+| spock01 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock02 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock03 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock04 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock05 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-P |
+| spock06 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock07 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock08 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock09 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock10 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock11 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-P |
+| spock12 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock13 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock14 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-P |
+| spock15 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-P |
+| spock16 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-P |
+| spock17 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-P |
+| spock18 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock19 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock20 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock21 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock22 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock23 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock24 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock25 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock26 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock27 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
+| spock28 | C | 3080Ti-M | 5975WX | WRX80E | G256G | 360-N | SSD-C500G       | 1200W-C |
 
 ## Abbreviations
 
@@ -50,8 +50,7 @@
 * **WRX80E**: ASUS Pro WS WRX80E-SAGE SE WIFI
 
 ### RAM
-* **F16G**: HyperX Fury DDR4 3000 16GB
-* **P16G**: HyperX Predator DDR4 3000 16GB
+* **G256G**: G.SKILL DDR4 F4-3200C16Q2-256GVK 32GB * 8
 
 ### WC (Water Cooler)
 * **360-N**: NZXT x72
@@ -62,22 +61,4 @@
 
 ### PSU (Power Supply Unit)
 * **1200W-C**: corsair HX1200
-* **1200W-P**: PH-P1200PS
-
-
-### PS (Power Strip)
-* **00**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **01**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **02**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **03**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
-* **04**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **05**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **06**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **07**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
-* **08**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **09**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **10**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **11**: SUNBOX SPME3008P-L6 (replaced L630 plug to L520. Maximum current 20A)
-* **12**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **13**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
-* **14**: SUNBOX SPME-2012-08L5D (Maximum current 20A)
+* **1200W-P**: Phanteks PH-P1200PS
