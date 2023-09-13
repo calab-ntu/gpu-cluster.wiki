@@ -5,12 +5,12 @@
 
 *Definitions of all abbreviations (e.g., WC, PS) are given under this table*.
 
-| Node | Type | GPU | CPU | MB | RAM | WC | HD | PSU | PS |
-|:---|:---:|:---|:---|:---|:---|:---|:---|:---|:---|
-| tumaz    | N | E-2124 |    |                |       |           |         | 14      |
-| ironman  | S | C2538  |    |  2G            |       | HDD-S4T * 12 <br> HDD-S8T * 12   |         | 05 *x2* |
-| eater    | S | D-1527 |    | 16G            |       | HDD-T8T * 12 <br> HDD-T10T * 12  |         | 05 *x2* |
-| pacific  | S | ||||
+| Node | Type | CPU | RAM | HD |
+|:-----|:----:|:----|:----|:---|
+| tumaz   | N | E-2124 | 32G |           |
+| ironman | S | C2538  |  2G | HDD-S4T * 12 <br> HDD-S8T * 12   |
+| eater   | S | D-1527 | 16G | HDD-T8T * 12 <br> HDD-T10T * 12 <br> HDD-T10T*12  |
+| pacific | S |        |     |           |
 
 ## Abbreviations
 
