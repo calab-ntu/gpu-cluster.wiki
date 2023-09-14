@@ -83,8 +83,10 @@
 | fish        | 2T    |
 | hsinhao     | 1T    |
 | koarakawaii | 35T   |
+| pfwu        | 1T    |
+| vivi235711  | 1T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **40.1T** |
+| **TOTAL**   | **42.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
