@@ -80,13 +80,14 @@
 | Folder Name | Quota |
 |:------------|------:|
 | arthurhsu   | 2T    |
+| chunyenc    | 1T    |
 | fish        | 2T    |
 | hsinhao     | 1T    |
 | koarakawaii | 35T   |
 | pfwu        | 1T    |
 | vivi235711  | 1T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **42.1T** |
+| **TOTAL**   | **43.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
