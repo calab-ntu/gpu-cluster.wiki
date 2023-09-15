@@ -8,8 +8,11 @@ with the following information:
 * Affiliation
 
 **Caution 1: we will generate a random password for you. Please modify it IMMEDIATELY.** <br>
-**Caution 2: run `sh /work1/shared/eureka/helper_script/ssh_first_time.sh`
-during your first login.**
+**Caution 2: excute following script during your first login.** <br>
+* `Eureka`: `sh /work1/shared/eureka/helper_script/ssh_first_time.sh`
+* `Spock` : `sh /work1/shared/spock/helper_script/ssh_first_time.sh`
+
+
 
 
 ## Login
