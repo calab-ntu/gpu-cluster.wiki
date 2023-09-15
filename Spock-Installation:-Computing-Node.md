@@ -529,3 +529,157 @@
     exit
     exit
     ```
+
+### 5. install compilers **[Login node only]**
+1. Intel compiler
+    1. `su`
+    2. `cd /opt`
+    3. `ln -s /software/intel`
+
+### 6. install packages
+1. python2
+    ```
+    source /etc/profile.d/openmpi.sh; source /etc/profile.d/intel.sh; source /etc/profile.d/hdf5.sh
+    apt -y install python2 python2-dev
+    apt -y install python-tk
+    cd /work1/shared/spock/package/python2
+    python2 get-pip.py
+    sh install-python-packages.sh
+    ```
+
+2. python3
+    ```
+    apt -y install python3 python3-dev
+    apt -y install python3-tk
+    apt -y install python3-pip
+    cd /work1/shared/spock/package/python3
+    sh install-python-packages.sh
+    ```
+    Add `/usr/local/bin` to `PATH` by adding a line at the end of `/etc/profile`
+    ```
+    export PATH=/usr/local/bin:$PATH
+    ```
+
+3. Module
+    ```
+    cd /work1/shared/spock/package/module/modules-5.1.1
+    make clean
+    ./configure
+    make
+    make install
+    ```
+    After installation
+    ```
+    cp init/profile.sh /etc/profile.d/10-modules.sh
+    cp init/profile.csh /etc/profile.d/modules.csh
+    source init/bash
+    ```
+    Add `/software/intel/oneapi/modulefiles` to default module directories by adding the line to the file `/usr/local/Modules/etc/initrc`
+    ```
+    module use /software/intel/oneapi/modulefiles
+    ```
+    Set up preload module 
+    ```
+    ln -s /software/modulefiles/default_modules.sh /etc/profile.d/default_modules.sh
+    ```
+
+### 7. Miscellaneous setup
+1. IPMI tool
+    1. Install IPMI driver and tool : `apt -y install openipmi ipmitool`
+    2. Check : `ipmitool sensor get "CPU Temp."`
+
+2. ffmpeg
+    `apt -y install ffmpeg`
+
+3. gnuplot
+    `apt -y install gnuplot-x11`
+
+4. screen
+    `apt -y install screen`
+
+5. pdsh
+    `apt -y install pdsh`
+
+6. locate
+    `apt -y install plocate`
+
+7. ClamAV
+    ```
+    apt -y install clamav clamav-daemon
+    systemctl stop clamav-freshclam
+    freshclam
+    systemctl start clamav-freshclam
+    systemctl enable clamav-freshclam
+    ```
+
+9. X11 server
+    ```
+    apt -y install xorg openbox
+    ```
+
+10. CPU usage monitor
+    ```
+    apt -y install sysstat
+    ```
+
+11. Image display `feh`
+    ```
+    apt -y install feh
+    ```
+
+12. Disable auto update.
+    1. Edit the `apt` config file at `/etc/apt/apt.conf.d/20auto-upgrades` as follow.
+        ```
+        APT::Periodic::Update-Package-Lists "0";
+        APT::Periodic::Unattended-Upgrade "0";
+        ```
+    2. Apply config
+        ```
+        apt-config dump APT::Periodic::Update-Package-Lists
+        apt-config dump APT::Periodic::Unattended-Upgrade
+        ```
+
+### 8. Check
+
+1. CPU burn-in test
+    1. Install  CPU test program
+        ```
+        apt -y install stress-ng
+        ```
+    2. Run CPU test
+        ```
+        stress-ng --cpu 0 --timeout 30m &
+        ```
+    3. Detect CPU temperature every minute during test
+        ```
+        for i in {1..40}; do ipmitool sensor | grep "CPU Temp."; sleep 1m; done
+        ```
+        AMD Threadripper allows temperature up to 95 degree.
+        And the `non-critical upper limit` is 85 degree.
+        for `spock02` the highest temperature is 82 degree.
+
+2. GPU burn-in test
+    ```
+    cd /work1/shared/spock/tests/gpu_burn-in/gpu-burn
+    ./gpu_burn 1800 # run for 30 minutes
+    ```
+    during the test, watch the gpu temperature shown on screen.
+    For RTX3080Ti, hightest temperature is 93 degree celsius.
+    And the `non-critical upper limit` is 90 degree.
+    For `spock02`, the highest temperature is 81 degree.
+
+3. MPI suit test [Run as regular user]
+    1. Download @spock00
+        `git clone https://github.com/open-mpi/mpi-test-suite.git`
+    2. Compile @spock00
+        `cd mpi-test-suite`
+        `./autogen.sh`
+        `./configure CC=mpicc`
+        `make`
+    3. Run tests
+        `cp /work1/shared/tests/mpi_test_suite/run_test.sh ./`
+        `qsub -I -lnodes=spockXX:ppn=32`
+        `cd {directory of mpi_test_suite}`
+        `sh run_test.sh >& spockXX.log`
+    4. Check test result
+        `tail spockXX.log` # Number of failed tests: 0
