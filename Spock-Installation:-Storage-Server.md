@@ -5,13 +5,13 @@
     WIP
 
 ## 2. Network settings
-1. Static ip
+1. Static ip <br>
     WIP
-2. Firewall settings
+2. Firewall settings <br>
     WIP
-3. NFS server
+3. NFS server <br>
     WIP
-4. SSH enable
+4. SSH enable <br>
     WIP
 
 ## 3. Storage pool and shared directories
