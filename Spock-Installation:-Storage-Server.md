@@ -6,9 +6,22 @@
 
 ## 2. Network settings
 1. Static ip <br>
-    WIP
+    1. `Control Panel` > `Network` > `Network Interface` > `Create` > `Create Bond` <br>
+    2. Choose Interfaces
+    3. Configuration: <br>
+        `Link Aggregation Mode`: `Adaptive Load Balancing` <br>
+        `IPv4`: `Use Manual Configuration` <br>
+        ```
+        IP Address: [Available IP in LAN]
+        Subnet Mask: 255.255.0.0
+        Gateway: 192.168.0.1
+        DNS Server: 192.168.0.1
+        ```
+
 2. Firewall settings <br>
-    WIP
+   `Control Panel` > `Security`
+    * `Security`:
+    * `Firewall`:
 3. NFS server <br>
     WIP
 4. SSH enable <br>
