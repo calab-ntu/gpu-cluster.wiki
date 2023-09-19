@@ -19,9 +19,22 @@
         ```
 
 2. Firewall settings <br>
-   `Control Panel` > `Security`
-    * `Security`:
-    * `Firewall`:
+    `Control Panel` > `Security`
+    * `Firewall`
+        - [x] Enable firewall
+        - [x] Enable firewall notifications 
+        <br>
+        Edit firewall profile: <br>
+        1. Allow LAN IP to access. <br>
+        2. Allow IP in campus to access. <br>
+        3. Deny all other IPs. <br>
+    * `Protection` <br>
+      * Auto Block <br>
+        - [x] Enable auto block <br>
+
+      * Denial-of-Service (DoS) Protection <br>
+        Choose the `Network Interface`
+        - [x] Enable DoS protection
 3. NFS server <br>
     WIP
 4. SSH enable <br>
