@@ -2,8 +2,8 @@
 * [[Computing Node | Eureka-Installation:-Computing-Node ]]
 * [[Login Node | Eureka-Installation:-Login-Node ]]
 * [[InfiniBand | Eureka-Installation:-InfiniBand ]]
-* [[NIS Server | System-Installation:-NIS-Server ]]
-* [[Storage Server | System-Installation:-Storage-Server ]]
+* [[NIS Server | Eureka-Installation:-NIS-Server ]]
+* [[Storage Server | Eureka-Installation:-Storage-Server ]]
 
 ## Spock
 * [[Computing Node | Spock-Installation:-Computing-Node ]]
