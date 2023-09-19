@@ -1,7 +1,7 @@
 ## Installation Procedure
 
-1. Follow everything in [[System Installation: Computing Node|System Installation: Computing Node]] with following changes.
-   1. Install CentOS 7
+1. Follow everything in [[Eureka Installation: Computing Node|Eureka Installation: Computing Node]] with following changes.
+   1. Install CentOS 
       1. Installation summary: <br>
          - [x] Additional Development
          - [x] Compatibility Libraries
