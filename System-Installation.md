@@ -1,7 +1,7 @@
 ## Eureka
-* [[Computing Node | System-Installation:-Computing-Node ]]
-* [[Login Node | System-Installation:-Login-Node ]]
-* [[InfiniBand | System-Installation:-InfiniBand ]]
+* [[Computing Node | Eureka-Installation:-Computing-Node ]]
+* [[Login Node | Eureka-Installation:-Login-Node ]]
+* [[InfiniBand | Eureka-Installation:-InfiniBand ]]
 * [[NIS Server | System-Installation:-NIS-Server ]]
 * [[Storage Server | System-Installation:-Storage-Server ]]
 
