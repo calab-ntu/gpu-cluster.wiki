@@ -47,7 +47,7 @@
 
 ### 3. Install ubuntu server 22.04
 
-0. Download ubuntu 22.04 from https://www.ubuntu-tw.org/modules/tinyd0/
+0. Download ubuntu 22.04 from https://www.ubuntu-tw.org/modules/tinyd0/ <br>
     Make bootable USB disk with rufus.
 
 1. Set up boot disk in BIOS
