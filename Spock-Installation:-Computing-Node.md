@@ -352,6 +352,10 @@
             ```
             @reboot /usr/bin/sh /root/disable_memory_overcommit.sh 1> /tmp/disable_memory_overcommit.log 2>&1
             ```
+    5. Setup prologue and epilogue to `/var/spool/TORUE/mom_priv/`
+        ```
+        cp /work1/shared/spock/package/torque/mom_priv/* /var/spool/TORQUE/mom_priv/
+        ```
 
 11. InfiniBand
     > ref. https://docs.nvidia.com/networking/display/MLNXOSv3105002/Getting+Started#heading-RerunningtheWizard
@@ -520,6 +524,8 @@
 
 13. ssh without password for the root
     ```
+    echo "#Allow only following users access this node by ssh" >> /etc/ssh/sshd_config
+    echo "AllowUsers root" >> /etc/ssh/sshd_config
     cd /work1/shared/spock/ssh_root/
     cp authorized_keys id_rsa* /root/.ssh/
 
