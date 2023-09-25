@@ -82,12 +82,13 @@
 | arthurhsu   | 2T    |
 | chunyenc    | 1T    |
 | fish        | 2T    |
+| hfhsieh     | 6T    |
 | hsinhao     | 1T    |
 | koarakawaii | 35T   |
 | pfwu        | 1T    |
 | vivi235711  | 1T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **43.1T** |
+| **TOTAL**   | **49.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
