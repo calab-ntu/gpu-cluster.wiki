@@ -52,8 +52,17 @@
 4. SSH enable : `Control Panel` > `Terminal & SNMP` > `Terminal` <br>
     - [x] Enable SSH service <br>
     `Prot`: 22 <br>
-    
-   
 
-## 3. Storage pool and shared directories
-WIP
+## 3. Storage pool and shared folder
+1. Create New storage pool and volume
+    1. `Storage Manager` > `Storage` > `Create` > `Create Storage Pool` > Choose Disks.....WIP
+    2. `Storage Manager` > `Storage` > `Create` > `Create Volume` > WIP
+2. Create new shared folder
+    1. `Control Panel` > `Shared Folder` > `Create` > `Create Shared Folder`
+    2. Edit properties:
+        1. General
+            * `Name`: gpucluster*
+            * `Location`: choose the volume you want.
+            - [ ] Restrict access to adminstrators only
+        2. Advanced
+            - [x] Enable data checksum for advanced data integrity
