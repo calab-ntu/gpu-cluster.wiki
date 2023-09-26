@@ -36,9 +36,24 @@
         Choose the `Network Interface`
         - [x] Enable DoS protection
 3. NFS server <br>
-    WIP
-4. SSH enable <br>
-    WIP
+    1. Enable NFS: `Control Panel` > `File Services` > `NFS` > `Enable NFS service`
+    2. Choose `Maximun NFS Protocol`: `NFS4.1`
+    3. `Addvanced Settings`: <br>
+        - [x] Apply default UNIX permissions <br>
+        `NFSv4/4.1 domain`: gpucluster.calab
+    4. Enable NFS Permissins on Shared Folder:
+        1. Choose shared folder > `edit` > `NFS Permissions` > `Create`
+        2. Edit NFS rule: <br>
+            `Hostname or IP`: 192.168.0.0/24 <br>
+            `Privilege`: Read/Write <br>
+            `Sqash`: No mapping <br>
+            `Security`: sys <br>
+            - [x] Enable asynchronous
+4. SSH enable : `Control Panel` > `Terminal & SNMP` > `Terminal` <br>
+    - [x] Enable SSH service <br>
+    `Prot`: 22 <br>
+    
+   
 
 ## 3. Storage pool and shared directories
 WIP
