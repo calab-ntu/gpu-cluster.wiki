@@ -63,11 +63,11 @@ First, `ssh` to `tumaz` or `eater`:
 *  Set quota
    1. Make sure the total quota left is enough.(Check https://github.com/calab-ntu/eureka/wiki/Storage)
    2. `sudo btrfs qgroup limit [quota] /volume2/gpucluster4/NewID`
-   3. `sudo btrfs usrquota limit -u [userID_number] [quota] /volume[]/gpucluster[]/NewID`
+   3. `sudo btrfs usrquota limit -u [userID_number] [quota] /volume2/gpucluster4/NewID`
    4. Update the page https://github.com/calab-ntu/eureka/wiki/Storage
 
 *  Show quota
    ```bash
    sudo btrfs qgroup show -pcreF /volume2/gpucluster4/NewID/
-   sudo btrfs usrquota show /volume[]/gpucluster[]/NewID
+   sudo btrfs usrquota show /volume2/gpucluster4/NewID
    ```
