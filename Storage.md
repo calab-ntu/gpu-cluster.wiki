@@ -44,6 +44,7 @@
 | ihsong          | 500G  |
 | jared           | **2.5T** |
 | jason886997     | 500G  |
+| jchan           | **1.5G** |
 | kaixiang        | 500G  |
 | koarakawaii     | **13T**  |
 | kunkelalexander | **1.5T** |
@@ -74,7 +75,7 @@
 | ynlee           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.5T** |
+| **TOTAL**       | **65T** |
 
 ### projectV (140T)
 | Folder Name | Quota |
