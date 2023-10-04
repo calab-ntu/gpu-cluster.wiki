@@ -148,9 +148,9 @@
 | koarakawaii | 6T   |
 | project     | 19T   |
 | tseng       | 8T    |
-| vivi235711  | 1T    |
+| vivi235711  | 3T    |
 |work1.old-users| none|
-| **TOTAL**   | **78T** |
+| **TOTAL**   | **81T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
