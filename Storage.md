@@ -105,7 +105,7 @@
 | job_log     | 2T    |
 | koarakawaii | 1T    |
 | rc56321987  | 2T    |
-| shuang      | 3.2T  |
+| shuang      | 4T    |
 | tseng       | 100G    |
 | yixuan      | 2T    |
 | **TOTAL**   | **82.3T** |
