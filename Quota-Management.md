@@ -49,7 +49,7 @@ First, `ssh` to `tumaz` or `eater`:
    repquota -auvs
    ```
 
-##  btrfs (`ironman:/work1`, `ironman:/projectX` and `eater:/projectY`, `eater:/projectZ`, `pacific:/projectV`)
+##  btrfs (`ironman:/work1`, `ironman:/projectX`, `eater:/projectY`, `eater:/projectZ`, `eater:/projectW`, `pacific:/projectV`)
 *  Create a directory for user on `eater:/projectZ`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
