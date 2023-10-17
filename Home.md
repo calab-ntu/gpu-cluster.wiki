@@ -33,7 +33,12 @@
 * [[ Queuing System | Queuing-System ]]
 * [[ Known Issues | Known-Issues ]]
 
+
+
 ## Welcome to Spock
+
+
+### User Guide
 
 * [[ System Overview | System Overview#spock ]]
 * [[ Login | Login ]]
@@ -43,6 +48,21 @@
 * [[ Tutorials | Tutorials ]]
 * [[ Tips | Tips ]]
 * [[ User Policy | User Policy ]]
+
+
+### Administration Guide
+
+* [[ System Specification | System-Specification ]]
+* [[ System Log | System-Log ]]
+* [[ System Reboot | System-Reboot ]]
+* [[ System Installation | System-Installation#spock ]]
+* [[ System Testing | System-Testing ]]
+* [[ System Maintenance | System-Maintenance ]]
+* [[ System Monitoring | System-Monitoring ]]
+* [[ Account Management | Account-Management ]]
+* [[ Quota Management | Quota-Management ]]
+* [[ Queuing System | Queuing-System ]]
+* [[ Known Issues | Known-Issues ]]
 
 ### Need Helps?
 
