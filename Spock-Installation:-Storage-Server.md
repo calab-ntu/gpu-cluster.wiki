@@ -41,14 +41,6 @@
     3. `Addvanced Settings`: <br>
         - [x] Apply default UNIX permissions <br>
         `NFSv4/4.1 domain`: gpucluster.calab
-    4. Enable NFS Permissins on Shared Folder:
-        1. Choose shared folder > `edit` > `NFS Permissions` > `Create`
-        2. Edit NFS rule: <br>
-            `Hostname or IP`: 192.168.0.0/24 <br>
-            `Privilege`: Read/Write <br>
-            `Sqash`: No mapping <br>
-            `Security`: sys <br>
-            - [x] Enable asynchronous
 4. SSH enable : `Control Panel` > `Terminal & SNMP` > `Terminal` <br>
     - [x] Enable SSH service <br>
     `Prot`: 22 <br>
@@ -66,3 +58,11 @@
             - [ ] Restrict access to adminstrators only
         2. Advanced
             - [x] Enable data checksum for advanced data integrity
+    3. Enable NFS Permissins on Shared Folder:
+        1. Choose shared folder > `edit` > `NFS Permissions` > `Create`
+        2. Edit NFS rule: <br>
+            `Hostname or IP`: 192.168.0.0/24 <br>
+            `Privilege`: Read/Write <br>
+            `Sqash`: No mapping <br>
+            `Security`: sys <br>
+            - [x] Enable asynchronous
