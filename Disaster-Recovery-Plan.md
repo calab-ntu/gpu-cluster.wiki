@@ -5,7 +5,8 @@
   1. Change the disk with backup disk
 
 ## Computing Node Failed
-* Reboot the failed node.
+* Node no response.
+  * Reboot the failed node.
 
 ## Storage Server Failed
 * Disk failure
@@ -14,7 +15,8 @@
   2. Login to DSM and repair the RAID.
      1. `Storage Manager` > `Storage Management` > `Storage Pool`
      2. Choose the storage pool which degraded and select `Repair`.
-* System failure
+* Directory not accessable
+  * Reboot the NAS.
 
 ## NIS Server Failed
 WIP
