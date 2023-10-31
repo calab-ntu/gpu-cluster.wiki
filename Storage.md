@@ -85,7 +85,7 @@
 | fish        | 2T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 3T    |
-| koarakawaii | 35T   |
+| koarakawaii | 55T   |
 | pfwu        | 1T    |
 | vivi235711  | 2T    |
 | xuanshan    | 100G  |
