@@ -139,6 +139,7 @@
 |:------------|------:|
 | arthurhsu   | 2T    |
 | barrytzc    | 3T    |
+| bxliu       | 1T    |
 | clifflin    | 2T    |
 | ej1211      | 1T    |
 | fish        | 1T    |
@@ -150,7 +151,7 @@
 | tseng       | 8T    |
 | vivi235711  | 3T    |
 |work1.old-users| none|
-| **TOTAL**   | **81T** |
+| **TOTAL**   | **82T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
