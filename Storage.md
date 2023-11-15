@@ -86,11 +86,11 @@
 | jason88697  | 2T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 3T    |
-| koarakawaii | 55T   |
+| koarakawaii | 65T   |
 | pfwu        | 1T    |
 | vivi235711  | 2T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **54.1T** |
+| **TOTAL**   | **83.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
