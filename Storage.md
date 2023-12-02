@@ -44,7 +44,7 @@
 | ihsong          | 500G  |
 | jared           | **2.5T** |
 | jason886997     | 500G  |
-| jchan           | **1.5G** |
+| jchan           | **1.5T** |
 | kaixiang        | 500G  |
 | koarakawaii     | **13T**  |
 | kunkelalexander | **1.5T** |
@@ -84,13 +84,14 @@
 | chunyenc    | 1T    |
 | fish        | 2T    |
 | jason88697  | 2T    |
+| jchan       | 3T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 3T    |
 | koarakawaii | 65T   |
 | pfwu        | 1T    |
 | vivi235711  | 2T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **83.1T** |
+| **TOTAL**   | **87.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
