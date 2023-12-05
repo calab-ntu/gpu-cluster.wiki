@@ -56,6 +56,7 @@
             * `Name`: gpucluster*
             * `Location`: choose the volume you want.
             - [ ] Restrict access to adminstrators only
+        2. `Enable additional security measure`: `Skip` > `Next`
         2. Advanced
             - [x] Enable data checksum for advanced data integrity
     3. Enable NFS Permissins on Shared Folder:
