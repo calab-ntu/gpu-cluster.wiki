@@ -48,7 +48,7 @@
 ## 3. Storage pool and shared folder
 1. Create New storage pool and volume
     1. `Storage Manager` > `Storage` > `Create` > `Create Storage Pool` > Choose `RAID6`, name the Pool > `Next` > Choose Disks > `Next` > `Done`
-    2. `Storage Manager` > `Storage` > `Create` > `Create Volume` > 
+    2. `Storage Manager` > `Storage` > `Create` > `Create Volume` > `Select Storage Pool` > `Modify allocated size`: `Max` > `Next` > `Select file system` : `btrfs` > `Next` > Skip the encryption settings: `Next` > `Apply`
 2. Create new shared folder
     1. `Control Panel` > `Shared Folder` > `Create` > `Create Shared Folder`
     2. Edit properties:
