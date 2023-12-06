@@ -1,18 +1,23 @@
 ## Temperature
-### Eureka
-* CPU : `sensors`
+
+### CPU
+* `Eureka` : `sensors`
   > For CPU Threadripper 2000
   > Driver k10temp report 27 degree higher than actual temperature
   > Ref. https://www.phoronix.com/news/Linux-4.18.6-k10temp-Correct
-* GPU : `nvidia-smi -q | grep 'GPU Current Temp'`
-### SPOCK
-* CPU : `ipmitool sensor get 'CPU Temp.'`
-  > This command only can be run in root privilege
-* GPU : `nvidia-smi -a | grep 'GPU Current Temp'`
+* `SPOCK` : `ipmitool sensor get 'CPU Temp.'`
+  > This command needs root privilege
+
+### GPU
+`nvidia-smi -a | grep 'GPU Current Temp'`
+
+### IB adaptor
+`mget_temp -d /dev/mst/*`
+> This command needs root privilege
 
 ## Network Usage
 * Command: `iftop`
-  > This command only can be run in root privilege
+  > This command needs root privilege
 
 ## Node Status
 * Node occupation status: `node`
