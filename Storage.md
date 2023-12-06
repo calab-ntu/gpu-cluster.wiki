@@ -1,15 +1,16 @@
 ## List
 
-| Directory | Volume | Quota |
-|:----------|:-------|:------|
-| `tumaz:/home` | 208 GB | 1 GB |
-| `ironman:/work1` | 70 TB | 500 GB |
-| `ironman:/project` | 25 TB | This directory is full |
-| `ironman:/projectX` | 70 TB | This directory is full |
-| `eater:/projectY` | 70 TB | Flexible |
-| `eater:/projectZ` | 88 TB | Flexible |
-| `eater:/projectW` | 88 TB | Flexible |
-| `pacific:/projectV` | 140T | Flexible |
+| Directory          | Volume | Quota |
+|:-------------------|:-------|:------|
+| `tumaz:/home`      | 208 GB | 1 GB |
+| `ironman:/work1`   | 70  TB | 500 GB |
+| `ironman:/project` | 25  TB | This directory is full |
+| `ironman:/projectX`| 70  TB | This directory is full |
+| `eater:/projectY`  | 70  TB | Flexible |
+| `eater:/projectZ`  | 88  TB | Flexible |
+| `eater:/projectW`  | 88  TB | Flexible |
+| `pacific:/projectV`| 140 TB | Flexible |
+| `pacific:/projectU`| 158 TB | Flexible |
 
 ## User Quota
 ### Work1 (70T)
