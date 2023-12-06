@@ -77,6 +77,12 @@
 | zhanguihan      | 500G  |
 | **TOTAL**       | **65T** |
 
+### projectU (158T)
+| Folder Name | Quota |
+|:------------|------:|
+| xuanshan    | 100G  |
+| **TOTAL**   | **100G** |
+
 ### projectV (140T)
 | Folder Name | Quota |
 |:------------|------:|
