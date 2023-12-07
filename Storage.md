@@ -108,7 +108,7 @@
 | bairong     | 2T    |
 | bonwood     | 18T   |
 | cliffln     | 14T   |
-| edward      | 2T    |
+| edward      | 2.5T    |
 | fish        | 20T   |
 | hsinhao     | 13T   |
 | job_log     | 2T    |
@@ -117,7 +117,7 @@
 | shuang      | 4T    |
 | tseng       | 100G    |
 | yixuan      | 2T    |
-| **TOTAL**   | **82.3T** |
+| **TOTAL**   | **82.8T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
