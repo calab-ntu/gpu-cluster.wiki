@@ -91,14 +91,14 @@
 | chunyenc    | 1T    |
 | fish        | 2T    |
 | jason88697  | 2T    |
-| jchan       | 3T    |
+| jchan       | 5T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 3T    |
 | koarakawaii | 65T   |
 | pfwu        | 1T    |
 | vivi235711  | 2T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **87.1T** |
+| **TOTAL**   | **89.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
