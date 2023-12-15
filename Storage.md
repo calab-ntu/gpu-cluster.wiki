@@ -90,7 +90,7 @@
 | arthurhsu   | 2T    |
 | chunyenc    | 1T    |
 | fish        | 2T    |
-| jason88697  | 2T    |
+| jason88697  | 4T    |
 | jchan       | 5T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 3T    |
