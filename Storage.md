@@ -152,7 +152,7 @@
 | clifflin    | 2T    |
 | ej1211      | 1T    |
 | fish        | 1T    |
-| hhchiu      | 1T    |
+| hhchiu      | 2T    |
 | hsinhao     | 32T   |
 | hyang       | 2T    |
 | koarakawaii | 6T    |
