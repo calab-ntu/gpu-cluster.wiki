@@ -108,14 +108,14 @@
 | bairong     | 2T    |
 | bonwood     | 18T   |
 | cliffln     | 14T   |
-| edward      | 2.5T    |
+| edward      | 2.5T  |
 | fish        | 20T   |
 | hsinhao     | 13T   |
 | job_log     | 2T    |
 | koarakawaii | 1T    |
 | rc56321987  | 2T    |
-| shuang      | 4T    |
-| tseng       | 100G    |
+| shuang      | 4.5T  |
+| tseng       | 100G  |
 | yixuan      | 2T    |
 | **TOTAL**   | **82.8T** |
 
