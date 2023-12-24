@@ -117,7 +117,7 @@
 | shuang      | 4.5T  |
 | tseng       | 100G  |
 | yixuan      | 2T    |
-| **TOTAL**   | **82.8T** |
+| **TOTAL**   | **83.3T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
