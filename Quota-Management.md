@@ -49,7 +49,28 @@ First, `ssh` to `tumaz` or `eater`:
    repquota -auvs
    ```
 
-##  btrfs (`ironman:/work1`, `ironman:/projectX`, `eater:/projectY`, `eater:/projectZ`, `eater:/projectW`, `pacific:/projectV`)
+##  btrfs: w/ DSM (`pacific:/projectU`, `pacific:/projectV`)
+> All porcess need to login to DSM
+* Create directory for user
+    1. `File Station` > Choose the folder which new directory goes.
+    2. `Create` > `Create Folder` > Name the folder with user's name
+    3. Login to `eureka:root` or `pacific:root` and set up privilege.
+        1. `chown User:group /projectV/User`
+        2. `chmod 755 /projcetV/User`
+
+* Delete a directroy
+    1. `File Station` > Find the directory you want to delete
+    2. Right click the directory and selece `Delete`
+    3. Double check the `Delete` and key in the admin password
+ 
+* Set and show quota
+    1. `Control Panel` > `Domain/LDAP` > `LDAP Users`
+    2. Choose the user and click `Edit` > `Quota`
+    3. You can set up quota or check the usage of the user
+    4. After editing the quota > `Save`
+
+
+##  btrfs (`ironman:/work1`, `ironman:/projectX`, `eater:/projectY`, `eater:/projectZ`, `eater:/projectW`)
 *  Create a directory for user on `eater:/projectZ`
    > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
    1. `ssh OurLabID@eater`
