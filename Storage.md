@@ -90,6 +90,7 @@
 | arthurhsu   | 2T    |
 | barrytzc    | 1T    |
 | chunyenc    | 1T    |
+| cindytsai   | 1T    |
 | fish        | 2T    |
 | jason88697  | 4T    |
 | jchan       | 5T    |
@@ -99,7 +100,7 @@
 | pfwu        | 1T    |
 | vivi235711  | 2T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **91.1T** |
+| **TOTAL**   | **93.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
