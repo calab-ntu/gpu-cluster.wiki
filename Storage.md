@@ -88,6 +88,7 @@
 | Folder Name | Quota |
 |:------------|------:|
 | arthurhsu   | 2T    |
+| barrytzc    | 1T    |
 | chunyenc    | 1T    |
 | fish        | 2T    |
 | jason88697  | 4T    |
