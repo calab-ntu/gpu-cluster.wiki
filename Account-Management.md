@@ -91,6 +91,13 @@
     g. Edit the quota settings in [[ storage | storage ]] wiki page.
 
 13. Copy name and email of new account to the end of `/projectW/job_log/emails`
+14. Add new account information to LDAP server database.
+    1. Grep new user information from `/etc/passwd`: `grep [new account] /etc/passwd > new_acc`
+    2. Convert passwd to ldap file: `/usr/share/migrationtools/migrate_passwd.pl ./new_acc > new_acc.ldif`
+    3. Add new user to LDAP data base: `ldapadd -x -W -D "cn=admincalab,dc=tumaz,dc=gpucluster,dc=calab" -f new_acc.ldif`
+    4. Refresh LDAP informaiton on NASes
+        1. `eater`: `Control Panel` > `Domain / LDAP` > `LDAP users` > `Refresh LDAP data`
+        1. `pacific`: `Control Panel` > `Domain / LDAP` > `LDAP users` > `Refresh LDAP data`
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
