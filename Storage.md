@@ -100,7 +100,7 @@
 | pfwu        | 1T    |
 | vivi235711  | 3T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **93.1T** |
+| **TOTAL**   | **94.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
