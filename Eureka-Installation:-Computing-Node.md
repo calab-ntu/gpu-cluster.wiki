@@ -362,7 +362,7 @@ Choose one of the following two approaches.
 7. InfiniBand
    1. Install driver
 
-      Follow [[System Installation: InfiniBand | System Installation: InfiniBand ]] --> `ADAPTOR` --> `Install Driver` <br>
+      Follow [[Eureka Installation: InfiniBand | Eureka Installation: InfiniBand ]] --> `ADAPTOR` --> `Install Driver` <br>
       
 
    2. [Ref] Hardware list
