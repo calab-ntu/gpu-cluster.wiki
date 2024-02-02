@@ -98,9 +98,9 @@
 | hsinhao     | 6T    |
 | koarakawaii | 65T   |
 | pfwu        | 1T    |
-| vivi235711  | 3T    |
+| vivi235711  | 6T    |
 | xuanshan    | 100G  |
-| **TOTAL**   | **114.1T** |
+| **TOTAL**   | **120.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
