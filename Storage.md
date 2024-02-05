@@ -116,10 +116,10 @@
 | job_log     | 2T    |
 | koarakawaii | 1T    |
 | rc56321987  | 2T    |
-| shuang      | 4.5T  |
+| shuang      | 6.5T  |
 | tseng       | 100G  |
 | yixuan      | 2T    |
-| **TOTAL**   | **84.1T** |
+| **TOTAL**   | **86.1T** |
 
 ### projectX (70T)
 | Folder Name  | Quota |
