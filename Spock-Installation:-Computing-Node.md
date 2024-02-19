@@ -638,7 +638,12 @@
     apt -y install cmake
     ```
 
-13. Disable auto update.
+13. `GNU Readline Library`
+    ```
+    apt -y install lib32readline8 lib32readline-dev 
+    ```
+
+14. Disable auto update.
     1. Edit the `apt` config file at `/etc/apt/apt.conf.d/20auto-upgrades` as follow.
         ```
         APT::Periodic::Update-Package-Lists "0";
