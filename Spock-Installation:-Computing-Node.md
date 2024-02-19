@@ -633,7 +633,12 @@
     apt -y install feh
     ```
 
-12. Disable auto update.
+12. `cmake`
+    ```
+    apt -y install cmake
+    ```
+
+13. Disable auto update.
     1. Edit the `apt` config file at `/etc/apt/apt.conf.d/20auto-upgrades` as follow.
         ```
         APT::Periodic::Update-Package-Lists "0";
