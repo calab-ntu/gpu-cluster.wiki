@@ -507,6 +507,10 @@ Choose one of the following two approaches.
        pip3 install dulwich
        pip3 install girder-client
        ```
+    10. Install `cmake`
+        ```
+        yum -y install cmake3
+        ```
 
 11. Check
     1. NUMA
