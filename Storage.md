@@ -73,7 +73,7 @@
 | xuanshan        | 500G  |
 | yglee           | 500G  |
 | yixuan          | 500G  |
-| ynlee           | 500G  |
+| ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
 | **TOTAL**       | **65T** |
