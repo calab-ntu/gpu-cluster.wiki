@@ -20,7 +20,7 @@
 | aeoline         | 500G  |
 | albert          | 500G  |
 | arthur          | 500G  |
-| arthurhsu       | **2.5T** |
+| arthurhsu       | **1.6T** |
 | bairong         | 500G  |
 | barrytzc        | **2.5T** |
 | baronyou        | 500G  |
