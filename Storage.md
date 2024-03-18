@@ -48,7 +48,7 @@
 | jchan           | **1.5T** |
 | kaixiang        | 500G  |
 | koarakawaii     | **13T**  |
-| kunkelalexander | **1.5T** |
+| kunkelalexander | **700G** |
 | mike30805       | 500G  |
 | mklin           | 500G  |
 | mlehmann        | 500G  |
@@ -76,7 +76,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **64.6T** |
+| **TOTAL**       | **63.9T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
