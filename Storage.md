@@ -98,7 +98,7 @@
 | hsinhao     | 6T    |
 | koarakawaii | 65T   |
 | pfwu        | 1T    |
-| vivi235711  | 6T    |
+| vivi235711  | 7T    |
 | xuanshan    | 100G  |
 | **TOTAL**   | **120.1T** |
 
