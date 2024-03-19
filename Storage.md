@@ -39,7 +39,7 @@
 | grace_chen      | 500G  |
 | hfhsieh         | 500G  |
 | hhchiu          | **3.5T** |
-| hsinhao         | **8T** |
+| hsinhao         | **7T** |
 | hyang           | 500G  |
 | hypu            | 500G  |
 | ihsong          | 500G  |
@@ -76,7 +76,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.9T** |
+| **TOTAL**       | **62.9T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
