@@ -43,7 +43,7 @@
 | hyang           | 500G  |
 | hypu            | 500G  |
 | ihsong          | 500G  |
-| jared           | **2.5T** |
+| jared           | **1.1T** |
 | jason886997     | 500G  |
 | jchan           | **1.5T** |
 | kaixiang        | 500G  |
@@ -76,7 +76,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **62.9T** |
+| **TOTAL**       | **61.5T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
