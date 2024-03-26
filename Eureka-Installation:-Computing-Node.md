@@ -157,7 +157,7 @@ Choose one of the following two approaches.
 #### 3. System setup
 0. Update kernel to kernel-3.10.0-1160.****
     ```
-    yum install -y kernel-3.10.0-1160
+    yum install -y kernel-3.10.0-1160 #press <tab> to fill up availible version
     ```
 1. Remove the temporary user <br>
          ```
