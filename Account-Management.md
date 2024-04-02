@@ -72,32 +72,25 @@
     b. `sudo -i`<br/>
     c. `setquota -u NewID 1024M 1024M 0 0 /`<br/>
     d. `quota -vs NewID` (check)<br/>
-10. Migrating user from `tumaz` to `iromman`<br/>
-    a. copy the line `NewID:x:1003:1004:,,,:/home/tester2:/bin/bash` from `tumaz:/etc/passwd` to `iromman:/etc/passwd`<br/>
-    b. add `NewID:*:16770:0:99999:7:::` to the last line in `ironman:/etc/shadow`<br/>
-11. Make directory for `NewID` on `eureka:/work1`<br/>
-    a. `ssh OurLabID@ironman`<br/>
-    b. `sudo -i`<br/>
-    c. `btrfs subvolume create /volume1/gpucluster1/NewID`<br/>
-    d. `chown NewID:calab /volume1/gpucluster1/NewID`<br/>
-    e. `chmod 755 /volume1/gpucluster1/NewID`
-12. Set quota (btrfs) on `ironman:/work1` for new user<br/>
-    a. `ssh OurLabID@ironman`<br/>
-    b. `sudo -i`<br/>
-    c. `btrfs qgroup limit 500G /volume1/gpucluster1/NewID`<br/>
-    d. `btrfs qgroup show -pcreF /volume1/gpucluster1/NewID/` (check)<br/>
-    e. `btrfs usrquota limit -u NewID_number 500G /volume1/gpucluster1/NewID` <br/>
-    f. `btrfs usrquota show /volume1/gpucluster1/NewID` (check)
-    g. Edit the quota settings in [[ storage | storage ]] wiki page.
-
-13. Copy name and email of new account to the end of `/projectW/job_log/emails`
-14. Add new account information to LDAP server database.
+10. Add new account information to LDAP server database.
     1. Grep new user information from `/etc/passwd`: `grep [new account] /etc/passwd > new_acc`
     2. Convert passwd to ldap file: `/usr/share/migrationtools/migrate_passwd.pl ./new_acc > new_acc.ldif`
     3. Add new user to LDAP data base: `ldapadd -x -W -D "cn=admincalab,dc=tumaz,dc=gpucluster,dc=calab" -f new_acc.ldif`
     4. Refresh LDAP informaiton on NASes
         1. `eater`: `Control Panel` > `Domain / LDAP` > `LDAP users` > `Refresh LDAP data`
-        1. `pacific`: `Control Panel` > `Domain / LDAP` > `LDAP users` > `Refresh LDAP data`
+        2. `eater`: `Control Panel` > `Domain / LDAP` > `LDAP users` > `Refresh LDAP data`
+        3. `pacific`: `Control Panel` > `Domain / LDAP` > `LDAP users` > `Refresh LDAP data`
+11. Set quota (btrfs) on `ironman:/work1` for new user<br/>
+    1. Login to `ironman` DSM<br/>
+    2. `File Station` > `gpucluster1` > `Create` > `Folder`<br/>
+    3. Name new folder as new user name<br/>
+    4. `root@eureka`:`chmod 755 /work1/UserName`
+    5. `root@eureka`:`chown UserName:group /work1/UserName`
+12. Set quota (btrfs) on `ironman:/work1` for new user<br/>
+    1. Login to `ironman` DSM<br/> <br/>
+    2. `Control Panel` > `Domain / LDAP` > `LDAP users` > Choose new user > `Edit` > `Quota`
+    3. `gpucluster1` > 500 G > `Apply`
+13. Copy name and email of new account to the end of `/projectW/job_log/emails`
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
