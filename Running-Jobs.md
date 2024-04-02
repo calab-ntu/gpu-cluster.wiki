@@ -30,6 +30,8 @@ This page covers the following topics:
 #PBS -l walltime=4:00:00
 #PBS -l nodes=1:ppn=16
 
+cd $PBS_O_WORKDIR
+
 mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdout 2>>stderr
 ```
 
@@ -44,6 +46,8 @@ mpirun -map-by ppr:16:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdout 2>>stderr
 #PBS -k n
 #PBS -l walltime=4:00:00
 #PBS -l nodes=1:ppn=32
+
+cd $PBS_O_WORKDIR
 
 mpirun -map-by ppr:32:socket:pe=1 ./YOUR_EXECUTABLE 1>>stdout 2>>stderr
 
