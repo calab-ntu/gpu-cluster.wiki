@@ -1,5 +1,5 @@
 ## Ext4 (`tumaz:/home`)
-First, `ssh` to `tumaz` or `eater`:
+First, `ssh` to `tumaz`:
 *  Turn off quota
    ```bash
    quotaoff -a
@@ -49,7 +49,7 @@ First, `ssh` to `tumaz` or `eater`:
    repquota -auvs
    ```
 
-##  btrfs: w/ DSM (`pacific:/projectU`, `pacific:/projectV`)
+##  btrfs: w/ DSM (`ironman:/work1`, `eater:/projectW`, `eater:/projectY`, `eater:/projectZ`, `pacific:/projectU`, `pacific:/projectV`)
 > All porcess need to login to DSM
 * Create directory for user
     1. `File Station` > Choose the folder which new directory goes.
@@ -68,24 +68,13 @@ First, `ssh` to `tumaz` or `eater`:
     2. Choose the user and click `Edit` > `Quota`
     3. You can set up quota or check the usage of the user
     4. After editing the quota > `Save`
-
-
-##  btrfs (`ironman:/work1`, `ironman:/projectX`, `eater:/projectY`, `eater:/projectZ`, `eater:/projectW`)
-*  Create a directory for user on `eater:/projectZ`
-   > Ref: https://blog.xuite.net/m740138.m740138/blog/35596395-QUOTA
-   1. `ssh OurLabID@eater`
-   2. `sudo -i`
-   3. `btrfs subvolume create /volume2/gpucluster4/NewID`
-   4. `chown NewID:calab /volume2/gpucluster4/NewID`
-
-*  Delete a directory
-   `btrfs subvolume delete [Directory Path]`
+    5. Update the page https://github.com/calab-ntu/eureka/wiki/Storage
 
 *  Set quota
    1. Make sure the total quota left is enough.(Check https://github.com/calab-ntu/eureka/wiki/Storage)
    2. `sudo btrfs qgroup limit [quota] /volume2/gpucluster4/NewID`
    3. `sudo btrfs usrquota limit -u [userID_number] [quota] /volume2/gpucluster4/NewID`
-   4. Update the page https://github.com/calab-ntu/eureka/wiki/Storage
+
 
 *  Show quota
    ```bash
