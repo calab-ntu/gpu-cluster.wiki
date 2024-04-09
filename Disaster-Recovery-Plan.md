@@ -11,10 +11,25 @@
 ## Storage Server Failed
 * Disk failure
   > Ref. https://kb.synology.com/zh-tw/DSM/help/DSM/StorageManager/storage_pool_repair?version=7
-  1. Plug out the broken disk and replace with spare.
+  1. Login to DSM<br>
+     > See `/work1/xuanshan/eureka/NFS_INFO`
+
+  2. Replace broken disk 
+     * `ironman` & `pacific` (hot-swapping supported)
+       1. `Storage Manager` > `HDD/SSD` > Choose the broken disk > `Action` > `Deactivate`
+       2. Directly draw out the broken disk and replace it with new one.
+     * `eater` (hot-swapping unavailable)
+       * Disk no on the host and has dropped out of RAID <br>
+         Directly draw out the broken disk and replace it with new one.
+       * Disk on the host or hasn't dropped out of the RAID
+         1. Turn off the NAS
+         2. Draw out the broken disk and replace it with new one.
+
   2. Login to DSM and repair the RAID.
      1. `Storage Manager` > `Storage Management` > `Storage Pool`
      2. Choose the storage pool which degraded and select `Repair`.
+     3. follow the wizard instructions
+
 * Directory not accessable
   * Reboot the NAS.
 
