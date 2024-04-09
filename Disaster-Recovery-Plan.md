@@ -1,15 +1,15 @@
 ## Login Node Failed
-* Reboot unexpectedly
+### Reboot unexpectedly
   1. Replace RAMs on login node.
-* System disk failure
+### System disk failure
   1. Change the disk with backup disk
 
 ## Computing Node Failed
-* Node no response.
+### Node no response.
   * Reboot the failed node.
 
 ## Storage Server Failed
-* Disk failure
+### Disk failure
   > Ref. https://kb.synology.com/zh-tw/DSM/help/DSM/StorageManager/storage_pool_repair?version=7
   1. Login to DSM<br>
      > See `/work1/xuanshan/eureka/NFS_INFO`
@@ -30,7 +30,7 @@
      2. Choose the storage pool which degraded and select `Repair`.
      3. follow the wizard instructions
 
-* Directory not accessable
+### Directory not accessable
   * Reboot the NAS.
 
 ## NIS Server Failed
