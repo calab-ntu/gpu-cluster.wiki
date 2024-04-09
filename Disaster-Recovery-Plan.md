@@ -19,7 +19,7 @@
        1. `Storage Manager` > `HDD/SSD` > Choose the broken disk > `Action` > `Deactivate`
        2. Directly draw out the broken disk and replace it with new one.
      * `eater` (hot-swapping unavailable)
-       * Disk no on the host and has dropped out of RAID <br>
+       * Disk not on the host and has dropped out of RAID <br>
          Directly draw out the broken disk and replace it with new one.
        * Disk on the host or hasn't dropped out of the RAID
          1. Turn off the NAS
