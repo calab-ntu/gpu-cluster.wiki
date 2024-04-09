@@ -43,14 +43,14 @@
    mount -a
    ```
 ## Degraded device encountered
-1. Directly draw out the broken disk (hot-swapping)
+1. Login to DSM<br>
+   > See `/work1/xuanshan/eureka/NFS_INFO`
 
-2. Insert the new disk into NFS
+2. Replace broken disk (hot-swapping)
+   1. `Storage Manager` > `HDD/SSD` > Choose the broken disk > `Action` > `Deactivate`
+   2. Directly draw out the broken disk and replace it with new one.     
 
-3. Open Quick link for ironman or eater <br>
-   > See `/porject/tseng/notes/eureka/NFS_INFO`
-
-4. Storage Manager <br>
+3. Storage Manager <br>
    1. choose the degraded Disk Group <br>
    2. click `Manage` <br>
    3. follow the wizard instructions
