@@ -18,7 +18,7 @@
      * `ironman` & `pacific` (hot-swapping supported)
        1. `Storage Manager` > `HDD/SSD` > Choose the broken disk > `Action` > `Deactivate`
        2. Directly draw out the broken disk and replace it with new one.
-     * `eater` (hot-swapping unavailable)
+     * `eater` (hot-swapping not supported)
        * Disk not on the host and has dropped out of RAID
          1. Directly draw out the broken disk and replace it with new one
        * Disk on the host or hasn't dropped out of the RAID
