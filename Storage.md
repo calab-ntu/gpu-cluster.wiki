@@ -95,13 +95,13 @@
 | jason88697  | 4T    |
 | jchan       | 18T   |
 | hfhsieh     | 6T    |
-| hsinhao     | 7T    |
+| hsinhao     | 8T    |
 | koarakawaii | 65T   |
 | pfwu        | 1T    |
 | shuang      | 1T    |
 | vivi235711  | 10T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **124.1T** |
+| **TOTAL**   | **125.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
