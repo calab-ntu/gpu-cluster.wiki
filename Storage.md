@@ -99,9 +99,9 @@
 | koarakawaii | 65T   |
 | pfwu        | 1T    |
 | shuang      | 3T    |
-| vivi235711  | 13T   |
+| vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **130.1T** |
+| **TOTAL**   | **132.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
