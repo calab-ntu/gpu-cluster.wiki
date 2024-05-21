@@ -151,7 +151,7 @@
 |:------------|------:|
 | arthurhsu   | 2T    |
 | barrytzc    | 3T    |
-| bxliu       | 1T    |
+| bxliu       | 2T    |
 | clifflin    | 2T    |
 | ej1211      | 1T    |
 | fish        | 1T    |
