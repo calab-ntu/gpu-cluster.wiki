@@ -163,7 +163,7 @@
 | tseng       | 8T    |
 | vivi235711  | 7T    |
 |work1.old-users| none|
-| **TOTAL**   | **85T** |
+| **TOTAL**   | **86T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
