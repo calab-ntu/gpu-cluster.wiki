@@ -93,7 +93,7 @@
 | cindytsai   | 1T    |
 | fish        | 2T    |
 | jason88697  | 4T    |
-| jchan       | 18T   |
+| jchan       | 9T   |
 | hfhsieh     | 6T    |
 | hsinhao     | 8T    |
 | koarakawaii | 66T   |
@@ -101,7 +101,7 @@
 | shuang      | 3T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **133.1T** |
+| **TOTAL**   | **124.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
