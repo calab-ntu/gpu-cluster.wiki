@@ -155,7 +155,7 @@
 | clifflin    | 2T    |
 | ej1211      | 1T    |
 | fish        | 1T    |
-| hhchiu      | 2T    |
+| hhchiu      | 3T    |
 | hsinhao     | 32T   |
 | hyang       | 2T    |
 | koarakawaii | 6T    |
@@ -163,7 +163,7 @@
 | tseng       | 8T    |
 | vivi235711  | 7T    |
 |work1.old-users| none|
-| **TOTAL**   | **86T** |
+| **TOTAL**   | **87T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
