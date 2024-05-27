@@ -96,12 +96,12 @@
 | jchan       | 18T   |
 | hfhsieh     | 6T    |
 | hsinhao     | 8T    |
-| koarakawaii | 65T   |
+| koarakawaii | 66T   |
 | pfwu        | 1T    |
 | shuang      | 3T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **132.1T** |
+| **TOTAL**   | **133.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
