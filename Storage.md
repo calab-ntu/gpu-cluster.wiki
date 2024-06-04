@@ -98,10 +98,10 @@
 | hsinhao     | 8T    |
 | koarakawaii | 66T   |
 | pfwu        | 1T    |
-| shuang      | 3T    |
+| shuang      | 4T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **124.1T** |
+| **TOTAL**   | **125.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
