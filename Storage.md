@@ -50,6 +50,7 @@
 | kaixiang        | 500G  |
 | koarakawaii     | **13T**  |
 | kunkelalexander | **750G** |
+| meiting         | 500G  |
 | mike30805       | 500G  |
 | mklin           | 500G  |
 | mlehmann        | 500G  |
@@ -77,7 +78,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **62.05T** |
+| **TOTAL**       | **62.55T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
