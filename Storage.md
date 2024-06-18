@@ -28,6 +28,7 @@
 | bonwood         | **1.5T** |
 | bxliu           | 500G  |
 | chenpoju        | 500G  |
+| christien       | 500G  |
 | chunyenc        | **1.5T** |
 | cindytsai       | 500G  |
 | cjhsu           | 500G  |
@@ -78,7 +79,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **62.55T** |
+| **TOTAL**       | **63.05T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
