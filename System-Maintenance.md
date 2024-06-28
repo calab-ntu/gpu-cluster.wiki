@@ -5,6 +5,7 @@
    * System and NAS must be powered off before moving nodes or NAS.
 3. INDUSTRIAL FANS
    * Keep away from working fans.
+   * IB Adaptor industrial fans should 
 
 ### Check power and connection cable
  - [ ] 1. Cable plugs on PSU
@@ -18,6 +19,13 @@
   * Cooler fan check.
 * Every half year:
   * RAM test.
+    - Specific nodes will be tested in a maintenance.
+    - Feb: `eureka`: `01` ~ `11`; `spock`: `01` ~ `09`
+    - Apr: `eureka`: `12` ~ `22`; `spock`: `10` ~ `18`
+    - Jun: `eureka`: `23` ~ `33`; `spock`: `19` ~ `28`
+    - Aug: `eureka`: `01` ~ `11`; `spock`: `01` ~ `09`
+    - Oct: `eureka`: `12` ~ `22`; `spock`: `10` ~ `18`
+    - Dec: `eureka`: `23` ~ `33`; `spock`: `19` ~ `28`
   * Water cooler pump check.
 * Every year:
   * Replace thermal paste on high temperature node.
