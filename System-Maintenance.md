@@ -5,7 +5,7 @@
    * System and NAS must be powered off before moving nodes or NAS.
 3. INDUSTRIAL FANS
    * Keep away from working fans.
-   * IB Adaptor industrial fans should 
+   * Before turning off industrial fans of `Spock`, all `Spock` nodes should be turned off.
 
 ### Check power and connection cable
  - [ ] 1. Cable plugs on PSU
