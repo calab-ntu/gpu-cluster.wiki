@@ -18,8 +18,8 @@
 * Every two month:
   * Cooler fan check.
 * Every half year:
-  * RAM test.
-    - Specific nodes will be tested in a maintenance.
+  * RAM test. <br>
+    Specific nodes will be tested in a maintenance.
     - Feb: `eureka`: `01` ~ `11`; `spock`: `01` ~ `09`
     - Apr: `eureka`: `12` ~ `22`; `spock`: `10` ~ `18`
     - Jun: `eureka`: `23` ~ `33`; `spock`: `19` ~ `28`
