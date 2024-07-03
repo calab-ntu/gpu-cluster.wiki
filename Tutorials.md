@@ -7,13 +7,8 @@ Tutorials of conducting various tasks on Eureka.
 
 ### For experienced users
 
-* `Makefile`:
-   * Set `GPU_ARCH=TURING` on eureka or `GPU_ARCH=AMPERE` on spock
-   * Use the Intel compiler 
-   * Library paths are predefined under `NTU-eureka`
-   * Alternatively, you can specify both the compiler and library paths using the machine configuration file `eureka_intel.config` on eureka or `spock_intel.config` on spock (see this [wiki](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py) page for details)
-* Set `OMP_NTHREAD  8` on both eureka and spock in `Input__Parameter`
-* Example job scripts can be found at `gamer/example/queue/submit_eureka.job` and `gamer/example/queue/submit_spock.job`. To request a different number of nodes, one can simply modify `nodes=2` but keep everything else the same.
+* Use the machine configuration file `configs/eureka_intel.config` on eureka or `configs/spock_intel.config` on spock (see this [wiki](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py) page for details).
+* Example job scripts can be found at `example/queue/submit_eureka.job` and `example/queue/submit_spock.job`. To request a different number of nodes, modify `nodes=1` but keep everything else the same.
 
 ### For beginners
 
@@ -44,12 +39,12 @@ Edit `generate_make.sh`.
 * eureka
 ```
 PYTHON=python3
-${PYTHON} configure.py --machine=eureka_intel --model=HYDRO --hdf5=true --mpi=true --gpu=true --gpu_arch=TURING
+${PYTHON} configure.py --machine=eureka_intel --model=HYDRO --hdf5=true --mpi=true --gpu=true
 ```
 * spock
 ```
 PYTHON=python3
-${PYTHON} configure.py --machine=spock_intel --model=HYDRO --hdf5=true --mpi=true --gpu=true --gpu_arch=AMPERE
+${PYTHON} configure.py --machine=spock_intel --model=HYDRO --hdf5=true --mpi=true --gpu=true
 ```
 
 Generate the executable `gamer`.
@@ -67,29 +62,15 @@ cd BlastWave
 cp ../gamer .
 ```
 
-5\. Set `OMP_NTHREAD` in `Input__Parameter`.
-
-This is for setting the number of OpenMP threads per MPI process.
-On eureka, we recommend to launch 2 MPI processes per node and 8
-OpenMP threads per MPI process (which is also the default configuration
-in `submit_eureka.job` &#8594; `mpirun -map-by ppr:2:socket:pe=8`).
-On spock, we recommend to launch 4 MPI processes per node and 8
-OpenMP threads per MPI process (which is also the default configuration
-in `submit_spock.job` &#8594; `mpirun -map-by ppr:4:socket:pe=8`).
-
-```
-OMP_NTHREAD       8      # number of OpenMP threads (<=0=auto -> omp_get_max_threads) [-1]
-```
-
-6\. Run GAMER.
+5\. Run GAMER.
 
 * eureka
 ``` bash
 cp ../../example/queue/submit_eureka.job .
 # Edit `submit_eureka.job` to
 #  (1) put your email after `#PBS -M` and
-#  (2) [optional] replace `nodes=2` by the number of nodes you want to use
-qsub submit_eureka.job # It will return a unique job ID (e.g., 4305.eureka00.gpucluster.calab)
+#  (2) [optional] replace `nodes=1` with the number of nodes you want to use
+qsub submit_eureka.job # It will return a unique job ID (e.g., `4305.eureka00.gpucluster.calab`)
 ```
 
 * spock
@@ -97,8 +78,8 @@ qsub submit_eureka.job # It will return a unique job ID (e.g., 4305.eureka00.gpu
 cp ../../example/queue/submit_spock.job .
 # Edit `submit_spock.job` to
 #  (1) put your email after `#PBS -M` and
-#  (2) [optional] replace `nodes=2` by the number of nodes you want to use
-qsub submit_spock.job # It will return a unique job ID (e.g., 4305.spock00.gpucluster.calab)
+#  (2) [optional] replace `nodes=1` with the number of nodes you want to use
+qsub submit_spock.job # It will return a unique job ID (e.g., `4305.spock00.gpucluster.calab`)
 ```
 
 You can monitor your run by `qstat`:
@@ -124,9 +105,7 @@ Job id                    Name             User            Time Use S Queue
 ``` bash
 cd plot_script
 python3 plot_slice_gas.py -s 10 -e 10
-
 ...
-
 display Data_000010_Slice_z_density.png # replace `display` with `feh` on spock
 ```
 
