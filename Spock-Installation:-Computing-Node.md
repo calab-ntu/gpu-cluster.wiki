@@ -178,6 +178,7 @@
         # Then configure UI will ask if want to set /usr/bin/sh to dash
         # Press "No" to set the /usr/bin/sh to bash
         ```
+    10. `apt install --only-upgrade -y openssh* wget`
 
 3. Time stamp of command history
     1. `su`
