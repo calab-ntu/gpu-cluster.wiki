@@ -8,7 +8,9 @@
    `pdsh -w eureka[01-33] poweroff`
 2. [Optional] Log in to the switch, shut down the switch manually, and then unplug the two power cords. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Shut Down`.
-   1. `ssh admin@192.168.0.10`
+   1. Connect to IfiniBand switch <br>
+      eureka: `ssh admin@192.168.0.10` <br>
+      spock:  `ssh admin@192.168.0.100`
    2. `enable`
    3. `reload halt`
    ```
@@ -56,6 +58,10 @@
    In `eureka`
    ```bash
    ssh admin@192.168.0.10
+   ```
+   In `spock`
+   ```bash
+   ssh admin@192.168.0.100
    ```
    In `switch`
    ```
