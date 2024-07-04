@@ -48,13 +48,14 @@
    6. Ethernet cable
 
 ## Boot Procedure (the boot order is important)
-1. [Optional] Plug the two power cords of switch into the socket. <br>
+1. [Optional] Turn on the big cooling fans.
+2. [Optional] Plug the two power cords of switch into the socket. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Login`, and `Enable OpenSM` (Subnet Manager).
-2. Boot Tumaz
-3. Boot eater & ironman
-4. Boot login node
+3. Boot Tumaz
+4. Boot eater & ironman
+5. Boot login node
    * Hold the `SET UP `(`PC-Link`) button on thermometer for 3 seconds to enable the data transmition from thermometer to PC.
-5. Log in to the switch, enable the subnet manager. <br>
+6. Log in to the switch, enable the subnet manager. <br>
    In `eureka`
    ```bash
    ssh admin@192.168.0.10
@@ -71,9 +72,8 @@
    show ib sm                       # check --> should show "enabled"
    no configure                     # to exit the "Config" mode
    ```
-6. Boot computing nodes
+7. Boot computing nodes
    1. Boot one node on a strip at a time to prevent surge current over the limit of the strip.
-7. [Optional] Turn on the big cooling fans.
 8. Enable `ssh`. Check [[ Account Management | Account Management ]] `SSH access`.
 
 
