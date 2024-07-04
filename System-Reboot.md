@@ -24,10 +24,10 @@
    **After printing the above messages, unplug both power cords.**
 3. Disable `ssh` from other user except root. Check [[ Account Management | Account Management ]] `SSH access`. 
 4. Shutdown login node
-5. Shutdown Tumaz
-6. Shutdown eater & ironman<br>
+5. Shutdown eater & ironman<br>
    1. Login to DSM of eater and ironman
    2. Shut down in DSM
+6. Shutdown Tumaz
 7. [Optional] Turn off the big cooling fans.
 
 ## Checklist Before Booting Up System
@@ -48,8 +48,8 @@
 ## Boot Procedure (the boot order is important)
 1. [Optional] Plug the two power cords of switch into the socket. <br>
    Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Login`, and `Enable OpenSM` (Subnet Manager).
-2. Boot eater & ironman
-3. Boot Tumaz
+2. Boot Tumaz
+3. Boot eater & ironman
 4. Boot login node
    * Hold the `SET UP `(`PC-Link`) button on thermometer for 3 seconds to enable the data transmition from thermometer to PC.
 5. Log in to the switch, enable the subnet manager. <br>
