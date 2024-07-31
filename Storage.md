@@ -92,11 +92,11 @@
 |:------------|------:|
 | arthurhsu   | 2T    |
 | barrytzc    | 4T    |
-| chunyenc    | 1T    |
+| chunyenc    | 2T    |
 | cindytsai   | 1T    |
 | fish        | 2T    |
 | jason88697  | 4T    |
-| jchan       | 9T   |
+| jchan       | 9T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 8T    |
 | koarakawaii | 66T   |
@@ -104,7 +104,7 @@
 | shuang      | 4T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **125.1T** |
+| **TOTAL**   | **126.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
