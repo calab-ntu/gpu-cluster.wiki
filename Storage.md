@@ -42,6 +42,7 @@
 | hhchiu          | **3.5T** |
 | hmhuang         | 500G  |
 | hsinhao         | **7T** |
+| huchiayu        | 500G  |
 | hyang           | 500G  |
 | hypu            | 500G  |
 | ihsong          | 500G  |
@@ -79,7 +80,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.05T** |
+| **TOTAL**       | **63.55T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
@@ -99,12 +100,13 @@
 | jchan       | 9T    |
 | hfhsieh     | 6T    |
 | hsinhao     | 8T    |
+| huchiayu    | 1T    |
 | koarakawaii | 66T   |
 | pfwu        | 1T    |
 | shuang      | 4T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **126.1T** |
+| **TOTAL**   | **127.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
