@@ -93,8 +93,10 @@
 |:------------|------:|
 | arthurhsu   | 2T    |
 | barrytzc    | 4T    |
+| bxliu       | 1T    |
 | chunyenc    | 2T    |
 | cindytsai   | 1T    |
+| ej1211      | 1T    |
 | fish        | 2T    |
 | jason88697  | 4T    |
 | jchan       | 9T    |
@@ -106,7 +108,7 @@
 | shuang      | 4T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **127.1T** |
+| **TOTAL**   | **129.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
