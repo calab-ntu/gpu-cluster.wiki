@@ -22,7 +22,7 @@
 | arthur          | 500G  |
 | arthurhsu       | **1.6T** |
 | bairong         | 500G  |
-| barrytzc        | **2.5T** |
+| barrytzc        | 500G |
 | baronyou        | 500G  |
 | bche            | 500G  |
 | bonwood         | **1.5T** |
@@ -80,7 +80,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.55T** |
+| **TOTAL**       | **61.55T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
@@ -92,7 +92,7 @@
 | Folder Name | Quota |
 |:------------|------:|
 | arthurhsu   | 2T    |
-| barrytzc    | 4T    |
+| barrytzc    | 12T   |
 | bxliu       | 1T    |
 | chunyenc    | 2T    |
 | cindytsai   | 1T    |
@@ -108,7 +108,7 @@
 | shuang      | 4T    |
 | vivi235711  | 15T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **129.1T** |
+| **TOTAL**   | **137.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
@@ -141,7 +141,6 @@
 ### projectY (70T)
 | Folder Name | Quota |
 |:------------|------:|
-| barrytzc    | 1T    |
 | chunyenc    | 1T    |
 | cindytsai   | 5T    |
 | hhchiu      | 2T    |
@@ -151,13 +150,12 @@
 | koarakawaii | 26T   |
 | prdx        | 6T    |
 | vivi235711  | 8T    |
-| **TOTAL**   | **70T** |
+| **TOTAL**   | **69T** |
 
 ### projcetZ (88T)
 | Folder Name | Quota |
 |:------------|------:|
 | arthurhsu   | 2T    |
-| barrytzc    | 3T    |
 | bxliu       | 2T    |
 | clifflin    | 2T    |
 | ej1211      | 1T    |
@@ -170,7 +168,7 @@
 | tseng       | 8T    |
 | vivi235711  | 7T    |
 |work1.old-users| none|
-| **TOTAL**   | **87T** |
+| **TOTAL**   | **84T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
