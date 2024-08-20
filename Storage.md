@@ -106,7 +106,7 @@
 | koarakawaii | 66T   |
 | pfwu        | 1T    |
 | shuang      | 4T    |
-| vivi235711  | 15T   |
+| vivi235711  | 16T   |
 | xuanshan    | 100G  |
 | **TOTAL**   | **137.1T** |
 
