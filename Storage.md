@@ -105,7 +105,7 @@
 | huchiayu    | 1T    |
 | koarakawaii | 66T   |
 | pfwu        | 1T    |
-| shuang      | 4T    |
+| shuang      | 5T    |
 | vivi235711  | 16T   |
 | xuanshan    | 100G  |
 | **TOTAL**   | **137.1T** |
