@@ -41,6 +41,7 @@
 | hfhsieh         | 500G  |
 | hhchiu          | **3.5T** |
 | hmhuang         | 500G  |
+| hongwen         | 500G  |
 | hsinhao         | **7T** |
 | huchiayu        | 500G  |
 | hyang           | 500G  |
@@ -80,7 +81,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **61.55T** |
+| **TOTAL**       | **62.05T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
