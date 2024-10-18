@@ -82,7 +82,7 @@
 | ynlee           | 1T    |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **62.05T** |
+| **TOTAL**       | **62.55T** |
 
 ### projectU (158T)
 | Folder Name | Quota |
