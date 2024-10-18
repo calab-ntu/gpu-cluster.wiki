@@ -94,7 +94,7 @@
 |:------------|------:|
 | arthurhsu   | 2T    |
 | barrytzc    | 12T   |
-| bxliu       | 1T    |
+| bxliu       | 2T    |
 | chunyenc    | 2T    |
 | cindytsai   | 1T    |
 | ej1211      | 1T    |
@@ -109,7 +109,7 @@
 | shuang      | 5T    |
 | vivi235711  | 16T   |
 | xuanshan    | 100G  |
-| **TOTAL**   | **137.1T** |
+| **TOTAL**   | **138.1T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
