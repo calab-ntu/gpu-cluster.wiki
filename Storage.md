@@ -25,6 +25,7 @@
 | barrytzc        | 500G |
 | baronyou        | 500G  |
 | bche            | 500G  |
+| bcwu            | 500G  |
 | bonwood         | **1.5T** |
 | bxliu           | 500G  |
 | chenpoju        | 500G  |
