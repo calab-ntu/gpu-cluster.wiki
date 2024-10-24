@@ -158,6 +158,7 @@
 | Folder Name | Quota |
 |:------------|------:|
 | arthurhsu   | 2T    |
+| baronyou    | 1T    |
 | bxliu       | 2T    |
 | clifflin    | 2T    |
 | ej1211      | 1T    |
@@ -171,7 +172,7 @@
 | tseng       | 8T    |
 | vivi235711  | 7T    |
 |work1.old-users| none|
-| **TOTAL**   | **86T** |
+| **TOTAL**   | **87T** |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
