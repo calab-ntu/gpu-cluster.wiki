@@ -23,3 +23,7 @@
 * Node occupation status: `node`
 * Monitor all node state : `cat /projectW/job_log/node_state_early`
   > This file will refresh every 10 minutes.
+
+## Room temperature
+* `Eureka`: `T_room`
+* `Spock` : `T_room`
