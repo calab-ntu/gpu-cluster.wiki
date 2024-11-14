@@ -80,6 +80,7 @@
 | yglee           | 500G  |
 | yixuan          | 500G  |
 | ynlee           | 1T    |
+| ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
 | **TOTAL**       | **62.55T** |
