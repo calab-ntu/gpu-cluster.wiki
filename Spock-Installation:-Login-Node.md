@@ -338,8 +338,12 @@
 8. NTP client
     0. `su`
     1. `apt -y install ntp`
-    2. `systemctl status ntp`
-    3. `systemctl enable ntp`
+    2. Edit `/etc/ntp.conf`
+        * Add `pool time.google.com iburst`
+        * Comment out other pool servers.
+    3. `systemctl restart ntp`
+    4. `systemctl status ntp`
+    5. `systemctl enable ntp`
 
 9. TORQUE
     1. Install the required packages
