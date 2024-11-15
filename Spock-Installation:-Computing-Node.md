@@ -311,7 +311,7 @@
 
 8. NTP client 
     0. `su`
-    1. `apt -y install ntp`
+    1. `apt -y install ntp ntpdate`
     2. Edit `/etc/ntp.conf`
         * Add `pool time.google.com iburst`
         * Comment out other pool servers.
