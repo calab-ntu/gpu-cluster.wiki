@@ -86,10 +86,11 @@
 | **TOTAL**       | **63.05T** |
 
 ### projectU (158T)
-| Folder Name | Quota |
-|:------------|------:|
-| xuanshan    | 100G  |
-| **TOTAL**   | **100G** |
+|   Folder Name   | Quota |
+|:----------------|------:|
+| xuanshan        | 100G  |
+| kunkelalexander | 1T    |
+| **TOTAL**   | **1.1T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
