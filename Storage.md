@@ -92,26 +92,26 @@
 | **TOTAL**   | **100G** |
 
 ### projectV (140T)
-| Folder Name | Quota |
-|:------------|------:|
-| arthurhsu   | 2T    |
-| barrytzc    | 12T   |
-| bxliu       | 2T    |
-| chunyenc    | 3T    |
-| cindytsai   | 1T    |
-| ej1211      | 1T    |
-| fish        | 2T    |
-| jason88697  | 4T    |
-| jchan       | 9T    |
-| hfhsieh     | 6T    |
-| hsinhao     | 8T    |
-| huchiayu    | 1T    |
-| koarakawaii | 66T   |
-| pfwu        | 1T    |
-| shuang      | 5T    |
-| vivi235711  | 16T   |
-| xuanshan    | 100G  |
-| **TOTAL**   | **139.1T** |
+|   Folder Name   | Quota |
+|:----------------|------:|
+| arthurhsu       | 2T    |
+| barrytzc        | 12T   |
+| bxliu           | 2T    |
+| chunyenc        | 3T    |
+| cindytsai       | 1T    |
+| ej1211          | 1T    |
+| fish            | 2T    |
+| jason88697      | 4T    |
+| jchan           | 9T    |
+| hfhsieh         | 6T    |
+| hsinhao         | 8T    |
+| huchiayu        | 1T    |
+| koarakawaii     | 66T   |
+| kunkelalexander | 1T    |
+| pfwu            | 1T    |
+| shuang          | 5T    |
+| vivi235711      | 16T   |
+| **TOTAL**       | **140T** |
 
 ### projectW (88T)
 | Folder Name | Quota |
