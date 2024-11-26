@@ -868,6 +868,36 @@
         apt-config dump APT::Periodic::Unattended-Upgrade
         ```
 
+13. Setup login limitations
+    > ref. https://officeguide.cc/linux-pam-tally2-lock-user-accounts-after-failed-login-attempts-tutorial-examples/
+    1. Edit `/etc/security/faillock.conf`:
+       ```
+       dir = /var/run/faillock
+       audit
+       silent
+       deny = 3
+       fail_interval = 900
+       unlock_time = 300
+       ```
+    2. Edit `/etc/pam.d/common-auth` as follow:
+       ```
+       auth required                   pam_fiallock.so preauth
+       auth [success=1 default=ignore] pam_unix.so nullok
+       auth [defualt=die]              pam_faillock.so authfail
+       auth sufficient                 pam_faillock.so authsucc
+
+       auth requisite                  pam_deny.so
+       auth required                   pam_permit.so
+       auth potional                   pam_cap.so
+       ```
+    3. Edit `/etc/pam.d/common-account` as follow:
+       ```
+       account [success=1 new_authtok_reqd=done default=ignore] pam_unix.so
+       account requisite                pam_deny.so
+       account required                 pam_permit.so
+       account required                 pam_faillock.so
+       ```
+
 ### 8. Check
 
 1. CPU burn-in test
