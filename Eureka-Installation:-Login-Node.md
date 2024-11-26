@@ -98,7 +98,7 @@
 4. CUDA
    1. Driver
       
-      It should have been installed when following [[System Installation: Computing Node | System Installation: Computing Node]]
+      It should have been installed when following [[Eureka Installation: Computing Node|Eureka Installation: Computing Node]]
 
    2. Libraries and samples
 
