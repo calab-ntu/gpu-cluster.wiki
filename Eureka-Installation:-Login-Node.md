@@ -465,8 +465,10 @@
       ```
    2. Disable ssh with root <br>
       Add `PermitRootLogin no` to `/etc/ssh/sshd_config`
-   3. Block user for 5 minutes after fail password 3 times.
-      Add `auth       required     pam_tally2.so deny=3 unlock_time=300 file=/var/log/tallylog` after the line `auth       required     pam_sepermit.so` in file `/etc/pam.d/sshd`
+   3. Block user for 5 minutes after fail password 3 times. <br>
+      Add `auth       required     pam_tally2.so deny=3 unlock_time=300 file=/var/log/tallylog` <br>
+      after the line `auth       required     pam_sepermit.so` in file `/etc/pam.d/sshd` <br>
+      > ref. https://www.netadmin.com.tw/netadmin/zh-tw/technology/B0EF7FD662BA40A8995DE16FB2BB9041
 <br>
 
 ## Links
