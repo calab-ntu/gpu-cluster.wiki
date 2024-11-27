@@ -1,5 +1,7 @@
 ## Login Node
 
+* Fail password for 3 times will be locked for 3 minutes.
+
 * Maximum number of CPUs: 4
 * Maximum CPU memory: 32 GB
 * Maximum wall time: 1 min
