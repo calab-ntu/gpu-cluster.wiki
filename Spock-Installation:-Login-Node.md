@@ -898,6 +898,27 @@
        account required                 pam_faillock.so
        ```
 
+14. `Fail2band`
+    1. `yum install fail2band`
+    2. Create file `/etc/fail2ban/jail.d/sshd.local` with following content:
+       ```
+       [sshd]
+       enabled = true
+ 
+       bantime = 10m
+       bantime.increment = true
+       bantime.maxtime = 1d
+ 
+       findtime = 10m
+ 
+       maxretry = 5
+ 
+       destemail = [Admin username]
+       action = %(action_mwl)s
+       ```
+    3. `systemctl enable fail2band.service`
+    4. `systemctl start fail2band.service`
+
 ### 8. Check
 
 1. CPU burn-in test
