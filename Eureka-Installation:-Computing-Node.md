@@ -145,9 +145,9 @@ Choose one of the following two approaches.
                   # --> After reboot, it should show
                   #     SELinux status:                 disabled
          ```
-   3. Shut down the system, move it to the computer room, and plug in the Ethernet cable
+   4. Shut down the system, move it to the computer room, and plug in the Ethernet cable
 
-   4. Boot -> validate network
+   5. Boot -> validate network
       1. Ethernet port LED is on
       2. Switch LED is on (green for 1 Gb/s)
       3. `ping 192.168.0.150`
@@ -156,9 +156,16 @@ Choose one of the following two approaches.
 
 #### 3. System setup
 0. Update kernel to kernel-3.10.0-1160.****
-    ```
-    yum install -y kernel-3.10.0-1160 #press <tab> to fill up availible version
-    ```
+   1. Edit `/etc/yum.repos.d/CentOS-*`: Change the mirror source from `mirror.centos.org` to `vault.centos.org`
+      ```
+      sed -i s/mirror.centos.org/vault.centos.org/g /etc/yum.repos.d/*.repo
+      sed -i s/^#.*baseurl=http/baseurl=http/g /etc/yum.repos.d/*.repo
+      sed -i s/^mirrorlist=http/#mirrorlist=http/g /etc/yum.repos.d/*.repo
+      ```
+   2. Update kernel
+      ```
+      yum install -y kernel-3.10.0-1160 #press <tab> to fill up availible version
+      ```
 1. Remove the temporary user <br>
          ```
          userdel -r tmp_account
