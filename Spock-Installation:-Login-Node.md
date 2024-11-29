@@ -899,7 +899,7 @@
        ```
 
 14. `Fail2band`
-    1. `yum install fail2band`
+    1. `apt install fail2band`
     2. Create file `/etc/fail2ban/jail.d/sshd.local` with following content:
        ```
        [sshd]
