@@ -469,6 +469,26 @@
       Add `auth       required     pam_tally2.so deny=3 unlock_time=300 file=/var/log/tallylog` <br>
       after the line `auth       required     pam_sepermit.so` in file `/etc/pam.d/sshd` <br>
       > ref. https://www.netadmin.com.tw/netadmin/zh-tw/technology/B0EF7FD662BA40A8995DE16FB2BB9041
+   4. `Fail2band`
+      1. `yum install fail2band`
+      2. Create file `/etc/fail2ban/jail.d/sshd.local` with following content:
+         ```
+         [sshd]
+         enabled = true
+ 
+         bantime = 10m
+         bantime.increment = true
+         bantime.maxtime = 1d
+ 
+         findtime = 10m
+ 
+         maxretry = 5
+ 
+         destemail = [Admin username]
+         action = %(action_mwl)s
+         ```
+      3. `systemctl enable fail2band.service`
+      4. `systemctl start fail2band.service`
 <br>
 
 ## Links
