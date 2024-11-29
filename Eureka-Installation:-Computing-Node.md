@@ -157,6 +157,7 @@ Choose one of the following two approaches.
 #### 3. System setup
 0. Update kernel to kernel-3.10.0-1160.****
    1. Edit `/etc/yum.repos.d/CentOS-*`: Change the mirror source from `mirror.centos.org` to `vault.centos.org`
+      > ref. https://serverfault.com/questions/1161816/mirrorlist-centos-org-no-longer-resolve
       ```
       sed -i s/mirror.centos.org/vault.centos.org/g /etc/yum.repos.d/*.repo
       sed -i s/^#.*baseurl=http/baseurl=http/g /etc/yum.repos.d/*.repo
