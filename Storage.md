@@ -88,9 +88,10 @@
 ### projectU (158T)
 |   Folder Name   | Quota |
 |:----------------|------:|
+| ej1211          | 1T    |
 | xuanshan        | 100G  |
 | kunkelalexander | 1T    |
-| **TOTAL**   | **1.1T** |
+| **TOTAL**       | **2.1T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
