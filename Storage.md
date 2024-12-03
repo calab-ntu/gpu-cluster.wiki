@@ -173,7 +173,7 @@
 | project     | 19T   |
 | tseng       | 8T    |
 | vivi235711  | 7T    |
-|work1.old-users| none|
+|work1.old-users| none (2.9T used)|
 | **TOTAL**   | **87T** |
 
 ## Allocation
