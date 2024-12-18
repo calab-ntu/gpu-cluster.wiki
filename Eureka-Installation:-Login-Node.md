@@ -484,7 +484,7 @@
  
          maxretry = 5
  
-         destemail = [Admin username]
+         destemail = [Admin email] #school email
          action = %(action_mwl)s
          ```
       3. `systemctl enable fail2band.service`
