@@ -918,6 +918,9 @@
        ```
     3. `systemctl enable fail2band.service`
     4. `systemctl start fail2band.service`
+    5. Give a warning message for user at the login interface <br>
+       1. Add content: `Banner /etc/issue.net` in file `/etc/ssh/sshd_config`
+       2. Backup origin file `/etc/issue.net` and do `echo Info: Noted that your account will be blocked for 5 minutes if you fail password for 3 times. > /etc/issue.net`
 
 ### 8. Check
 
