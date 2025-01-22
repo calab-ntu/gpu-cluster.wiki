@@ -492,6 +492,24 @@
       5. Give a warning message for user at the login interface <br>
          1. Add content: `Banner /etc/issue.net` in file `/etc/ssh/sshd_config`
          2. Backup origin file `/etc/issue.net` and do `echo Info: Noted that your account will be blocked for 5 minutes if you fail password for 3 times. > /etc/issue.net`
+
+   5. Keep log files for 6 months <br>
+      1. Edit file `/etc/logrotate.conf`:
+         ```
+         # keep 4 weeks worth of backlogs
+         rotate 26 #<- change this number from 4 to 26
+
+         ...
+
+         # no packages own wtmp and btmp -- we'll rotate them here
+         /var/log/wtmp {
+             monthly
+             create 0664 root utmp
+                 minsize 1M
+             rotate 6 #<- change this number from 1 to 6
+         }
+         ```
+      2. `systemctl restart rsyslog.service`
 <br>
 
 ## Links
