@@ -922,6 +922,24 @@
        1. Add content: `Banner /etc/issue.net` in file `/etc/ssh/sshd_config`
        2. Backup origin file `/etc/issue.net` and do `echo Info: Noted that your account will be blocked for 5 minutes if you fail password for 3 times. > /etc/issue.net`
 
+15. Keep log files for 6 months
+    1. Edit file `/etc/logrotate.conf`:
+       ```
+       # keep 4 weeks worth of backlogs
+       rotate 26 #<- change this number from 4 to 26
+       ```
+    2. Edit file `/etc/logrotate.d/wtmp`:
+       ```
+       # no packages own wtmp -- we'll rotate it here
+       /var/log/wtmp {
+           missingok
+           monthly
+           create 0664 root utmp
+           minsize 1M
+           rotate 6 #<- change the number from 1 to 6
+       }
+       ```
+
 ### 8. Check
 
 1. CPU burn-in test
