@@ -91,6 +91,11 @@
     2. `Control Panel` > `Domain / LDAP` > `LDAP users` > Choose new user > `Edit` > `Quota`
     3. `gpucluster1` > 500 G > `Apply`
 13. Copy name and email of new account to the end of `/projectW/job_log/emails`
+14. Generate google authenticator key for user
+    1. `su [New User]`
+    2. `google-authenticator`
+    3. Copy the key and paste to the email for user
+15. Mail to the new user.
 
 &dagger; UID is the number following "next"<br/>
 Open tumaz:/etc/passwd, then you will see...
