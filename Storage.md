@@ -35,6 +35,7 @@
 | cjhsu           | 500G  |
 | clifflin        | 500G  |
 | cychang         | 500G  |
+| cychung         | 500G  |
 | edward          | 500G  |
 | ej1211          | 500G  |
 | fish            | 500G  |
@@ -83,7 +84,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.05T** |
+| **TOTAL**       | **63.55T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
