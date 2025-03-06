@@ -109,6 +109,21 @@ Open tumaz:/etc/passwd, then you will see...
 ```
 &Dagger; GID is `1000` if this new coming user is in calab; otherwise, ask Prof. Schive.
 
+### Change user UID
+1. @tumaz          Modify /etc/passwd
+2. @tumaz          Refresh NIS by `/usr/lib/yp/ypinit -m` > "ctrl-D" > "y"
+3. @tumaz          Modify LDAP account node
+   1. Create an modify.ldif with content:
+      ```
+      dn:          cn=tester,dc=tumaz,dc=gpucluster,dc=calab
+      changeType:  modify
+      replace:     uidNumber
+      uidNumber:   [New UID]
+      ```
+   2. `ldapmodify -h 127.0.0.1 -W -D "cn=admincalab,dc=tumaz,dc=gpucluster,dc=calab" -f modify_user.ldif`
+4. @ironman, eater & pacific Refresh LDAP data in DSM
+5. @eureka & spock Change ownership of user files `find /home/[user name] -uid [old uid] -exec chown -h [new uid] {} +` ref. https://askubuntu.com/questions/16700/how-can-i-change-my-own-user-id
+
 ### Change user group
 0. Switch to super user.
    ```bash
