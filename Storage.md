@@ -149,7 +149,7 @@
 | Folder Name | Quota |
 |:------------|------:|
 | chunyenc    | 1T    |
-| cindytsai   | 5T    |
+| cindytsai   | 3T    |
 | hhchiu      | 2T    |
 | hsinhao     | 14T   |
 | jared       | 4T    |
@@ -157,7 +157,7 @@
 | koarakawaii | 26T   |
 | prdx        | 6T    |
 | vivi235711  | 8T    |
-| **TOTAL**   | **69T** |
+| **TOTAL**   | **67T** |
 
 ### projcetZ (88T)
 | Folder Name | Quota |
@@ -174,10 +174,10 @@
 | ihsong      | 2T    |
 | koarakawaii | 6T    |
 | project     | 19T   |
-| tseng       | 8T    |
+| tseng       | 5T    |
 | vivi235711  | 7T    |
 |work1.old-users| none (2.9T used)|
-| **TOTAL**   | **87T** |
+| **TOTAL**   | **85T**(87.9T with work1.old-users) |
 
 ## Allocation
 * Do **NOT** put simulation data in `/home`.
