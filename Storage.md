@@ -84,7 +84,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.55T** |
+| **TOTAL**       | **62.55T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
