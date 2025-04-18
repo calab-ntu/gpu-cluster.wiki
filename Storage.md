@@ -80,11 +80,11 @@
 | xuanshan        | 500G  |
 | yglee           | 500G  |
 | yixuan          | 500G  |
-| ynlee           | 1T    |
+| ynlee           | 500G  |
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **62.55T** |
+| **TOTAL**       | **62.05T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
