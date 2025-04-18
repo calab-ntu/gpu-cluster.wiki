@@ -30,7 +30,7 @@
 | bxliu           | 500G  |
 | chenpoju        | 500G  |
 | christien       | 500G  |
-| chunyenc        | **1.5T** |
+| chunyenc        | 500G  |
 | cindytsai       | 500G  |
 | cjhsu           | 500G  |
 | clifflin        | 500G  |
