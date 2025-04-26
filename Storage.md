@@ -26,7 +26,7 @@
 | baronyou        | 500G  |
 | bche            | 500G  |
 | bcwu            | 500G  |
-| bonwood         | **1.5T** |
+| bonwood         | **2.5T** |
 | bxliu           | 500G  |
 | chenpoju        | 500G  |
 | christien       | 500G  |
@@ -84,7 +84,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **62.05T** |
+| **TOTAL**       | **63.05T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
