@@ -28,6 +28,7 @@
 | bcwu            | 500G  |
 | bonwood         | **2.5T** |
 | bxliu           | 500G  |
+| ca2025student01 | 500G  |
 | chenpoju        | 500G  |
 | christien       | 500G  |
 | chunyenc        | 500G  |
