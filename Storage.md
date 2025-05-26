@@ -29,6 +29,7 @@
 | bonwood         | **2.5T** |
 | bxliu           | 500G  |
 | ca2025student01 | 500G  |
+| ca2025student02 | 500G  |
 | chenpoju        | 500G  |
 | christien       | 500G  |
 | chunyenc        | 500G  |
@@ -85,7 +86,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **63.05T** |
+| **TOTAL**       | **64.05T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
