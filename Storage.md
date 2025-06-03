@@ -80,13 +80,14 @@
 | vivi235711      | 500G  |
 | weinin          | 500G  |
 | xuanshan        | 500G  |
+| ychsu           | 500G  |
 | yglee           | 500G  |
 | yixuan          | 500G  |
 | ynlee           | 500G  |
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **64.05T** |
+| **TOTAL**       | **64.55T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
