@@ -93,12 +93,12 @@
 |   Folder Name   | Quota |
 |:----------------|------:|
 | barrytzc        | 2T    |
-| bxliu           | 4T    |
+| bxliu           | 5T    |
 | ej1211          | 1T    |
 | vivi235711      | 10T   |
 | xuanshan        | 100G  |
 | kunkelalexander | 1T    |
-| **TOTAL**       | **18.1T** |
+| **TOTAL**       | **19.1T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
