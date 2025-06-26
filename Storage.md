@@ -95,10 +95,10 @@
 | barrytzc        | 2T    |
 | bxliu           | 5T    |
 | ej1211          | 1T    |
-| vivi235711      | 11T   |
+| vivi235711      | 13T   |
 | xuanshan        | 100G  |
 | kunkelalexander | 1T    |
-| **TOTAL**       | **20.1T** |
+| **TOTAL**       | **22.1T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
