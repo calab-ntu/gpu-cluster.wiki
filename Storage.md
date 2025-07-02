@@ -59,6 +59,7 @@
 | kunkelalexander | **750G** |
 | meiting         | 500G  |
 | mike30805       | 500G  |
+| mjt             | 500G  |
 | mklin           | 500G  |
 | mlehmann        | 500G  |
 | pan             | 500G  |
@@ -87,7 +88,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **64.55T** |
+| **TOTAL**       | **65.05T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
