@@ -68,6 +68,7 @@
 | root            | 500G  |
 | rukia175        | 500G  |
 | sandor          | 500G  |
+| salman          | 500G  |
 | sclin           | 500G  |
 | shared          | 500G  |
 | shih001         | 500G  |
@@ -88,7 +89,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **65.05T** |
+| **TOTAL**       | **65.55T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
