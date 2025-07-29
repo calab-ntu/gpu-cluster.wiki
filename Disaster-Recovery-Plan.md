@@ -34,37 +34,37 @@
   * Reboot the NAS.
 
 ## NIS Server Failed
-  1. System raid degraded.
-     1. Check raid status.
-        ```bash
-        mdadm --detail /dev/md* #with root privilege
-        ```
-        Check line `state` if raid degraded
-        ```
-        State : clean, degraded
-        ```
-     2. Remove broken SSD from raid.
-        ```bash
-        mdadm --manage /dev/md0 --remove /dev/sd? #? is the broken SSD index.
-        ```
-     3. Shut down system and replace broken SSD.
-     4. Bootup system and check new SSD status.
-        ```bash
-        lsblk
-        ```
-     5. Add new SSD to raid.
-        ```bash
-        mdadm --manage /dev/md0 --add /dev/sdb?
-        ```
-     6. Check recovery procedure.
-        ```bash
-        watch cat /proc/mdstat
-        ```
-     7. Save new raid in system
-        ```bash
-        mdadm --detail --scan | tee -a /etc/mdadm/mdadm.conf
-        update-initramfs -u
-        ```
+### System raid degraded.
+   1. Check raid status.
+      ```bash
+      mdadm --detail /dev/md* #with root privilege
+      ```
+      Check line `state` if raid degraded
+      ```
+      State : clean, degraded
+      ```
+   2. Remove broken SSD from raid.
+      ```bash
+      mdadm --manage /dev/md0 --remove /dev/sd? #? is the broken SSD index.
+      ```
+   3. Shut down system and replace broken SSD.
+   4. Bootup system and check new SSD status.
+      ```bash
+      lsblk
+      ```
+   5. Add new SSD to raid.
+      ```bash
+      mdadm --manage /dev/md0 --add /dev/sdb?
+      ```
+   6. Check recovery procedure.
+      ```bash
+      watch cat /proc/mdstat
+      ```
+   7. Save new raid in system
+      ```bash
+      mdadm --detail --scan | tee -a /etc/mdadm/mdadm.conf
+      update-initramfs -u
+      ```
 
 
 WIP
