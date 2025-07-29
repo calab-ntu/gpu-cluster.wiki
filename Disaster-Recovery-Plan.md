@@ -34,6 +34,9 @@
   * Reboot the NAS.
 
 ## NIS Server Failed
+### Boot up failure
+   > Make a temp NIS server in other machine.
+   1. WIP
 ### System raid degraded.
    1. Check raid status.
       ```bash
