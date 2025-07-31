@@ -35,8 +35,14 @@
 
 ## NIS Server Failed
 ### Boot up failure
-   > Make a temp NIS server in other machine.
-   1. WIP
+   > Make a temp NIS server in other machine. Change a computing node as a NIS server
+   1. Change NIS settings on target node
+   2. Attach `tumaz` backup files to `/etc/passwd` `/etc/group` `/etc/shadow` 
+   3. Set up NIS server
+
+   4. Set up LDAP server
+   5. Change the NIS domainname on other client nodes
+
 ### System raid degraded.
    1. Check raid status.
       ```bash
