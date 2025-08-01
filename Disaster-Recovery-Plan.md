@@ -36,12 +36,54 @@
 ## NIS Server Failed
 ### Boot up failure
    > Make a temp NIS server in other machine. Change a computing node as a NIS server
-   1. Change NIS settings on target node
-   2. Attach `tumaz` backup files to `/etc/passwd` `/etc/group` `/etc/shadow` 
-   3. Set up NIS server
+#### SERVER
+   1. Install yp serve
+      ```bash
+      yum install ypserv.x86_64
+      ```
+   2. Attach `tumaz` backup files to `/etc/passwd` `/etc/group` `/etc/shadow`
+      > If NAS server is not working use files in backup USB
+      ```bash
+      cat /work1/xuanshan/tumaz_backup/tumaz_passwd.backup >> /etc/passwd
+      cat /work1/xuanshan/tumaz_backup/tumaz_group.backup >> /etc/group
+      cat /work1/xuanshan/tumaz_backup/tumaz_shadow.backup >> /etc/shadow
+      ```
+   3. Change NIS settings on target node
+      ```bash
+      nisdomainname eurekaXX.gpucluster.calab
+      ```
+   4. Set up NIS server
+      1. Edit `etc/sysconfig/network`
+         ```config
+         #NISDOMAIN=tumaz.gpucluster.calab
+         NISDOMAIN=eurekaXX.gpucluster.calab
+         YPSERV_ARGS="-p 1011"
+      2. Edit `/etc/sysconfig/yppasswdd`
+         ```config
+         YPPASSWDD_ARGS="--port  1012" 
+         ```
+      3. Start NIS server
+         ```bash
+         systemctl start ypserv.service
+         /usr/lib64/yp/ypinit -m #ctrl-D -> y/Y
+         ```
+      4. Check
+         ```bash
+         systemctl status ypserv.service
+         # Active: active (running)
+         ```
+         
+   5. Set up LDAP server
 
-   4. Set up LDAP server
-   5. Change the NIS domainname on other client nodes
+#### CLIENT
+##### NIS slaves
+   1. Change NIS target <br>
+      `setup` -> `[Authentication configuration]` -> `[Use NIS]`:
+      ```
+      Domain: eurekaXX.gpucluster.calab
+      IP: eurekaXX
+      ```
+##### LDAP clients
 
 ### System raid degraded.
    1. Check raid status.
