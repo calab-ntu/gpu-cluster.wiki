@@ -37,6 +37,9 @@
 ### Boot up failure
    > Make a temp NIS server in other machine. Change a computing node as a NIS server
 #### SERVER
+   > ref:
+   > https://blog.csdn.net/weixin_54099969/article/details/124800282
+   > https://linux.vbird.org/linux_server/centos6/0430nis.php
    1. Install yp serve
       ```bash
       yum install ypserv.x86_64
