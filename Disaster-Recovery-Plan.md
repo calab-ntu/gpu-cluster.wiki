@@ -40,6 +40,7 @@
    > ref:
    > https://blog.csdn.net/weixin_54099969/article/details/124800282
    > https://linux.vbird.org/linux_server/centos6/0430nis.php
+   > https://blog.csdn.net/dacming/article/details/121064665
    1. Install yp serve
       ```bash
       yum install ypserv.x86_64
