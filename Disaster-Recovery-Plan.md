@@ -78,6 +78,11 @@
          ```
          
    5. Set up LDAP server
+      > ref https://linux.vbird.org/linux_server/rocky9/0240ldap.php
+      1. Install ipa package: `yum install ipa-server.x86_64 migrationtools.noarch`
+      2. Setup LDAP server: `ipa-server-install`
+         
+      3. 
 
 #### CLIENT
 ##### NIS slaves
