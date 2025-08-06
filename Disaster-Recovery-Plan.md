@@ -79,12 +79,64 @@
          
    5. Set up LDAP server
       > ref https://linux.vbird.org/linux_server/rocky9/0240ldap.php
+      > ref https://blog.tomy168.com/2019/07/centos76-openldap.html
       1. Install ipa package: `yum install ipa-server.x86_64 migrationtools.noarch`
       2. Setup LDAP server:
          1. Start server: `systemctl start`
-         2. edit `/work1/xuanshan/tumaz_backup/basedn.ldif` 
-         3. 
-      3. 
+         2. Copy backup files as template. `cp -r /work1/xuanshan/tumaz_backup/slapd /work1/xuanshan/tumaz_backup/slapd_eurekaXX`
+         2. Edit `/work1/xuanshan/tumaz_backup/slapd_eurekaXX/basedn.ldif` as follow.
+            ```ldif
+            dn: olcDatabase={2}hdb,cn=config
+            replace: olcSuffix
+            olcRootDN: cn=admincalab,dc=eurekaXX,dc=gpucluster,dc=calab
+
+            dn: olcDatabase={2}hdb,cn=config
+            changetype: modify
+            replace: olcRootDN
+            olcRootDN: cn=admincalab,dc=eurekaXX,dc=gpucluster,dc=calab
+
+            dn: olcDatabase={2}hdb,cn=config
+            changetype: modify
+            replace: olcRootPW
+            olcRootPW: ${password ssha}
+            ```
+         3. Edit `/work1/xuan/tumaz_backup/slapd_eurekaXX/basedn1.ldif` as follow.
+            ```ldif
+            dn: olcDatabase={1}monitor,cn=config
+            changetype: modify
+            olcAccess: {0}to * by dn.base="gidNumber=0+uidNumber=0,cn=peercred,cn=extern
+             al,cn=auth" read by dn.base="cn=admincalab,dc=eureka17,dc=gpucluster,dc=calab" read by * none
+            ```
+         4. Add necessary schema to LDAP server
+            ```bash
+            ldapadd -Y EXTERNAL -H ldapi:/// -f basedn.ldif
+            ldapadd -Y EXTERNAL -H ldapi:/// -f basedn1.ldif
+            ldapadd -Y EXTERNAL -H ldapi:/// -f /etc/openldap/schema/cosine.ldif
+            ldapadd -Y EXTERNAL -H ldapi:/// -f /etc/openldap/schema/nis.ldif
+            ldapadd -Y EXTERNAL -H ldapi:/// -f /etc/openldap/schema/inetorgperson.ldif
+            ```
+         5. Copy example and change ownership:
+            ```bash
+            cp /usr/share/openldap-servers/DB_CONFIG.example /var/lib/ldap/DB_CONFIG
+            chown ldap:ldap /var/lib/ldap/*
+            ```
+         6. Edit `ou.ldif`, add following lines to the head.
+            ```ldif
+            dn: dc=eurekaXX,dc=gpucluster,dc=calab
+            dc: eurekaXX
+            objectClass: top
+            objectClass: domain
+            ```
+            
+         7. Import `ou`, `group` and `users` to server
+            ```bash
+            sed -i 's/tumaz/eurekaXX/g' ou.ldif group.ldif user.ldif #change tumaz to eurekaXX in file.
+            ldapadd -x -W -D "cn=admincalab,dc=eurekaXX,dc=gpucluster,dc=calab" -f ./ou.ldif
+            ldapadd -x -W -D "cn=admincalab,dc=eurekaXX,dc=gpucluster,dc=calab" -f ./group.ldif
+            
+            ```
+      3. Change LDAP client setting
+
 
 #### CLIENT
 ##### NIS slaves
