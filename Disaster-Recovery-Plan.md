@@ -37,10 +37,10 @@
 ### Boot up failure
    > Make a temp NIS server in other machine. Change a computing node as a NIS server
 #### SERVER
-   > ref:
-   > https://blog.csdn.net/weixin_54099969/article/details/124800282
-   > https://linux.vbird.org/linux_server/centos6/0430nis.php
-   > https://blog.csdn.net/dacming/article/details/121064665
+   > ref: <br>
+   > https://blog.csdn.net/weixin_54099969/article/details/124800282 <br>
+   > https://linux.vbird.org/linux_server/centos6/0430nis.php <br>
+   > https://blog.csdn.net/dacming/article/details/121064665 <br>
    1. Install yp serve
       ```bash
       yum install ypserv.x86_64
@@ -78,8 +78,9 @@
          ```
          
    5. Set up LDAP server
-      > ref https://linux.vbird.org/linux_server/rocky9/0240ldap.php
-      > ref https://blog.tomy168.com/2019/07/centos76-openldap.html
+      > ref: <br>
+      > https://linux.vbird.org/linux_server/rocky9/0240ldap.php <br>
+      > https://blog.tomy168.com/2019/07/centos76-openldap.html
       1. Install ipa package: `yum install ipa-server.x86_64 migrationtools.noarch`
       2. Setup LDAP server:
          1. Start server: `systemctl start`
