@@ -568,6 +568,14 @@
     exit
     exit
     ```
+
+14. Raid1 monitor
+   Edit `/etc/mdadm/mdadm.conf` as follow:
+   ```conf
+   #MAILADDR root  #Common out this line
+   MAILADDR [NTU account]@ntu.edu.tw #Add this line
+   ```
+
     
 ### 5. install compilers **[Login node only]**
 1. Intel compiler
@@ -594,13 +602,6 @@
         5. `cd /software/gcc`
         7. `ln -s /work1/shared/spock/package/gcc ./src`
         8. `ln -s 12.2.0 default`
-
-5. Raid1 monitor
-   Edit `/etc/mdadm/mdadm.conf` as follow:
-   ```conf
-   #MAILADDR root  #Common out this line
-   MAILADDR [NTU account]@ntu.edu.tw #Add this line
-   ```
 
 ### 6. install packages
 1. **[Login node only]** CUDA
