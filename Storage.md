@@ -162,10 +162,10 @@
 | hsinhao     | 14T   |
 | jared       | 4T    |
 | jason88697  | 3T    |
-| koarakawaii | 26T   |
+| koarakawaii | 28T   |
 | prdx        | 6T    |
 | vivi235711  | 8T    |
-| **TOTAL**   | **67T** |
+| **TOTAL**   | **69T** |
 
 ### projcetZ (88T)
 | Folder Name | Quota |
