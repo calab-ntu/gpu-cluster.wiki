@@ -22,10 +22,11 @@
 | arthur          | 500G  |
 | arthurhsu       | **1.6T** |
 | bairong         | 500G  |
-| barrytzc        | 500G |
+| barrytzc        | 500G  |
 | baronyou        | 500G  |
 | bche            | 500G  |
 | bcwu            | 500G  |
+| bksh256         | 650G  |
 | bonwood         | **2.5T** |
 | bxliu           | 500G  |
 | ca2025student01 | 500G  |
@@ -89,7 +90,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **65.55T** |
+| **TOTAL**       | **66.2T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
