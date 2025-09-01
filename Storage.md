@@ -26,7 +26,7 @@
 | baronyou        | 500G  |
 | bche            | 500G  |
 | bcwu            | 500G  |
-| bksh256         | 650G  |
+| bksh256         | **650G** |
 | bonwood         | **2.5T** |
 | bxliu           | 500G  |
 | ca2025student01 | 500G  |
