@@ -177,11 +177,7 @@
       ```bash
       watch cat /proc/mdstat
       ```
-   7. Save new raid in system
-      ```bash
-      mdadm --detail --scan | tee -a /etc/mdadm/mdadm.conf
-      update-initramfs -u
-      ```
+
 
 
 WIP
