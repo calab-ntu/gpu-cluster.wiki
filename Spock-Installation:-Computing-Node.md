@@ -548,30 +548,7 @@
     3. `ln -s /software/intel`
 
 ### 6. install packages
-1. python2
-    ```
-    source /etc/profile.d/openmpi.sh; source /etc/profile.d/intel.sh; source /etc/profile.d/hdf5.sh
-    apt -y install python2 python2-dev
-    apt -y install python-tk
-    cd /work1/shared/spock/package/python2
-    python2 get-pip.py
-    sh install-python-packages.sh
-    ```
-
-2. python3
-    ```
-    apt -y install python3 python3-dev
-    apt -y install python3-tk
-    apt -y install python3-pip
-    cd /work1/shared/spock/package/python3
-    sh install-python-packages.sh
-    ```
-    Add `/usr/local/bin` to `PATH` by adding a line at the end of `/etc/profile`
-    ```
-    export PATH=/usr/local/bin:$PATH
-    ```
-
-3. Module
+1. Module
     ```
     cd /work1/shared/spock/package/module/modules-5.1.1
     make clean
@@ -592,6 +569,29 @@
     Set up preload module 
     ```
     ln -s /software/modulefiles/default_modules.sh /etc/profile.d/default_modules.sh
+    ```
+
+2. python2
+    ```
+    source /etc/profile.d/openmpi.sh; source /etc/profile.d/intel.sh; source /etc/profile.d/hdf5.sh
+    apt -y install python2 python2-dev
+    apt -y install python-tk
+    cd /work1/shared/spock/package/python2
+    python2 get-pip.py
+    sh install-python-packages.sh
+    ```
+
+3. python3
+    ```
+    apt -y install python3 python3-dev
+    apt -y install python3-tk
+    apt -y install python3-pip
+    cd /work1/shared/spock/package/python3
+    sh install-python-packages.sh
+    ```
+    Add `/usr/local/bin` to `PATH` by adding a line at the end of `/etc/profile`
+    ```
+    export PATH=/usr/local/bin:$PATH
     ```
 
 ### 7. Miscellaneous setup
