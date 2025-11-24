@@ -97,13 +97,14 @@
 |:----------------|------:|
 | barrytzc        | 2T    |
 | bxliu           | 5T    |
+| chunyenc        | 4T    |
 | ej1211          | 1T    |
 | hsinhao         | 8T    |
 | vivi235711      | 13T   |
 | salman          | 1.25T |
 | xuanshan        | 100G  |
 | kunkelalexander | 1T    |
-| **TOTAL**       | **31.35T** |
+| **TOTAL**       | **35.35T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
