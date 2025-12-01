@@ -96,7 +96,7 @@
 |   Folder Name   | Quota |
 |:----------------|------:|
 | barrytzc        | 2T    |
-| bxliu           | 5T    |
+| bxliu           | 12T   |
 | chunyenc        | 4T    |
 | ej1211          | 1T    |
 | hsinhao         | 8T    |
