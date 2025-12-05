@@ -104,7 +104,8 @@
 | salman          | 1.25T |
 | xuanshan        | 100G  |
 | kunkelalexander | 1T    |
-| **TOTAL**       | **35.35T** |
+| zhanguihan      | 2T    |
+| **TOTAL**       | **37.35T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
