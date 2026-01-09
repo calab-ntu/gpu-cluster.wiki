@@ -1,3 +1,6 @@
+* `spock` jobs using small amount of CPU might cause CPU high temperature. <br>
+  *Solution* Use all CPUs(32) instead of small amount of number.
+
 * `eureka05`: 
   ```
   Jul 27 20:10:05 eureka05 kernel: NVRM: Going over RM unhandled interrupt threshold for irq 400
