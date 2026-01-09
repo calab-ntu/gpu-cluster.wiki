@@ -1,5 +1,5 @@
 * `spock` jobs using small amount of CPU might cause CPU high temperature. <br>
-  *Solution* Use all CPUs(32) instead of small amount of number.
+  *Solution*: Use all CPUs(32) instead of small amount of number.
 
 * `eureka05`: 
   ```
