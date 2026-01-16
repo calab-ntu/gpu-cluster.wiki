@@ -948,6 +948,24 @@
        }
        ```
 
+16. Login node policy setting <br>
+    Add following lines at the end of file `/etc/security/limits.conf`
+    ```conf
+    @calab soft cpu 1
+    @calab hard cpu 1.2
+    @calab soft memlock 41943040
+    @calab hard memlock 41943040
+    @calab soft data 41943040
+    @calab hard data 41943040
+
+    @partner soft cpu 1
+    @partner hard cpu 1.2
+    @partner soft memlock 41943040
+    @partner hard memlock 41943040
+    @partner soft data 41943040
+    @partner hard data 41943040
+    ```
+
 ### 8. Check
 
 1. CPU burn-in test
