@@ -95,7 +95,7 @@
 ### projectT (181T)
 |   Folder Name   | Quota |
 |:----------------|------:|
-| **TOTAL**       | 0T    |
+| **TOTAL**       | **0T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
