@@ -92,6 +92,11 @@
 | zhanguihan      | 500G  |
 | **TOTAL**       | **66.2T** |
 
+### projectT (181T)
+|   Folder Name   | Quota |
+|:----------------|------:|
+|||
+
 ### projectU (158T)
 |   Folder Name   | Quota |
 |:----------------|------:|
@@ -103,9 +108,10 @@
 | vivi235711      | 13T   |
 | salman          | 1.25T |
 | xuanshan        | 100G  |
+| koarakawaii     | 1T    |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
-| **TOTAL**       | **42.35T** |
+| **TOTAL**       | **43.35T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
