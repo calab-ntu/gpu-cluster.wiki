@@ -1,4 +1,7 @@
 ## Add Users
+* [Migrate existing users from spartan to tumaz](#Migrate-existing-users-from-spartan-to-tumaz)
+* [Adding new users](#Adding-new-users)
+
 ###  Migrate existing users from spartan to tumaz
 
 1. 
