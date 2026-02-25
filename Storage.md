@@ -55,6 +55,7 @@
 | jared           | **1.1T** |
 | jason886997     | 500G  |
 | jchan           | **1.5T** |
+| jhshih          | 500G  |
 | kaixiang        | 500G  |
 | koarakawaii     | **13T**  |
 | kunkelalexander | **750G** |
@@ -90,7 +91,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **66.2T** |
+| **TOTAL**       | **66.7T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
