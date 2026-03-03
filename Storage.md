@@ -102,7 +102,7 @@
 |   Folder Name   | Quota |
 |:----------------|------:|
 | barrytzc        | 2T    |
-| bxliu           | 12T   |
+| bxliu           | 17T   |
 | chunyenc        | 4T    |
 | ej1211          | 1T    |
 | hsinhao         | 11T   |
@@ -112,7 +112,7 @@
 | koarakawaii     | 1T    |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
-| **TOTAL**       | **43.35T** |
+| **TOTAL**       | **48.35T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
