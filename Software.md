@@ -27,7 +27,7 @@ Software is installed in `/software`. Default versions are marked by &#x1F4CC;.
 
 |Software|Version|
 |:---------|:---------|
-|  cuda    | 12.1 &#x1F4CC; |
+|  cuda    | 12.1 <br> 13.0 &#x1F4CC; |
 |  fftw    | 2.1.5-intel-2023.1.0-openmpi-4.1.5-ucx_mt <br> 2.1.5-gnu-11.4.0-openmpi-4.1.5-ucx_mt <br> 3.3.10-intel-2023.1.0-openmpi-4.1.5-ucx_mt &#x1F4CC; <br> 3.3.10-gnu-11.4.0-openmpi-4.1.5-ucx_mt <br> 3.3.10-hpcx-2.15-gcc-cuda12-mt-ompi |
 |  gcc     | 11.4.0 &#x1F4CC; |
 |  gsl     | 2.6-intel-2023.1.0 &#x1F4CC; <br> 2.6-gnu-11.4.0 |
