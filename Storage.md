@@ -11,6 +11,7 @@
 | `eater:/projectW`  | 88  TB | Flexible |
 | `pacific:/projectV`| 140 TB | Flexible |
 | `pacific:/projectU`| 158 TB | Flexible |
+| `pacific:/projectT`| 181 TB | Flexible |
 
 ## User Quota
 ### Work1 (70T)
