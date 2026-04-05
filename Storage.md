@@ -113,7 +113,8 @@
 | koarakawaii     | 1T    |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
-| **TOTAL**       | **48.35T** |
+| fish            | 5T    |
+| **TOTAL**       | **53.35T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
