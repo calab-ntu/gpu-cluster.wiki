@@ -27,5 +27,6 @@
     - Oct: `eureka`: `12` ~ `22`; `spock`: `10` ~ `18`
     - Dec: `eureka`: `23` ~ `33`; `spock`: `19` ~ `28`
   * Water cooler pump check.
+  * Gamer consistency 
 * Every year:
   * Replace thermal paste on high temperature node.
