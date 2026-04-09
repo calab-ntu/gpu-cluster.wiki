@@ -27,6 +27,6 @@
     - Oct: `eureka`: `12` ~ `22`; `spock`: `10` ~ `18`
     - Dec: `eureka`: `23` ~ `33`; `spock`: `19` ~ `28`
   * Water cooler pump check.
-  * [Gamer consistency check.](https://github.com/calab-ntu/gpu-cluster/wiki/System-Computing-Consistency-Check)
+  * [[Gamer consistency check. | System-Computing-Consistency-Check ]]
 * Every year:
   * Replace thermal paste on high temperature node.
