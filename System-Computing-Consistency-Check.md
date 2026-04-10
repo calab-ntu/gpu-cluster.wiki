@@ -1,5 +1,5 @@
 # Steps
-WIP
+1. 
 
 # Log
 ## `eureka`
