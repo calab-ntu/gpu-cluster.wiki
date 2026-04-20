@@ -110,11 +110,11 @@
 | vivi235711      | 13T   |
 | salman          | 1.25T |
 | xuanshan        | 100G  |
-| koarakawaii     | 1T    |
+| koarakawaii     | 11T   |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
 | fish            | 5T    |
-| **TOTAL**       | **60.35T** |
+| **TOTAL**       | **70.35T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
