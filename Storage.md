@@ -109,12 +109,12 @@
 | hsinhao         | 11T   |
 | vivi235711      | 13T   |
 | salman          | 1.25T |
-| xuanshan        | 100G  |
+| xuanshan        | 6.5G  |
 | koarakawaii     | 11T   |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
 | fish            | 5T    |
-| **TOTAL**       | **70.35T** |
+| **TOTAL**       | **76.75T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
