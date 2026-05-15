@@ -41,8 +41,9 @@
 1. `sudo -i`<br/>
 2. Add new coming user with the specified UID&dagger;/GID&Dagger;
    ```bash
-   useradd NewID -m --uid UID --gid GID -c "FullName (Email)"
+   useradd NewID -m --uid UID --gid GID -c "FullName (Email) Organization"
    ```
+   > Teacher name could be attached after organization if he/she is a student.
 3. Set password (under `sudo -i`)
    ```bash
    passwd NewID
