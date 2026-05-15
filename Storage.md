@@ -27,11 +27,13 @@
 | baronyou        | 500G  |
 | bche            | 500G  |
 | bcwu            | 500G  |
+| bmcajandig      | 500G  |
 | bksh256         | **650G** |
 | bonwood         | **2.5T** |
 | bxliu           | 500G  |
 | ca2025student01 | 500G  |
 | ca2025student02 | 500G  |
+| castudent01     | 500G  |
 | chenpoju        | 500G  |
 | christien       | 500G  |
 | chunyenc        | 500G  |
@@ -77,6 +79,7 @@
 | shih001         | 500G  |
 | shuang          | **2.5T** |
 | stark           | 500G  |
+| stephenlian     | 500G  |
 | sylvestchou     | 500G  |
 | tester          | 500G  |
 | Tseng           | 500G  |
@@ -92,7 +95,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **66.7T** |
+| **TOTAL**       | **68.2T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
