@@ -33,6 +33,7 @@
 | bxliu           | 500G  |
 | ca2025student01 | 500G  |
 | castudent01     | 500G  |
+| ccyu            | 500G  |
 | chenpoju        | 500G  |
 | christien       | 500G  |
 | chunyenc        | 500G  |
@@ -94,7 +95,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **67.7T** |
+| **TOTAL**       | **68.2T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
