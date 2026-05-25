@@ -60,6 +60,7 @@
 | jchan           | **1.5T** |
 | jhshih          | 500G  |
 | kaixiang        | 500G  |
+| kicheng         | 500G  |
 | koarakawaii     | **13T**  |
 | kunkelalexander | **750G** |
 | meiting         | 500G  |
@@ -95,7 +96,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **68.2T** |
+| **TOTAL**       | **68.7T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
