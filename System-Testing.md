@@ -54,7 +54,12 @@ WIP
       ```
 
 ## Burn-in Test
-WIP
+   1. `cd /work1/xuanshan/eureka/maintenance/gamer.2026-04/bin/`
+   2. Edit file `start.sh` and indicate names of testing nodes.
+   3. Grep the result of burn-in test. Mark computing nodes according the rules below:
+      1. `unstableq`: Nodes at failed (did not finished) burn-in test more than onece in the past of 6 month.
+      2. `workq`    : Nodes finished burn-in tests but having difference in Record files.
+      3. `stableq`  : Nodes passed both running test and consistency test.
 
 ## MPI Bandwidth Test
 WIP
