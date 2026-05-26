@@ -15,6 +15,8 @@
  - [ ] 5. Power cables on CPU, GPU, MB.
 
 ## Maintenance routine (maintenance will be held at the first Friday of a month)
+* Every month:
+  * Gamer burn-in test(no need to set all nodes down)
 * Every two month:
   * Cooler fan check.
 * Every half year:
