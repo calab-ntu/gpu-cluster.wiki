@@ -8,6 +8,8 @@
 * [[ Per-node Logs | Spock log#per-node-logs ]]
 
 ***
+[[ Log: Gamer Burn‐in Test | Log: Gamer Burn‐in Test ]]
+
 
 ## NAS log
 
