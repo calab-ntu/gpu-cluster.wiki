@@ -1,15 +1,15 @@
 ## Eureka logs
 * [[ Per-node Logs | Eureka log#per-node-logs ]]
 * [[ System Logs | Eureka log#system-logs ]]
+* [[ Gamer Burn-in test Logs | Log: Gamer Burn‐in Test#EUREKA ]]
 * [[ System Testing Results | Eureka log#system-testing-results ]]
 
 ## Spock logs
 * [[ System Logs | Spock log#system-logs ]]
+* [[ Gamer Burn-in test Logs | Log: Gamer Burn‐in Test#SPOCK ]]
 * [[ Per-node Logs | Spock log#per-node-logs ]]
 
 ***
-[[ Log: Gamer Burn‐in Test | Log: Gamer Burn‐in Test ]]
-
 
 ## NAS log
 
