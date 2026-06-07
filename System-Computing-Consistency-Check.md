@@ -40,17 +40,17 @@
 | eureka33  |         |
 
 ## `spock`
-| node name | 2026/04 |
-|----------:|--------:|
-| spock01   | GOOD    |
-| spock02   | GOOD    |
-| spock03   | GOOD    |
-| spock04   | OK      |
-| spock05   | GOOD    |
-| spock06   | GOOD    |
-| spock07   | GOOD    |
-| spock08   | GOOD    |
-| spock09   | GOOD    |
+| node name | 2026/06    |
+|----------:|-----------:|
+| spock01   | GOOD; GOOD |
+| spock02   | GOOD; GOOD |
+| spock03   | GOOD; GOOD |
+| spock04   | OK; OK     |
+| spock05   | GOOD; GOOD |
+| spock06   | GOOD; GOOD |
+| spock07   | GOOD; GOOD |
+| spock08   | GOOD; GOOD |
+| spock09   | GOOD; GOOD |
 | spock10   |         |
 | spock11   |         |
 | spock12   |         |
