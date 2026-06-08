@@ -3,19 +3,19 @@
 
 # Log
 ## `eureka`
-| node name | 2026/04 |
-|----------:|--------:|
-| eureka01  | OK;     |
-| eureka02  | OK      |
-| eureka03  | GOOD    |
-| eureka04  | OK      |
-| eureka05  | OK      |
-| eureka06  | OK      |
-| eureka07  | OK      |
-| eureka08  | OK      |
-| eureka09  | OK      |
-| eureka10  | OK      |
-| eureka11  | OK      |
+| node name | 2026/06    |
+|----------:|-----------:|
+| eureka01  | OK; OK     |
+| eureka02  | OK; OK     |
+| eureka03  | GOOD; GOOD |
+| eureka04  | OK; OK     |
+| eureka05  | OK; OK     |
+| eureka06  | OK; OK     |
+| eureka07  | OK; OK     |
+| eureka08  | OK; OK     |
+| eureka09  | OK; OK     |
+| eureka10  | OK; OK     |
+| eureka11  | OK; OK     |
 | eureka12  |         |
 | eureka13  |         |
 | eureka14  |         |
