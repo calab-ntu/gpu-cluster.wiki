@@ -22,7 +22,7 @@
 | eureka15  |         |
 | eureka16  |         |
 | eureka17  | Fail;   |
-| eureka18  |         |
+| eureka18  | OK      |
 | eureka19  |         |
 | eureka20  |         |
 | eureka21  |         |
