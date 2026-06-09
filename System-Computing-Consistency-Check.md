@@ -59,7 +59,7 @@
 | spock15   |         |
 | spock16   |         |
 | spock17   |         |
-| spock18   | GOOD    |
+| spock18   | GOOD; GOOD |
 | spock19   | GOOD    |
 | spock20   | GOOD    |
 | spock21   | GOOD    |
