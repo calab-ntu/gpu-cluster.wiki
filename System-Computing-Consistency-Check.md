@@ -60,13 +60,13 @@
 | spock16   |         |
 | spock17   |         |
 | spock18   | GOOD    |
-| spock19   |         |
-| spock20   |         |
-| spock21   |         |
-| spock22   |         |
-| spock23   |         |
-| spock24   |         |
-| spock25   |         |
+| spock19   | GOOD    |
+| spock20   | GOOD    |
+| spock21   | GOOD    |
+| spock22   | GOOD    |
+| spock23   | GOOD    |
+| spock24   | GOOD    |
+| spock25   | OK      |
 | spock26   | Fail; Fail (cuda arch not compatible) |
-| spock27   |         |
+| spock27   | GOOD    |
 | spock28   |         |
