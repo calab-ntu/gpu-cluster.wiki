@@ -34,7 +34,7 @@
 | eureka15  |         |
 | eureka16  |         |
 | eureka17  | Fail; OK; Down:1 |
-| eureka18  | OK      |
+| eureka18  | OK; OK      |
 | eureka19  |         |
 | eureka20  |         |
 | eureka21  |         |
