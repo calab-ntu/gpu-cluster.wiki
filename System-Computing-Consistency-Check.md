@@ -27,15 +27,15 @@
 | eureka20  |         |
 | eureka21  |         |
 | eureka22  |         |
-| eureka23  |         |
-| eureka24  |         |
-| eureka25  |         |
-| eureka26  |         |
-| eureka27  |         |
+| eureka23  | OK      |
+| eureka24  | OK      |
+| eureka25  | OK      |
+| eureka26  | OK      |
+| eureka27  | OK      |
 | eureka28  |         |
-| eureka29  |         |
-| eureka30  |         |
-| eureka31  |         |
+| eureka29  | OK      |
+| eureka30  | OK      |
+| eureka31  | GOOD |
 | eureka32  | FAIL; FAIL<br> (cuda arch not compatible) |
 | eureka33  | FAIL; FAIL<br> (cuda arch not compatible) |
 
@@ -60,13 +60,13 @@
 | spock16   |         |
 | spock17   |         |
 | spock18   | GOOD; GOOD |
-| spock19   | GOOD    |
-| spock20   | GOOD    |
-| spock21   | GOOD    |
-| spock22   | GOOD    |
-| spock23   | GOOD    |
-| spock24   | GOOD    |
-| spock25   | OK      |
+| spock19   | GOOD; GOOD |
+| spock20   | GOOD; GOOD |
+| spock21   | GOOD; GOOD |
+| spock22   | GOOD; GOOD |
+| spock23   | GOOD; GOOD |
+| spock24   | GOOD; GOOD |
+| spock25   | OK; OK     |
 | spock26   | Fail; Fail<br> (cuda arch not compatible) |
-| spock27   | GOOD    |
+| spock27   | GOOD; GOOD |
 | spock28   |         |
