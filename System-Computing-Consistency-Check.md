@@ -28,17 +28,17 @@
 | eureka09  | OK; OK     |
 | eureka10  | OK; OK     |
 | eureka11  | OK; OK     |
-| eureka12  | OK      |
-| eureka13  | OK      |
-| eureka14  | OK      |
-| eureka15  | OK      |
-| eureka16  | OK      |
+| eureka12  | OK; OK     |
+| eureka13  | OK; OK     |
+| eureka14  | OK; OK     |
+| eureka15  | OK; OK     |
+| eureka16  | OK; OK     |
 | eureka17  | Fail; OK; Down:1 |
 | eureka18  | OK; OK     |
-| eureka19  | OK      |
-| eureka20  | OK      |
-| eureka21  | OK      |
-| eureka22  | OK      |
+| eureka19  | OK; OK     |
+| eureka20  | OK; OK     |
+| eureka21  | OK; OK     |
+| eureka22  | OK; OK     |
 | eureka23  | OK; OK     |
 | eureka24  | OK; OK     |
 | eureka25  | OK; OK Down:1 |
@@ -63,14 +63,14 @@
 | spock07   | GOOD; GOOD |
 | spock08   | GOOD; GOOD |
 | spock09   | GOOD; GOOD |
-| spock10   | GOOD    |
-| spock11   | GOOD    |
-| spock12   | GOOD    |
-| spock13   | GOOD    |
-| spock14   | GOOD    |
-| spock15   | GOOD    |
-| spock16   | GOOD    |
-| spock17   | GOOD;    |
+| spock10   | GOOD; GOOD |
+| spock11   | GOOD; GOOD |
+| spock12   | GOOD; GOOD |
+| spock13   | GOOD; GOOD |
+| spock14   | GOOD; GOOD |
+| spock15   | GOOD; GOOD |
+| spock16   | GOOD; GOOD |
+| spock17   | GOOD; GOOD |
 | spock18   | GOOD; GOOD |
 | spock19   | GOOD; GOOD |
 | spock20   | GOOD; GOOD |
