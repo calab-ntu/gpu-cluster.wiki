@@ -4,13 +4,13 @@
 
 ## Node category rules
 * `stableq`: 
-  * Get `Good` in all burn-in test in 6 months.
+  * Get `Good` in all burn-in tests in 6 months.
   * Crashed less than 2 times in 6 months.
 * `workq`:
-  * Get `OK` or better in all burn-in test in 6 months.
+  * Get `OK` or better in all burn-in tests in 6 months.
   * Crashed less than 4 times in 6 months.
 * `unstableq`:
-  * Get `Fail` once or more in burn-in test in 6 months.
+  * Get `Fail` once or more in burn-in tests in 6 months.
   * Crashed more than 4 times in 6 months.
 
 # Log
