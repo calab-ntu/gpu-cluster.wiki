@@ -14,6 +14,8 @@
   * Crashed more than 4 times in 6 months.
 
 # Log
+> Result definition
+> `GOOD` : 
 ## `eureka`
 | node name | 2026/06    |
 |----------:|-----------:|
