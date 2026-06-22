@@ -1,6 +1,7 @@
 # Steps
-1. 
-2. 
+1. Run test
+   1. 
+2. Determine the test results
 
 ## Node category rules
 * `stableq`: 
