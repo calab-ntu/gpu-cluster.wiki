@@ -19,6 +19,7 @@
 |:----------------|------:|
 | 60841032S       | 500G  |
 | aeoline         | 500G  |
+| agoldenberg     | 500G  |
 | albert          | 500G  |
 | arthur          | 500G  |
 | arthurhsu       | **1.6T** |
@@ -96,7 +97,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **68.7T** |
+| **TOTAL**       | **69.2T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
