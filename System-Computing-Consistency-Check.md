@@ -16,9 +16,9 @@
 
 # Log
 > Result definition
-> `FAIL` : GAMER crashed in test.
-> `OK`   : Finish simulation.(`Data_000005` generated)
-> `GOOD` : `Record__Conservation` file same as reference.
+> `FAIL` : GAMER crashed in test. <br>
+> `OK`   : Finish simulation.(`Data_000005` generated) <br>
+> `GOOD` : `Record__Conservation` file same as reference. <br>
 
 ## `eureka`
 | node name | 2026/06    |
