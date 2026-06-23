@@ -15,7 +15,7 @@
   * Crashed more than 4 times in 6 months.
 
 # Log
-> Result definition
+> Result definition <br>
 > `FAIL` : GAMER crashed in test. <br>
 > `OK`   : Finish simulation.(`Data_000005` generated) <br>
 > `GOOD` : `Record__Conservation` file same as reference. <br>
