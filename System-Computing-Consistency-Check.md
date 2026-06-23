@@ -59,7 +59,7 @@
 |----------:|-----------:|
 | spock01   | GOOD; GOOD |
 | spock02   | GOOD; GOOD |
-| spock03   | GOOD; GOOD |
+| spock03   | GOOD; GOOD; DOWN:1 |
 | spock04   | OK; OK     |
 | spock05   | GOOD; GOOD |
 | spock06   | GOOD; GOOD |
