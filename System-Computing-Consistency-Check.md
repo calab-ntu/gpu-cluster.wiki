@@ -16,7 +16,10 @@
 
 # Log
 > Result definition
-> `GOOD` : 
+> `FAIL` : GAMER crashed in test.
+> `OK`   : Finish simulation.(`Data_000005` generated)
+> `GOOD` : `Record__Conservation` file same as reference.
+
 ## `eureka`
 | node name | 2026/06    |
 |----------:|-----------:|
