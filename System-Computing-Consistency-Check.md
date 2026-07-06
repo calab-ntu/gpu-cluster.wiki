@@ -27,7 +27,7 @@
 | eureka02  | OK; OK     | OK |
 | eureka03  | GOOD; GOOD | GOOD |
 | eureka04  | OK; OK     | OK |
-| eureka05  | OK; OK     | OK |
+| eureka05  | OK; OK     | OK; DOWN: 1 |
 | eureka06  | OK; OK     | OK |
 | eureka07  | OK; OK     | OK |
 | eureka08  | OK; OK     | OK |
