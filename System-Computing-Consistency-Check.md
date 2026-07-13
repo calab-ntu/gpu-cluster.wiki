@@ -58,7 +58,7 @@
 | eureka33  | FAIL; FAIL<br> (cuda arch not compatible) | FAIL; DOWN:2 |
 
 ## `spock`
-| node name | 2026/06    |
+| node name | 2026/06    | 2026/07 |
 |----------:|-----------:|
 | spock01   | GOOD; GOOD |
 | spock02   | GOOD; GOOD |
@@ -85,6 +85,6 @@
 | spock23   | GOOD; GOOD |
 | spock24   | GOOD; GOOD |
 | spock25   | OK; OK     |
-| spock26   | Fail; Fail<br> (cuda arch not compatible) |
+| spock26   | Fail; Fail<br> (cuda arch not compatible) | DOWN:1 |
 | spock27   | GOOD; GOOD |
 | spock28   | GOOD; GOOD |
