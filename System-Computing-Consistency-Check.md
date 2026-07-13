@@ -87,4 +87,4 @@
 | spock25   | OK; OK     |
 | spock26   | Fail; Fail<br> (cuda arch not compatible) | DOWN:1 |
 | spock27   | GOOD; GOOD |
-| spock28   | GOOD; GOOD |
+| spock28   | GOOD; GOOD | DOWN:1 |
