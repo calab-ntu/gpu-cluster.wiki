@@ -165,9 +165,9 @@
         ```
 
 2. Update system
-    0. Operate in sudo privilage `sudo -i`
+    1. Operate in sudo privilage `sudo -i`
     1. `apt update`
-    2. `apt-get install -y linux-image-5.15.0-78-generic`
+    2. `apt-get install -y linux-image-5.15.0-78-generic linux-headers-5.15.0-78-generic`
         Press `enter` twice as kernel update UI appears.
     3. `reboot`
     4. `sudo -i`
@@ -347,7 +347,7 @@
         ```
 
 8. NTP client
-    0. `su`
+    1. `su`
     1. `apt -y install ntp ntpdate`
     2. Edit `/etc/ntp.conf`
         * Add `pool time.google.com iburst`
@@ -437,7 +437,7 @@
         5. `/etc/init.d/openibd restart`
         6. `reboot`
     5. Check 
-        0. `su`
+        1. `su`
         1. `ibstatus`
             ```
             Infiniband device 'mlx5_0' port 1 status:
