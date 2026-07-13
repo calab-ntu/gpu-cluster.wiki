@@ -309,7 +309,7 @@
         1. Install : 
             ```bash
             su
-            sh /work1/shared/spock/package/cuda/cuda_12.1.0_530.30.02_linux.run --silent --driver
+            sh /work1/shared/spock/package/cuda/cuda_13.0.2_580.95.05_linux.run --silent --driver
             ```
         2. Validate with `cat /proc/driver/nvidia/version`: 
             ``` bash
