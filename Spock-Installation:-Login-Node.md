@@ -173,6 +173,17 @@
     4. `sudo -i`
     5. check : `uname -r `
         ```5.15.0-78-generic # or above```
+    6. Disable auto update.
+       1. Edit the `apt` config file at `/etc/apt/apt.conf.d/20auto-upgrades` as follow.
+           ```
+           APT::Periodic::Update-Package-Lists "0";
+           APT::Periodic::Unattended-Upgrade "0";
+           ```
+       2. Apply config
+           ```
+           apt-config dump APT::Periodic::Update-Package-Lists
+           apt-config dump APT::Periodic::Unattended-Upgrade
+           ```
     6. Change group name of ID 1000 : `groupmod --new-name calab tmp_account`
     7. Set root password : `passwd`
     8. Delete `/home/tmp_account` : `rm -r /home/tmp_account`
@@ -864,19 +875,7 @@
     apt -y install feh
     ```
 
-12. Disable auto update.
-    1. Edit the `apt` config file at `/etc/apt/apt.conf.d/20auto-upgrades` as follow.
-        ```
-        APT::Periodic::Update-Package-Lists "0";
-        APT::Periodic::Unattended-Upgrade "0";
-        ```
-    2. Apply config
-        ```
-        apt-config dump APT::Periodic::Update-Package-Lists
-        apt-config dump APT::Periodic::Unattended-Upgrade
-        ```
-
-13. Setup login limitations
+12. Setup login limitations
     > ref. https://officeguide.cc/linux-pam-tally2-lock-user-accounts-after-failed-login-attempts-tutorial-examples/
     1. Edit `/etc/security/faillock.conf`:
        ```
