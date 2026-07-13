@@ -332,7 +332,7 @@
         5. Reboot
     15. Check `nvidia-smi`
         ```
-        NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1
+        NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0
         ```
 
 8. NTP client
