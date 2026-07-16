@@ -50,7 +50,7 @@
 | eureka25  | OK; OK Down:1 | OK; OK  |
 | eureka26  | OK; OK     | OK; OK     |
 | eureka27  | OK; OK     | OK; OK     |
-| eureka28  |            | OK; OK     |
+| eureka28  |            |      |
 | eureka29  | OK; OK     | OK; OK     |
 | eureka30  | OK; OK     | OK; OK     |
 | eureka31  | GOOD; GOOD | GOOD; GOOD |
@@ -59,32 +59,32 @@
 
 ## `spock`
 | node name | 2026/06    | 2026/07 |
-|----------:|-----------:|
-| spock01   | GOOD; GOOD |
-| spock02   | GOOD; GOOD |
-| spock03   | GOOD; GOOD; DOWN:1 |
-| spock04   | OK; OK     |
-| spock05   | GOOD; GOOD |
-| spock06   | GOOD; GOOD |
-| spock07   | GOOD; GOOD |
-| spock08   | GOOD; GOOD |
-| spock09   | GOOD; GOOD |
-| spock10   | GOOD; GOOD |
-| spock11   | GOOD; GOOD |
-| spock12   | GOOD; GOOD |
-| spock13   | GOOD; GOOD |
-| spock14   | GOOD; GOOD |
-| spock15   | GOOD; GOOD |
-| spock16   | GOOD; GOOD |
-| spock17   | GOOD; GOOD |
-| spock18   | GOOD; GOOD |
-| spock19   | GOOD; GOOD |
-| spock20   | GOOD; GOOD |
-| spock21   | GOOD; GOOD |
-| spock22   | GOOD; GOOD |
-| spock23   | GOOD; GOOD |
-| spock24   | GOOD; GOOD |
-| spock25   | OK; OK     |
-| spock26   | Fail; Fail<br> (cuda arch not compatible) | DOWN:1 |
-| spock27   | GOOD; GOOD |
-| spock28   | GOOD; GOOD | DOWN:1 |
+|----------:|-----------:|--------:|
+| spock01   | GOOD; GOOD | GOOD |
+| spock02   | GOOD; GOOD | GOOD |
+| spock03   | GOOD; GOOD; DOWN:1 | GOOD |
+| spock04   | OK; OK     | GOOD |
+| spock05   | GOOD; GOOD | GOOD |
+| spock06   | GOOD; GOOD | GOOD |
+| spock07   | GOOD; GOOD | GOOD |
+| spock08   | GOOD; GOOD | GOOD |
+| spock09   | GOOD; GOOD | GOOD |
+| spock10   | GOOD; GOOD | GOOD |
+| spock11   | GOOD; GOOD | GOOD |
+| spock12   | GOOD; GOOD | GOOD |
+| spock13   | GOOD; GOOD | GOOD |
+| spock14   | GOOD; GOOD | GOOD |
+| spock15   | GOOD; GOOD | OK |
+| spock16   | GOOD; GOOD | GOOD |
+| spock17   | GOOD; GOOD | FAIL; |
+| spock18   | GOOD; GOOD | GOOD |
+| spock19   | GOOD; GOOD | GOOD |
+| spock20   | GOOD; GOOD | GOOD |
+| spock21   | GOOD; GOOD | GOOD |
+| spock22   | GOOD; GOOD | GOOD |
+| spock23   | GOOD; GOOD | GOOD |
+| spock24   | GOOD; GOOD | GOOD |
+| spock25   | OK; OK     | GOOD |
+| spock26   | Fail; Fail<br> (cuda arch not compatible) | FAIL; DOWN:1 |
+| spock27   | GOOD; GOOD | GOOD |
+| spock28   | GOOD; GOOD | GOOD; DOWN:1 |
