@@ -1,7 +1,11 @@
 # Steps
-1. Run test
-   1. 
+1. Run burn-in test
+   1. Edit start and stop node in the file `start.sh`
+   2. Run burn-in test `sh start.sh`
 2. Determine the test results
+   1. Check if the job still running by `node`.
+   2. If the job done. Check if the job fail. `tail log` && `ls spockXX/Data_000005` -> `Fail` or not.
+   3. If not fail. Check Data consistancy. `diff Record__Conservation ../ref/Record__Conservation`. -> `OK` or `GOOD`
 
 ## Node category rules
 * `stableq`: 
