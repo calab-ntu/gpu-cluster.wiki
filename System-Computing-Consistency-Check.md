@@ -31,7 +31,7 @@
 | eureka02  | OK; OK     | OK; OK     |
 | eureka03  | GOOD; GOOD | GOOD; GOOD |
 | eureka04  | OK; OK     | OK; OK     |
-| eureka05  | OK; OK     | OK; OK; DOWN:1 |
+| eureka05  | OK; OK | OK; OK; DOWN:1 |
 | eureka06  | OK; OK     | OK; OK     |
 | eureka07  | OK; OK     | OK; OK     |
 | eureka08  | OK; OK     | OK; OK     |
@@ -45,7 +45,7 @@
 | eureka16  | OK; OK     | OK; OK     |
 | eureka17  | Fail; OK; Down:1 | OK; OK |
 | eureka18  | OK; OK     | OK; OK     |
-| eureka19  | OK; OK     | OK; OK     |
+| eureka19  | OK; OK | OK; OK; DOWN:1 |
 | eureka20  | OK; OK     | OK; OK     |
 | eureka21  | OK; OK     | OK; OK     |
 | eureka22  | OK; OK     | OK; OK     |
