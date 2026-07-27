@@ -83,7 +83,7 @@
 | spock17   | GOOD; GOOD | FAIL; |
 | spock18   | GOOD; GOOD | GOOD |
 | spock19   | GOOD; GOOD | GOOD |
-| spock20   | GOOD; GOOD | GOOD |
+| spock20   | GOOD; GOOD | GOOD; DOWN:1 |
 | spock21   | GOOD; GOOD | GOOD |
 | spock22   | GOOD; GOOD | GOOD |
 | spock23   | GOOD; GOOD | GOOD |
