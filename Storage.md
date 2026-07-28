@@ -112,7 +112,7 @@
 | bxliu           | 17T   |
 | chunyenc        | 4T    |
 | ej1211          | 1T    |
-| hsinhao         | 16T   |
+| hsinhao         | 20T   |
 | jason88697      | 2T    |
 | vivi235711      | 13T   |
 | salman          | 1.25T |
