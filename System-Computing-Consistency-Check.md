@@ -18,7 +18,7 @@
 # Log
 > Result definition <br>
 > `FAIL` : GAMER crashed during the test. <br>
-> `OK`   : Simulation completed.(`Data_000005` generated) <br>
+> `OK`   : Simulation completed. (`Data_000005` generated) <br>
 > `GOOD` : `Record__Conservation` file matches reference. <br>
 
 ## `eureka`
