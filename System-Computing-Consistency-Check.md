@@ -11,7 +11,7 @@
 ## Node category rules
 | Queue     | Burn-in Test Result <br> (Recent 6 runs) | Crash Limit <br> (Past 6 months) |
 |:----------|:-----------------------------------------|:----------------------------|
-| `stableq` | All `GOOD`s.                             | < 2 crashes                 |
+| `stableq` | All `GOOD`                               | < 2 crashes                 |
 | `workq`   | All `OK` or `GOOD`                       | < 4 crashes                 |
 |`unstableq`| ≥ 1 `FAIL`                               | > 4 crashes                 |
 
