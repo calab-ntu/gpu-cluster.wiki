@@ -1,6 +1,6 @@
 # Steps
 1. Run burn-in test
-   1. Edit start and stop node in the file `start.sh`
+   1. Edit start and stop node in the file `/work1/xuanshan/[eureka/spock]/maintenance/gamer.2026-04/bin/start.sh`
    2. Run burn-in test `sh start.sh`
 2. Determine the test results
    1. Check if the job still running by `node`.
