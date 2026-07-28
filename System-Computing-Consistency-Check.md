@@ -9,11 +9,11 @@
    3. If not fail. Check Data consistency. `diff Record__Conservation ../ref/Record__Conservation`. -> `OK` or `GOOD`
 
 ## Node category rules
-| Queue     | Burn-in Test Result <br> (Past 6 times) | Crash Limit (Past 6 months) |
-|:----------|:------------------------------------------|:----------------------------|
-| `stableq` | All 6 `GOOD`s.                            | < 2 crashes                 |
-| `workq`   | All `OK` or better                        | < 4 crashes                 |
-|`unstableq`| ≥ 1 `FAIL`                                | > 4 crashes                 |
+| Queue     | Burn-in Test Result <br> (Recent 6 runs) | Crash Limit (Past 6 months) |
+|:----------|:-----------------------------------------|:----------------------------|
+| `stableq` | All `GOOD`s.                             | < 2 crashes                 |
+| `workq`   | All `OK` or `GOOD                        | < 4 crashes                 |
+|`unstableq`| ≥ 1 `FAIL`                               | > 4 crashes                 |
 
 # Log
 > Result definition <br>
