@@ -9,15 +9,11 @@
    3. If not fail. Check Data consistancy. `diff Record__Conservation ../ref/Record__Conservation`. -> `OK` or `GOOD`
 
 ## Node category rules
-* `stableq`: 
-  * Get all 6 `Good`s in the most recent 6 burn-in tests.
-  * Crashed less than 2 times in 6 months.
-* `workq`:
-  * Get `OK` or better in the most recent 6 burn-in tests.
-  * Crashed less than 4 times in 6 months.
-* `unstableq`:
-  * Get `Fail` once or more in the most recent 6 burn-in tests.
-  * Crashed more than 4 times in 6 months.
+| Queue     | Brun-in Test Result <br> (Recent 6 times) | Crash Limit (Past 6 months) |
+|:----------|:------------------------------------------|:----------------------------|
+| `stableq` | All 6 `GOOD`s.                            | < 2 crashes                 |
+| `workq`   | All `OK` or better                        | < 4 crashes                 |
+| `unstableq`| ≥ 1 `Fail`                              | > 4 crashes                 |
 
 # Log
 > Result definition <br>
