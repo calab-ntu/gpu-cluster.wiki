@@ -5,15 +5,15 @@
    3. Run burn-in test `sh start.sh`
 2. Determine the test results
    1. Check if the job still running by `node`.
-   2. If the job done. Check if the job fail. `tail log` && `ls spockXX/Data_000005` -> `Fail` or not.
-   3. If not fail. Check Data consistancy. `diff Record__Conservation ../ref/Record__Conservation`. -> `OK` or `GOOD`
+   2. If the job done. Check if the job fail. `tail log` && `ls spockXX/Data_000005` -> `FAIL` or not.
+   3. If not fail. Check Data consistency. `diff Record__Conservation ../ref/Record__Conservation`. -> `OK` or `GOOD`
 
 ## Node category rules
 | Queue     | Brun-in Test Result <br> (Recent 6 times) | Crash Limit (Past 6 months) |
 |:----------|:------------------------------------------|:----------------------------|
 | `stableq` | All 6 `GOOD`s.                            | < 2 crashes                 |
 | `workq`   | All `OK` or better                        | < 4 crashes                 |
-| `unstableq`| ≥ 1 `Fail`                              | > 4 crashes                 |
+|`unstableq`| ≥ 1 `FAIL`                                | > 4 crashes                 |
 
 # Log
 > Result definition <br>
