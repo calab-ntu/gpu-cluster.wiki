@@ -5,11 +5,11 @@
    3. Run burn-in test `sh start.sh`
 2. Determine the test results
    1. Check if the job is still running by `node`.
-   2. If the job done. Check if the job fails. `tail log` && `ls spockXX/Data_000005` -> `FAIL` or not.
+   2. If the job is done, check if the job fails. `tail log` && `ls spockXX/Data_000005` -> `FAIL` or not.
    3. If not fail. Check Data consistency. `diff Record__Conservation ../ref/Record__Conservation`. -> `OK` or `GOOD`
 
 ## Node category rules
-| Queue     | Burn-in Test Result <br> (Recent 6 times) | Crash Limit (Past 6 months) |
+| Queue     | Burn-in Test Result <br> (Past 6 times) | Crash Limit (Past 6 months) |
 |:----------|:------------------------------------------|:----------------------------|
 | `stableq` | All 6 `GOOD`s.                            | < 2 crashes                 |
 | `workq`   | All `OK` or better                        | < 4 crashes                 |
@@ -17,9 +17,9 @@
 
 # Log
 > Result definition <br>
-> `FAIL` : GAMER crashed in test. <br>
-> `OK`   : Finish simulation.(`Data_000005` generated) <br>
-> `GOOD` : `Record__Conservation` file same as reference. <br>
+> `FAIL` : GAMER crashed during the test. <br>
+> `OK`   : Simulation completed.(`Data_000005` generated) <br>
+> `GOOD` : `Record__Conservation` file matches reference. <br>
 
 ## `eureka`
 | node name | 2026/06    | 2026/07    |
@@ -40,7 +40,7 @@
 | eureka14  | OK; OK     | OK; OK     |
 | eureka15  | OK; OK     | OK; OK     |
 | eureka16  | OK; OK     | OK; OK     |
-| eureka17  | Fail; OK; Down:1 | OK; OK |
+| eureka17  | Fail; OK; DOWN:1 | OK; OK |
 | eureka18  | OK; OK     | OK; OK     |
 | eureka19  | OK; OK | OK; OK; DOWN:1 |
 | eureka20  | OK; OK     | OK; OK     |
@@ -48,7 +48,7 @@
 | eureka22  | OK; OK     | OK; OK     |
 | eureka23  | OK; OK     | OK; OK     |
 | eureka24  | OK; OK     | OK; OK     |
-| eureka25  | OK; OK Down:1 | OK; OK  |
+| eureka25  | OK; OK DOWN:1 | OK; OK  |
 | eureka26  | OK; OK     | OK; OK     |
 | eureka27  | OK; OK     | OK; OK     |
 | eureka28  |            |      |
@@ -86,6 +86,6 @@
 | spock23   | GOOD; GOOD | GOOD; GOOD |
 | spock24   | GOOD; GOOD | GOOD; GOOD |
 | spock25   | OK; OK     | GOOD; GOOD |
-| spock26   | Fail; Fail<br> (cuda arch not compatible) | FAIL; FAIL; DOWN:1 |
+| spock26   | FAIL; FAIL<br> (cuda arch not compatible) | FAIL; FAIL; DOWN:1 |
 | spock27   | GOOD; GOOD | GOOD; GOOD |
 | spock28   | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
