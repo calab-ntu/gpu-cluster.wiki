@@ -86,6 +86,6 @@
 | spock23   | GOOD; GOOD | GOOD; GOOD |
 | spock24   | GOOD; GOOD | GOOD; GOOD |
 | spock25   | OK; OK     | GOOD; GOOD |
-| spock26   | FAIL; FAIL<br> (cuda arch not compatible) | FAIL; FAIL; DOWN:1 |
+| spock26   | FAIL; FAIL<br> (cuda arch not compatible) | FAIL; FAIL; DOWN:3 |
 | spock27   | GOOD; GOOD | GOOD; GOOD |
 | spock28   | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
