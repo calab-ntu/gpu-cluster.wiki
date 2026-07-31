@@ -51,7 +51,7 @@
 | eureka25  | OK; OK DOWN:1 | OK; OK  |
 | eureka26  | OK; OK     | OK; OK     |
 | eureka27  | OK; OK     | OK; OK     |
-| eureka28  |            | OK; |
+| eureka28  |            | OK; OK     |
 | eureka29  | OK; OK     | OK; OK     |
 | eureka30  | OK; OK     | OK; OK; DOWN:1 |
 | eureka31  | GOOD; GOOD | GOOD; GOOD |
