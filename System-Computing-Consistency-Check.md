@@ -68,7 +68,7 @@
 | spock05   | GOOD; GOOD | GOOD; GOOD |
 | spock06   | GOOD; GOOD | GOOD; GOOD |
 | spock07   | GOOD; GOOD | GOOD; GOOD |
-| spock08   | GOOD; GOOD | GOOD; GOOD |
+| spock08   | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
 | spock09   | GOOD; GOOD | GOOD; GOOD |
 | spock10   | GOOD; GOOD | GOOD; GOOD |
 | spock11   | GOOD; GOOD | GOOD; GOOD |
