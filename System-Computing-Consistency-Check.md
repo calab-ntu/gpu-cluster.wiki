@@ -60,7 +60,7 @@
 
 ## `spock`
 | node name | 2026/06    | 2026/07    | 2026/08 |
-|----------:|-----------:|-----------:||
+|----------:|-----------:|-----------:|--------:|
 | spock01   | GOOD; GOOD | GOOD; GOOD ||
 | spock02   | GOOD; GOOD | GOOD; GOOD ||
 | spock03   | GOOD; GOOD; DOWN:1 | GOOD; GOOD ||
