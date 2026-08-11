@@ -7,13 +7,13 @@ Tutorials of conducting various tasks on Eureka.
 
 ### For experienced users
 
-* Use the machine configuration file `configs/eureka_intel.config` on eureka or `configs/spock_intel.config` on spock (see this [wiki](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py) page for details).
+* Use the machine configuration file `configs/eureka_intel.config` on eureka or `configs/spock_intel.config` on spock (see this [wiki](https://github.com/gamer-project/gamer/wiki/%5BInstallation%5D-Machine-Configuration-File) page for details).
 * Example job scripts can be found at `example/queue/submit_eureka.job` and `example/queue/submit_spock.job`. To request a different number of nodes, modify `nodes=1` but keep everything else the same.
 
 ### For beginners
 
 Here is a basic but complete example based on the
-[3D Blast Wave](https://github.com/gamer-project/gamer/wiki/Quick-Start%3A-3D-Blast-Wave)
+[3D Blast Wave](https://github.com/gamer-project/gamer/wiki/%5BQuick-Start%5D-3D-Blast-Wave)
 test. For details, see [GAMER wiki](https://github.com/gamer-project/gamer/wiki).
 
 1\. Go to your `work1` folder.
