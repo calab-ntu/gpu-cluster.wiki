@@ -53,7 +53,7 @@
 | eureka27  || OK; OK     | OK; OK     |
 | eureka28  || OK; OK     |            |
 | eureka29  || OK; OK     | OK; OK     |
-| eureka30  | DOWN:1| OK; OK; DOWN:1 | OK; OK     |
+| eureka30  | DOWN:2| OK; OK; DOWN:1 | OK; OK     |
 | eureka31  || GOOD; GOOD | GOOD; GOOD |
 | eureka32  || FAIL; FAIL<br> (cuda arch not compatible) | FAIL; FAIL |
 | eureka33  | DOWN:1| FAIL; FAIL<br> (cuda arch not compatible); DOWN:3 | FAIL; FAIL |
