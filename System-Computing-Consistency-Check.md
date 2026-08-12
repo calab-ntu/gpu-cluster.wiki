@@ -24,28 +24,28 @@
 ## `eureka`
 | node name | 2026/08 | 2026/07 | 2026/06 |
 |----------:|--------:|--------:|--------:|
-| eureka01  || OK; OK     | OK; OK     |
-| eureka02  || OK; OK     | OK; OK     |
-| eureka03  || GOOD; GOOD | GOOD; GOOD |
-| eureka04  || OK; OK     | OK; OK     |
-| eureka05  || OK; OK; DOWN:1 | OK; OK |
-| eureka06  || OK; OK     | OK; OK     |
-| eureka07  || OK; OK     | OK; OK     |
-| eureka08  || OK; OK     | OK; OK     |
-| eureka09  || OK; OK     | OK; OK     |
-| eureka10  || OK; OK     | OK; OK     |
-| eureka11  || OK; OK     | OK; OK     |
-| eureka12  | OK| OK; OK     | OK; OK     |
-| eureka13  | OK| OK; OK     | OK; OK     |
-| eureka14  | OK| OK; OK     | OK; OK     |
-| eureka15  | OK| OK; OK     | OK; OK     |
-| eureka16  | OK| OK; OK     | OK; OK     |
-| eureka17  | FAIL| OK; OK | FAIL; OK; DOWN:1 |
-| eureka18  | OK| OK; OK     | OK; OK     |
-| eureka19  | OK| OK; OK; DOWN:1 | OK; OK |
-| eureka20  | OK| OK; OK     | OK; OK     |
-| eureka21  | OK| OK; OK     | OK; OK     |
-| eureka22  | OK| OK; OK     | OK; OK     |
+| eureka01  | OK | OK; OK     | OK; OK     |
+| eureka02  | OK | OK; OK     | OK; OK     |
+| eureka03  | GOOD | GOOD; GOOD | GOOD; GOOD |
+| eureka04  | OK | OK; OK     | OK; OK     |
+| eureka05  | OK | OK; OK; DOWN:1 | OK; OK |
+| eureka06  | OK | OK; OK     | OK; OK     |
+| eureka07  | OK | OK; OK     | OK; OK     |
+| eureka08  | OK | OK; OK     | OK; OK     |
+| eureka09  | OK | OK; OK     | OK; OK     |
+| eureka10  | OK | OK; OK     | OK; OK     |
+| eureka11  | OK | OK; OK     | OK; OK     |
+| eureka12  | OK | OK; OK     | OK; OK     |
+| eureka13  | OK | OK; OK     | OK; OK     |
+| eureka14  | OK | OK; OK     | OK; OK     |
+| eureka15  | OK | OK; OK     | OK; OK     |
+| eureka16  | OK | OK; OK     | OK; OK     |
+| eureka17  | FAIL | OK; OK | FAIL; OK; DOWN:1 |
+| eureka18  | OK | OK; OK     | OK; OK     |
+| eureka19  | OK | OK; OK; DOWN:1 | OK; OK |
+| eureka20  | OK | OK; OK     | OK; OK     |
+| eureka21  | OK | OK; OK     | OK; OK     |
+| eureka22  | OK | OK; OK     | OK; OK     |
 | eureka23  || OK; OK     | OK; OK     |
 | eureka24  || OK; OK     | OK; OK     |
 | eureka25  | DOWN:2 | OK; OK  | OK; OK; DOWN:1 |
