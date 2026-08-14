@@ -7,7 +7,7 @@
 1. Shutdown computing nodes
    `pdsh -w eureka[01-33] poweroff`
 2. [Optional] Log in to the switch, shut down the switch manually, and then unplug the two power cords. <br>
-   Check https://github.com/calab-ntu/eureka/wiki/System-Installation%3A-InfiniBand about `Switch Shut Down`.
+   Check https://github.com/calab-ntu/gpu-cluster/wiki/Eureka-Installation%3A-InfiniBand about `Switch Shut Down`.
    1. Connect to IfiniBand switch <br>
       eureka: `ssh admin@192.168.0.10` <br>
       spock:  `ssh admin@192.168.0.100`
