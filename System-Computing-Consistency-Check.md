@@ -54,7 +54,7 @@
 | eureka28  | OK; OK | OK; OK     |            |
 | eureka29  | OK; OK | OK; OK     | OK; OK     |
 | eureka30  | OK; OK; DOWN:2 | OK; OK; DOWN:1 | OK; OK     |
-| eureka31  | GOOK; GOOD | GOOD; GOOD | GOOD; GOOD |
+| eureka31  | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | eureka32  | FAIL; FAIL | FAIL; FAIL<br> (cuda arch not compatible) | FAIL; FAIL |
 | eureka33  | FAIL; FAIL; DOWN:1 | FAIL; FAIL; DOWN:3 <br>(cuda arch not compatible) | FAIL; FAIL |
 
@@ -79,13 +79,13 @@
 | spock16   | GOOD| GOOD; GOOD | GOOD; GOOD |
 | spock17   | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
 | spock18   | GOOD| GOOD; GOOD | GOOD; GOOD |
-| spock19   | GOOD;GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock20   | GOOD;GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
-| spock21   | GOOD;GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock19   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock20   | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock21   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock22   | GOOD; OK | GOOD; GOOD | GOOD; GOOD |
-| spock23   | GOOD;GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock24   | GOOD;GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock25   | GOOD;OK | GOOD; GOOD | OK; OK     |
+| spock23   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock24   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock25   | GOOD; OK | GOOD; GOOD | OK; OK     |
 | spock26   | FAIL; FAIL<br> (cuda arch not compatible)| FAIL; FAIL; DOWN:3 | FAIL; FAIL |
-| spock27   | GOOD;GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock27   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock28   | GOOD;| GOOD; GOOD; DOWN:1 | GOOD; GOOD |
