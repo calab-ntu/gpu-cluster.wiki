@@ -61,10 +61,10 @@
 ## `spock`
 | node name | 2026/08 | 2026/07 | 2026/06 |
 |----------:|--------:|--------:|--------:|
-| spock01   | GOOD;| GOOD; GOOD | GOOD; GOOD |
+| spock01   | GOOD; OK | GOOD; GOOD | GOOD; GOOD |
 | spock02   | GOOD;| GOOD; GOOD | GOOD; GOOD |
 | spock03   | GOOD;| GOOD; GOOD | GOOD; GOOD; DOWN:1 |
-| spock04   | GOOD;| GOOD; GOOD | OK; OK     |
+| spock04   | GOOD; OK | GOOD; GOOD | OK; OK     |
 | spock05   | GOOD;| GOOD; GOOD | GOOD; GOOD |
 | spock06   | OK;| GOOD; GOOD | GOOD; GOOD |
 | spock07   | GOOD;| GOOD; GOOD | GOOD; GOOD |
