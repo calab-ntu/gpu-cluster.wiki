@@ -65,17 +65,17 @@
 | spock02   | GOOD;| GOOD; GOOD | GOOD; GOOD |
 | spock03   | GOOD;| GOOD; GOOD | GOOD; GOOD; DOWN:1 |
 | spock04   | GOOD; OK | GOOD; GOOD | OK; OK     |
-| spock05   | GOOD;| GOOD; GOOD | GOOD; GOOD |
-| spock06   | OK;| GOOD; GOOD | GOOD; GOOD |
-| spock07   | GOOD;| GOOD; GOOD | GOOD; GOOD |
-| spock08   | GOOD;| GOOD; GOOD; DOWN:1 | GOOD; GOOD |
-| spock09   | GOOD;| GOOD; GOOD | GOOD; GOOD |
-| spock10   | GOOD| GOOD; GOOD | GOOD; GOOD |
-| spock11   | GOOD| GOOD; GOOD | GOOD; GOOD |
-| spock12   | GOOD| GOOD; GOOD | GOOD; GOOD |
-| spock13   | GOOD| GOOD; GOOD | GOOD; GOOD |
-| spock14   | GOOD| GOOD; GOOD | GOOD; GOOD |
-| spock15   | GOOD| OK; GOOD   | GOOD; GOOD |
+| spock05   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock06   | OK; OK | GOOD; GOOD | GOOD; GOOD |
+| spock07   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock08   | GOOD; OK | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock09   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock10   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock11   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock12   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock13   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock14   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock15   | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
 | spock16   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock17   | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
 | spock18   | GOOD| GOOD; GOOD | GOOD; GOOD |
