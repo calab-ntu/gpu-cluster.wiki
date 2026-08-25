@@ -61,14 +61,14 @@
 ## `spock`
 | node name | 2026/08 | 2026/07 | 2026/06 |
 |----------:|--------:|--------:|--------:|
-| spock01   | GOOD; OK | GOOD; GOOD | GOOD; GOOD |
-| spock02   | GOOD;| GOOD; GOOD | GOOD; GOOD |
-| spock03   | GOOD;| GOOD; GOOD | GOOD; GOOD; DOWN:1 |
-| spock04   | GOOD; OK | GOOD; GOOD | OK; OK     |
+| spock01   | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
+| spock02   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock03   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
+| spock04   | GOOD; OK   | GOOD; GOOD | OK; OK     |
 | spock05   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock06   | OK; OK | GOOD; GOOD | GOOD; GOOD |
+| spock06   | OK; OK     | GOOD; GOOD | GOOD; GOOD |
 | spock07   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock08   | GOOD; OK | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock08   | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
 | spock09   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock10   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock11   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
@@ -78,7 +78,7 @@
 | spock15   | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
 | spock16   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock17   | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
-| spock18   | GOOD| GOOD; GOOD | GOOD; GOOD |
+| spock18   | GOOD; | GOOD; GOOD | GOOD; GOOD |
 | spock19   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock20   | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
 | spock21   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
@@ -88,4 +88,4 @@
 | spock25   | GOOD; OK   | GOOD; GOOD | OK; OK     |
 | spock26   | FAIL; FAIL<br> (cuda arch not compatible)| FAIL; FAIL; DOWN:3 | FAIL; FAIL |
 | spock27   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock28   | GOOD; OK | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock28   | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
