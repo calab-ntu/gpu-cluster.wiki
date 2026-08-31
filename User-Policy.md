@@ -29,7 +29,7 @@ for non-parallel jobs to avoid potential job conflicts.
 
 * Avoid storing simulation data under `/home` (which has a 1 GB quota)
 &#8594; use `/work1` or `/project*`.
-
+* If you use `vscode` login to server. Move `~/.vscode-*` to `work1` and make a link back to origin path.
 
 <br>
 
