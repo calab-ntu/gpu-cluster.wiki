@@ -49,7 +49,7 @@
 | eureka23  | OK; OK | OK; OK     | OK; OK     |
 | eureka24  | OK; OK | OK; OK     | OK; OK     |
 | eureka25  | OK; OK; DOWN:3 | OK; OK  | OK; OK; DOWN:1 |
-| eureka26  | OK; OK; DONW:1 | OK; OK     | OK; OK     |
+| eureka26  | OK; OK; DONW:2 | OK; OK     | OK; OK     |
 | eureka27  | OK; OK | OK; OK     | OK; OK     |
 | eureka28  | OK; OK | OK; OK     |            |
 | eureka29  | OK; OK | OK; OK     | OK; OK     |
