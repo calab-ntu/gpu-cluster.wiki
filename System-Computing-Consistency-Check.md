@@ -43,13 +43,13 @@
 | eureka17  || OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
 | eureka18  || OK; OK | OK; OK     | OK; OK     |
 | eureka19  || OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
-| eureka20  || OK; OK | OK; OK     | OK; OK     |
+| eureka20  | OK | OK; OK | OK; OK     | OK; OK     |
 | eureka21  || OK; OK | OK; OK     | OK; OK     |
-| eureka22  || OK; OK | OK; OK     | OK; OK     |
-| eureka23  || OK; OK | OK; OK     | OK; OK     |
-| eureka24  || OK; OK | OK; OK     | OK; OK     |
-| eureka25  || OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:1 |
-| eureka26  || OK; OK; DONW:2 | OK; OK | OK; OK |
+| eureka22  | OK | OK; OK | OK; OK     | OK; OK     |
+| eureka23  | OK | OK; OK | OK; OK     | OK; OK     |
+| eureka24  | OK | OK; OK | OK; OK     | OK; OK     |
+| eureka25  | OK | OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:1 |
+| eureka26  | OK | OK; OK; DONW:2 | OK; OK | OK; OK |
 | eureka27  || OK; OK | OK; OK     | OK; OK     |
 | eureka28  || OK; OK | OK; OK     |            |
 | eureka29  || OK; OK | OK; OK     | OK; OK     |
