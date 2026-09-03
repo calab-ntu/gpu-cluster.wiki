@@ -39,7 +39,7 @@
 | eureka13  || OK; OK | OK; OK     | OK; OK     |
 | eureka14  || OK; OK | OK; OK     | OK; OK     |
 | eureka15  || OK; OK | OK; OK     | OK; OK     |
-| eureka16  || OK; OK | OK; OK     | OK; OK     |
+| eureka16  | OK | OK; OK | OK; OK     | OK; OK     |
 | eureka17  || OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
 | eureka18  || OK; OK | OK; OK     | OK; OK     |
 | eureka19  || OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
@@ -53,7 +53,7 @@
 | eureka27  || OK; OK | OK; OK     | OK; OK     |
 | eureka28  || OK; OK | OK; OK     |            |
 | eureka29  || OK; OK | OK; OK     | OK; OK     |
-| eureka30  | DOWN:1 | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK |
+| eureka30  | OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK |
 | eureka31  || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | eureka32  | FAIL <br>(cuda arch not compatible) | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL |
 | eureka33  | FAIL; DOWN:1 <br>(cuda arch not compatible) | FAIL; FAIL; DOWN:3 | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
