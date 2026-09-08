@@ -36,7 +36,7 @@
 | eureka10  || OK; OK | OK; OK     | OK; OK     |
 | eureka11  || OK; OK | OK; OK     | OK; OK     |
 | eureka12  || OK; OK | OK; OK     | OK; OK     |
-| eureka13  | OK | OK; OK | OK; OK     | OK; OK     |
+| eureka13  | OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
 | eureka14  || OK; OK | OK; OK     | OK; OK     |
 | eureka15  | OK | OK; OK | OK; OK     | OK; OK     |
 | eureka16  | OK | OK; OK | OK; OK     | OK; OK     |
