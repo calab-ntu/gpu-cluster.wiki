@@ -74,11 +74,11 @@
 | spock11   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock12   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock13   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock14   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock15   || GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
+| spock14   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock15   | GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
 | spock16   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock17   || GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
-| spock18   || GOOD; | GOOD; GOOD | GOOD; GOOD |
+| spock18   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock19   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock20   || GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
 | spock21   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
