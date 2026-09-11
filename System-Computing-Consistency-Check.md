@@ -40,10 +40,10 @@
 | eureka14  | OK | OK; OK | OK; OK     | OK; OK     |
 | eureka15  | OK | OK; OK | OK; OK     | OK; OK     |
 | eureka16  | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka17  | FAIL| OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
-| eureka18  | OK | OK; OK | OK; OK     | OK; OK     |
+| eureka17  | OK; FAIL| OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
+| eureka18  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka19  | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
-| eureka20  | OK | OK; OK | OK; OK     | OK; OK     |
+| eureka20  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka21  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka22  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka23  | OK; OK | OK; OK | OK; OK     | OK; OK     |
