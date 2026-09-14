@@ -49,14 +49,14 @@
 | eureka23  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka24  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka25  | OK; OK | OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:1 |
-| eureka26  | OK; OK | OK; OK; DONW:2 | OK; OK | OK; OK |
+| eureka26  | OK; OK; DOWN:1 | OK; OK; DONW:2 | OK; OK | OK; OK |
 | eureka27  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka28  | OK; OK | OK; OK | OK; OK     |            |
 | eureka29  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka30  | OK; OK; DOWN:2 | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK |
 | eureka31  | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | eureka32  | FAIL; FAIL <br>(cuda arch not compatible) | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL |
-| eureka33  | FAIL; FAIL; DOWN:1 <br>(cuda arch not compatible) | FAIL; FAIL; DOWN:3 | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
+| eureka33  | FAIL; FAIL; DOWN:2 <br>(cuda arch not compatible) | FAIL; FAIL; DOWN:3 | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
 
 ## `spock`
 | node name | 2026/09 | 2026/08 | 2026/07 | 2026/06 |
