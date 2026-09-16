@@ -103,7 +103,8 @@
 ### projectT (181T)
 |   Folder Name   | Quota |
 |:----------------|------:|
-| **TOTAL**       | **0T** |
+| hsinhao         | 58T   |
+| **TOTAL**       | **58T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
