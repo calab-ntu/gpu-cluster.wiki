@@ -80,8 +80,8 @@
 | spock17   | GOOD; GOOD | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
 | spock18   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock19   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock20   | GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
-| spock21   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock20   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock21   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock22   | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
 | spock23   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock24   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
