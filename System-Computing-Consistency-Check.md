@@ -27,14 +27,14 @@
 | eureka01  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka02  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka03  | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| eureka04  | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka04  | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
 | eureka05  | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK |
 | eureka06  | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
 | eureka07  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka08  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka09  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka10  | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka11  | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka11  | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
 | eureka12  | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka13  | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK |
 | eureka14  | OK; OK | OK; OK | OK; OK     | OK; OK     |
@@ -56,7 +56,7 @@
 | eureka30  | OK; OK; DOWN:2 | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK |
 | eureka31  | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | eureka32  | FAIL; FAIL <br>(cuda arch not compatible) | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL |
-| eureka33  | FAIL; FAIL; DOWN:3 <br>(cuda arch not compatible) | FAIL; FAIL; DOWN:3 | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
+| eureka33  | FAIL; FAIL; DOWN:4 <br>(cuda arch not compatible) | FAIL; FAIL; DOWN:3 | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
 
 ## `spock`
 | node name | 2026/09 | 2026/08 | 2026/07 | 2026/06 |
