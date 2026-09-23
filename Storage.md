@@ -115,14 +115,14 @@
 | ej1211          | 1T    |
 | hsinhao         | 25T   |
 | jason88697      | 4T    |
-| vivi235711      | 13T   |
+| vivi235711      | 17T   |
 | salman          | 1.25T |
 | xuanshan        | 6.5G  |
 | koarakawaii     | 13T   |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
 | fish            | 5T    |
-| **TOTAL**       | **96.75T** |
+| **TOTAL**       | **100.75T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
