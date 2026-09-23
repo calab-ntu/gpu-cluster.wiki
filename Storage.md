@@ -115,10 +115,10 @@
 | ej1211          | 1T    |
 | hsinhao         | 25T   |
 | jason88697      | 4T    |
-| vivi235711      | 17T   |
+| vivi235711      | 13T   |
 | salman          | 1.25T |
 | xuanshan        | 6.5G  |
-| koarakawaii     | 13T   |
+| koarakawaii     | 17T   |
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
 | fish            | 5T    |
