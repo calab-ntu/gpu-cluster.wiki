@@ -114,7 +114,7 @@
 | chunyenc        | 4T    |
 | ej1211          | 1T    |
 | hsinhao         | 25T   |
-| jason88697      | 4T    |
+| jason88697      | 6T    |
 | vivi235711      | 13T   |
 | salman          | 1.25T |
 | xuanshan        | 6.5G  |
@@ -122,7 +122,7 @@
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
 | fish            | 5T    |
-| **TOTAL**       | **100.75T** |
+| **TOTAL**       | **102.75T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
