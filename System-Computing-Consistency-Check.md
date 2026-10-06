@@ -70,22 +70,22 @@
 | spock07   | GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock08   | GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
 | spock09   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock10   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock11   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock12   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock13   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock14   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock15   || GOOD; GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
-| spock16   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock17   || GOOD; GOOD | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
-| spock18   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock10   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock11   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock12   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock13   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock14   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock15   | GOOD | GOOD; GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
+| spock16   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock17   | GOOD | GOOD; GOOD | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
+| spock18   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock19   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock20   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock20   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
 | spock21   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock22   | DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
-| spock23   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock22   | GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
+| spock23   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock24   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock25   || GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
+| spock25   | OK | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
 | spock26   | FAIL<br> (cuda arch not compatible) | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
-| spock27   | DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock28   || GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock27   | GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock28   | GOOD | GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
