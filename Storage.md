@@ -64,7 +64,7 @@
 | kaixiang        | 500G  |
 | kicheng         | 500G  |
 | kiefer0655      | 500G  |
-| koarakawaii     | **13T**  |
+| koarakawaii     | **11T**  |
 | kunkelalexander | **750G** |
 | meiting         | 500G  |
 | mike30805       | 500G  |
@@ -99,7 +99,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **69T** |
+| **TOTAL**       | **67T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
