@@ -46,6 +46,7 @@
 | edward          | 500G  |
 | ej1211          | 500G  |
 | fish            | 500G  |
+| theflyingwhale  | 500G  |
 | grace_chen      | 500G  |
 | hfhsieh         | 500G  |
 | hhchiu          | **3.5T** |
@@ -98,7 +99,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **69.5T** |
+| **TOTAL**       | **70T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
