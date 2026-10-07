@@ -59,7 +59,7 @@
 | ihsong          | 500G  |
 | jared           | **1.1T** |
 | jason886997     | 500G  |
-| jchan           | **1.5T** |
+| jchan           | 500G  |
 | jhshih          | 500G  |
 | kaixiang        | 500G  |
 | kicheng         | 500G  |
@@ -99,7 +99,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **70T** |
+| **TOTAL**       | **69T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
