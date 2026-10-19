@@ -14,6 +14,7 @@
 | `pacific:/projectT`| 181 TB | Flexible |
 
 ## User Quota
+
 ### Work1 (70T)
 | Folder Name | Quota |
 |:----------------|------:|
@@ -105,7 +106,7 @@
 |   Folder Name   | Quota |
 |:----------------|------:|
 | hsinhao         | 60T   |
-| **TOTAL**       | **58T** |
+| **TOTAL**       | **60T** |
 
 ### projectU (158T)
 |   Folder Name   | Quota |
