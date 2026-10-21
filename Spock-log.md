@@ -17,7 +17,7 @@
 | spock08   | [2023/07/24] RAMtest passed <br> [2024/08/05] RAMtest Passed. |
 | spock09   | [2023/07/24] RAMtest passed <br> [2024/08/05] RAMtest Passed. |
 | spock10   | [2023/07/24] RAMtest passed |
-| spock11   | [2023/07/24] RAMtest passed |
+| spock11   | [2023/07/24] RAMtest passed <br> [2026/10/21] CPU high temp. But cannot be reproduced. |
 | spock12   | [2023/07/24] RAMtest failed w/ 2 errors |
 | spock13   | [2023/07/24] RAMtest passed |
 | spock14   | [2023/07/24] RAMtest passed |
