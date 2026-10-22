@@ -125,7 +125,8 @@
 | kunkelalexander | 1T    |
 | zhanguihan      | 4T    |
 | fish            | 5T    |
-| **TOTAL**       | **103.25T** |
+| ychsu           | 2T    |
+| **TOTAL**       | **105.25T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
