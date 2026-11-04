@@ -24,21 +24,21 @@
 ## `eureka`
 | node name | 2026/11 | 2026/10 | 2026/09 | 2026/08 | 2026/07 | 2026/06 |
 |----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| eureka01  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka02  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka03  || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| eureka04  || OK; OK; DOWN:1 | OK; OK; DOWN:2 | OK; OK | OK; OK | OK; OK |
-| eureka05  || OK; OK | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK |
-| eureka06  || OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
-| eureka07  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka08  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka09  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka10  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka11  || OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
-| eureka12  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka13  || OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK |
-| eureka14  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka15  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka01  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka02  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka03  | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| eureka04  | OK | OK; OK; DOWN:1 | OK; OK; DOWN:2 | OK; OK | OK; OK | OK; OK |
+| eureka05  | OK | OK; OK | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK |
+| eureka06  | OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
+| eureka07  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka08  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka09  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka10  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka11  | OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
+| eureka12  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka13  | OK | OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK |
+| eureka14  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka15  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka16  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka17  || OK; OK | OK; FAIL| OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
 | eureka18  || OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
@@ -61,21 +61,21 @@
 ## `spock`
 | node name | 2026/11 | 2026/10 | 2026/09 | 2026/08 | 2026/07 | 2026/06 |
 |----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| spock01   || OK; GOOD   | GOOD; OK   | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
-| spock02   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock03   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
-| spock04   || GOOD; GOOD | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
-| spock05   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock06   || OK; GOOD   | OK; GOOD   | OK; OK     | GOOD; GOOD | GOOD; GOOD |
-| spock07   || GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock08   || GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
-| spock09   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock10   || GOOD; FAIL | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock11   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock12   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock13   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock14   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock15   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
+| spock01   | OK | OK; GOOD   | GOOD; OK   | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
+| spock02   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock03   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
+| spock04   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
+| spock05   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock06   | GOOD | OK; GOOD   | OK; GOOD   | OK; OK     | GOOD; GOOD | GOOD; GOOD |
+| spock07   | GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock08   | GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock09   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock10   | GOOD | GOOD; FAIL | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock11   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock12   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock13   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock14   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock15   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
 | spock16   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock17   || GOOD; OK   | GOOD; GOOD | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
 | spock18   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
