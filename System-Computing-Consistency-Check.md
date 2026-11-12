@@ -29,7 +29,7 @@
 | eureka03  | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | eureka04  | OK | OK; OK; DOWN:1 | OK; OK; DOWN:2 | OK; OK | OK; OK | OK; OK |
 | eureka05  | OK | OK; OK | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK |
-| eureka06  | OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
+| eureka06  | OK; DOWN:1 | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
 | eureka07  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka08  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka09  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
