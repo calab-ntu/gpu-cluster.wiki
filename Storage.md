@@ -22,6 +22,7 @@
 | aeoline         | 500G  |
 | agoldenberg     | 500G  |
 | albert          | 500G  |
+| aoiajisai       | 500G  |
 | arthur          | 500G  |
 | arthurhsu       | **1.6T** |
 | bairong         | 500G  |
@@ -100,7 +101,7 @@
 | ymhsu           | 500G  |
 | yvng            | 500G  |
 | zhanguihan      | 500G  |
-| **TOTAL**       | **67T** |
+| **TOTAL**       | **67.5T** |
 
 ### projectT (181T)
 |   Folder Name   | Quota |
@@ -112,7 +113,7 @@
 |   Folder Name   | Quota |
 |:----------------|------:|
 | amishra         | 500G  |
-| barrytzc        | 6T    |
+| barrytzc        | 8T    |
 | bxliu           | 17T   |
 | chunyenc        | 4T    |
 | ej1211          | 1T    |
@@ -126,7 +127,7 @@
 | zhanguihan      | 4T    |
 | fish            | 5T    |
 | ychsu           | 2T    |
-| **TOTAL**       | **105.25T** |
+| **TOTAL**       | **107.25T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
