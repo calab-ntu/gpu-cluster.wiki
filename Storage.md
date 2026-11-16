@@ -112,7 +112,7 @@
 ### projectU (158T)
 |   Folder Name   | Quota |
 |:----------------|------:|
-| amishra         | 500G  |
+| amishra         | 1T    |
 | barrytzc        | 8T    |
 | bxliu           | 17T   |
 | chunyenc        | 4T    |
@@ -127,7 +127,7 @@
 | zhanguihan      | 4T    |
 | fish            | 5T    |
 | ychsu           | 2T    |
-| **TOTAL**       | **107.25T** |
+| **TOTAL**       | **107.75T** |
 
 ### projectV (140T)
 |   Folder Name   | Quota |
