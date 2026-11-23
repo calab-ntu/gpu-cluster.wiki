@@ -61,21 +61,21 @@
 ## `spock`
 | node name | 2026/11 | 2026/10 | 2026/09 | 2026/08 | 2026/07 | 2026/06 |
 |----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| spock01   | OK | OK; GOOD   | GOOD; OK   | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
-| spock02   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock01   | OK; GOOD | OK; GOOD   | GOOD; OK   | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
+| spock02   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock03   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
 | spock04   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
-| spock05   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock06   | GOOD | OK; GOOD   | OK; GOOD   | OK; OK     | GOOD; GOOD | GOOD; GOOD |
-| spock07   | GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock08   | GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
-| spock09   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock10   | GOOD | GOOD; FAIL | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock11   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock12   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock13   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock14   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock15   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
+| spock05   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock06   | GOOD; GOOD | OK; GOOD   | OK; GOOD   | OK; OK     | GOOD; GOOD | GOOD; GOOD |
+| spock07   | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock08   | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
+| spock09   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock10   | GOOD; GOOD | GOOD; FAIL | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock11   | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock12   | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock13   | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock14   | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock15   | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | OK; GOOD   | GOOD; GOOD |
 | spock16   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock17   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; FAIL | FAIL; GOOD | GOOD; GOOD |
 | spock18   || GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
