@@ -41,20 +41,20 @@
 | eureka15  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka16  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka17  | FAIL | OK; OK | OK; FAIL| OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
-| eureka18  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka19  | OK; DOWN:1 | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
-| eureka20  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka21  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka22  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka23  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka24  | OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK     | OK; OK     |
-| eureka25  | OK; DOWN:5 | OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:1 |
-| eureka26  | OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK; DOWN:2 | OK; OK; DONW:2 | OK; OK | OK; OK |
-| eureka27  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka28  | OK | OK; OK | OK; OK | OK; OK | OK; OK     |            |
-| eureka29  | OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka30  | OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK; DOWN:4 | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK |
-| eureka31  | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| eureka18  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka19  | OK; OK; DOWN:2 | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
+| eureka20  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka21  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka22  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka23  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka24  | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK     | OK; OK     |
+| eureka25  | OK; OK; DOWN:5 | OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:3 | OK; OK | OK; OK; DOWN:1 |
+| eureka26  | OK; OK; DOWN:2 | OK; OK; DOWN:1 | OK; OK; DOWN:2 | OK; OK; DONW:2 | OK; OK | OK; OK |
+| eureka27  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka28  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     |            |
+| eureka29  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka30  | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK; DOWN:4 | OK; OK; DOWN:3 | OK; OK; DOWN:1 | OK; OK |
+| eureka31  | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | eureka32  | FAIL; FAIL; <br>(cuda arch not compatible) | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL |
 | eureka33  | FAIL; FAIL; DOWN:1 <br>(cuda arch not compatible) | FAIL; FAIL; DOWN:5 | FAIL; FAIL; DOWN:4 | FAIL; FAIL; DOWN:3 | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
 
@@ -63,8 +63,8 @@
 |----------:|--------:|--------:|--------:|--------:|--------:|--------:|
 | spock01   | OK; GOOD | OK; GOOD   | GOOD; OK   | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
 | spock02   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock03   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
-| spock04   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
+| spock03   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 |
+| spock04   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
 | spock05   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock06   | GOOD; GOOD | OK; GOOD   | OK; GOOD   | OK; OK     | GOOD; GOOD | GOOD; GOOD |
 | spock07   | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
