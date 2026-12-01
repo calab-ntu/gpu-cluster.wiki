@@ -82,8 +82,8 @@
 | spock19   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock20   | GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD |
 | spock21   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
-| spock22   || GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
-| spock23   || GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
+| spock22   | GOOD | GOOD; GOOD; DOWN:1 | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | GOOD; GOOD |
+| spock23   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock24   | GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD | GOOD; GOOD |
 | spock25   | GOOD | OK; OK     | GOOD; GOOD | GOOD; OK   | GOOD; GOOD | OK; OK     |
 | spock26   | FAIL<br> (cuda arch not compatible) | FAIL; FAIL; DOWN:1 | FAIL; FAIL | FAIL; FAIL | FAIL; FAIL; DOWN:3 | FAIL; FAIL |
