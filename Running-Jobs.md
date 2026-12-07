@@ -87,6 +87,7 @@ Use `#PBS -q queue_name` to specify a queue.
 | allq         | All nodes |
 | rtx3080tiq   | A single node (eureka32) with an NVIDIA GeForce RTX 3080 Ti GPU (set `GPU_ARCH=AMPERE` in GAMER) |
 | gtx1080tiq   | A single node (eureka33) with two NVIDIA GeForce GTX 1080 Ti GPUs (set `GPU_ARCH=PASCAL` in GAMER) |
+| rtx5090q     | A single node (spock26) with an NVIDIA GeForce RTX 5090 GPU |
 | maintenanceq | Maintenance only |
 
 
