@@ -42,7 +42,7 @@
 | eureka16  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka17  | OK; OK | FAIL; OK | OK; OK | OK; FAIL| OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
 | eureka18  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka19  | OK; OK | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
+| eureka19  | OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
 | eureka20  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka21  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka22  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
