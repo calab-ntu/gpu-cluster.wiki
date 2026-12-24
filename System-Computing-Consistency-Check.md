@@ -30,13 +30,13 @@
 | eureka04  | OK; OK; DOWN:1 | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:2 | OK; OK | OK; OK | OK; OK |
 | eureka05  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK |
 | eureka06  | OK | OK; OK; DOWN:1 | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
-| eureka07  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka08  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka09  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka07  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka08  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka09  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka10  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka11  | OK; OK | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
 | eureka12  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka13  | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK |
+| eureka13  | OK; OK; DOWN:2 | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK |
 | eureka14  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka15  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka16  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
