@@ -33,15 +33,15 @@
 | eureka07  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka08  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka09  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka10  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka10  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka11  | OK; OK | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK | OK; OK | OK; OK |
-| eureka12  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka12  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka13  | OK; OK; DOWN:2 | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK |
-| eureka14  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka15  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
-| eureka16  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka14  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka15  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka16  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka17  | OK; OK | FAIL; OK | OK; OK | OK; FAIL| OK;FAIL | OK; OK | FAIL; OK; DOWN:1 |
-| eureka18  || OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
+| eureka18  | OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka19  | OK; OK; DOWN:1 | OK; OK; DOWN:3 | OK; OK | OK; OK | OK; OK; DOWN:1 | OK; OK; DOWN:1 | OK; OK |
 | eureka20  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
 | eureka21  | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK | OK; OK     | OK; OK     |
